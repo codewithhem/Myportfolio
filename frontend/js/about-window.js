@@ -78,7 +78,15 @@ class AboutWindowShowcase {
     this.windowEl.style.cursor = "default";
 
     if (this.tl) this.tl.kill();
-    this.tl = gsap.timeline();
+    this.tl = gsap.timeline({
+      onComplete: () => {
+        // Ensure every content element finishes cleanly visible on mobile WebKit/Safari
+        if (this.innerContent) gsap.set(this.innerContent, { opacity: 1, z: 4 });
+        [this.avatarEl, this.nameEl, this.roleEl, this.descEl, this.socialsEl, this.ctaEl].forEach((el) => {
+          if (el) gsap.set(el, { opacity: 1, y: 0, scale: 1 });
+        });
+      }
+    });
 
     if (this.namasteSeal) {
       this.tl.to(this.namasteSeal, { opacity: 0, scale: 0.85, duration: 0.3, ease: "power2.out" }, 0);
@@ -87,17 +95,17 @@ class AboutWindowShowcase {
     this.tl
       .to(
         this.doorLeft,
-        { rotateY: -130, boxShadow: "15px 5px 30px 5px rgba(0,0,0,0.5)", duration: 0.9, ease: "power2.inOut" },
+        { rotateY: -130, z: 8, boxShadow: "15px 5px 30px 5px rgba(0,0,0,0.5)", duration: 0.9, ease: "power2.inOut" },
         0.05
       )
       .to(
         this.doorRight,
-        { rotateY: 130, boxShadow: "-15px 5px 30px 5px rgba(0,0,0,0.5)", duration: 0.9, ease: "power2.inOut" },
+        { rotateY: 130, z: 8, boxShadow: "-15px 5px 30px 5px rgba(0,0,0,0.5)", duration: 0.9, ease: "power2.inOut" },
         "<"
       );
 
     if (this.innerContent) {
-      this.tl.to(this.innerContent, { opacity: 1, duration: 0.45, ease: "power1.out" }, 0.25);
+      this.tl.to(this.innerContent, { opacity: 1, z: 4, duration: 0.45, ease: "power1.out" }, 0.25);
     }
     if (this.avatarEl) {
       this.tl.to(this.avatarEl, { opacity: 1, scale: 1, y: 0, duration: 0.45, ease: "back.out(1.2)" }, 0.35);
@@ -129,23 +137,23 @@ class AboutWindowShowcase {
     if (prefersReducedMotion) {
       this.isOpen = true;
       this.windowEl.classList.add("is-open");
-      gsap.set(this.doorLeft, { rotateY: -130, transformOrigin: "0% 50%" });
-      gsap.set(this.doorRight, { rotateY: 130, transformOrigin: "100% 50%" });
-      if (this.namasteSeal) gsap.set(this.namasteSeal, { opacity: 0 });
-      if (this.innerContent) gsap.set(this.innerContent, { opacity: 1 });
+      gsap.set(this.doorLeft, { rotateY: -130, z: 8, transformOrigin: "0% 50%" });
+      gsap.set(this.doorRight, { rotateY: 130, z: 8, transformOrigin: "100% 50%" });
+      if (this.namasteSeal) gsap.set(this.namasteSeal, { opacity: 0, z: 12 });
+      if (this.innerContent) gsap.set(this.innerContent, { opacity: 1, z: 4 });
       [this.avatarEl, this.nameEl, this.roleEl, this.descEl, this.socialsEl, this.ctaEl].forEach((el) => {
         if (el) gsap.set(el, { opacity: 1, y: 0, scale: 1 });
       });
       return;
     }
 
-    gsap.set(this.doorLeft, { rotateY: 0, transformOrigin: "0% 50%", boxShadow: "0 4px 15px rgba(0,0,0,0.4)" });
-    gsap.set(this.doorRight, { rotateY: 0, transformOrigin: "100% 50%", boxShadow: "0 4px 15px rgba(0,0,0,0.4)" });
+    gsap.set(this.doorLeft, { rotateY: 0, z: 8, transformOrigin: "0% 50%", boxShadow: "0 4px 15px rgba(0,0,0,0.4)" });
+    gsap.set(this.doorRight, { rotateY: 0, z: 8, transformOrigin: "100% 50%", boxShadow: "0 4px 15px rgba(0,0,0,0.4)" });
     this.windowEl.style.cursor = "pointer";
 
-    if (this.namasteSeal) gsap.set(this.namasteSeal, { opacity: 1, scale: 1 });
+    if (this.namasteSeal) gsap.set(this.namasteSeal, { opacity: 1, scale: 1, z: 12 });
     if (this.stillReadingBtn) gsap.set(this.stillReadingBtn, { opacity: 0, scale: 0.85, y: 15, pointerEvents: "none" });
-    if (this.innerContent) gsap.set(this.innerContent, { opacity: 0 });
+    if (this.innerContent) gsap.set(this.innerContent, { opacity: 0, z: 4 });
     if (this.avatarEl) gsap.set(this.avatarEl, { opacity: 0, scale: 0.85, y: 16 });
     if (this.nameEl) gsap.set(this.nameEl, { opacity: 0, y: 12 });
     if (this.roleEl) gsap.set(this.roleEl, { opacity: 0, y: 12 });
