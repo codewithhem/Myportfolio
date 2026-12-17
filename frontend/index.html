@@ -1,0 +1,2631 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+	<title>Hem Shukla | Full Stack Developer &amp; AI Engineer</title>
+	<meta name="description" content="Portfolio of Hem Shukla — Full Stack Developer &amp; AI Engineer based in Varanasi, UP. Building scalable web platforms, APIs, and AI solutions with React, Node.js, and Three.js.">
+	<meta name="author" content="Hem Shukla">
+	<meta name="robots" content="index, follow">
+
+	<!-- Open Graph / Social Media -->
+	<meta property="og:type" content="website">
+	<meta property="og:title" content="Hem Shukla | Full Stack Developer &amp; AI Engineer">
+	<meta property="og:description" content="Building scalable web platforms, APIs, and AI solutions from Varanasi, Uttar Pradesh.">
+	<meta property="og:image" content="assets/avatar.jpg?v=trophy">
+	<meta property="og:site_name" content="Hem Shukla">
+
+	<!-- Twitter Cards -->
+	<meta name="twitter:card" content="summary_large_image">
+	<meta name="twitter:title" content="Hem Shukla | Full Stack Developer &amp; AI Engineer">
+	<meta name="twitter:description" content="Building scalable web platforms, APIs, and AI solutions from Varanasi, Uttar Pradesh.">
+	<meta name="twitter:image" content="assets/avatar.jpg?v=trophy">
+
+	<!-- Favicon -->
+	<link rel="icon" type="image/svg+xml" href="assets/avatar.svg">
+	<link rel="apple-touch-icon" href="assets/avatar.jpg?v=trophy">
+
+	<!-- Google Fonts: Outfit, Inter, JetBrains Mono, Caveat -->
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Inter:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500&family=JetBrains+Mono:wght@500;600;700&family=Outfit:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,400;1,600&display=swap" rel="stylesheet">
+
+	<!-- Core Stylesheets -->
+	<link rel="stylesheet" href="css/main.css">
+	<link rel="stylesheet" href="css/style.css">
+
+	<!-- Fast-Path & Reduced Motion Check (External for strict CSP) -->
+	<script src="js/init-guard.js"></script>
+
+	<!-- Structured Data (Schema.org JSON-LD) -->
+	<script type="application/ld+json">
+	{
+		"@context": "https://schema.org",
+		"@type": "Person",
+		"name": "Hem Shukla",
+		"jobTitle": "Full Stack AI Engineer",
+		"url": "https://github.com/codewithhem",
+		"email": "hemshukla46@gmail.com",
+		"address": {
+			"@type": "PostalAddress",
+			"addressLocality": "Varanasi",
+			"addressRegion": "Uttar Pradesh",
+			"addressCountry": "IN"
+		},
+		"alumniOf": [
+			{
+				"@type": "EducationalOrganization",
+				"name": "Invertis University"
+			},
+			{
+				"@type": "EducationalOrganization",
+				"name": "Prof. Rajendra Prasad, Prayagraj"
+			}
+		],
+		"sameAs": [
+			"https://github.com/codewithhem",
+			"https://www.linkedin.com/in/hem-shukla",
+			"https://www.instagram.com/hem_shukla/"
+		],
+		"knowsAbout": [
+			"React.js",
+			"Node.js",
+			"Express.js",
+			"MongoDB Atlas",
+			"Python",
+			"Three.js",
+			"GSAP Motion",
+			"Generative AI",
+			"REST APIs"
+		]
+	}
+	</script>
+</head>
+<body class="home bg-black text-slate-100 antialiased selection:bg-white selection:text-black overflow-x-hidden">
+
+<!--
+  ============================================================================
+  PORTFOLIO SECTIONS DIRECTORY (Edit text/links easily by searching IDs):
+    1. #nbk-header                     Top Floating Navigation & Status Pill
+    2. #intro                          Hero Stage, 3D Curved Gallery & Tagline
+    3. #approach                       Skills & Capabilities Arc Cards
+    4. #how-i-work                     Education & Working Process Showcase
+    5. #experience                     Internships + Offer Letter / Certificate PDFs
+    6. #projects                       Featured Projects (TravelBharat, Silent SOS, IoT)
+    7. #achievements                   HackBhoomi 2.0 Photo & Certifications
+    8. #about / #about-window          Editorial Heading & 3D Double-Door Profile
+    9. #colophon                       Footer Collaboration Gateway & Socials
+   10. #hem-chat-panel / #nbk-contact  AI Assistant Chat Widget & Contact Modal
+  ============================================================================
+-->
+
+<!-- Accessible Screen Reader Skip Link -->
+<a class="nbk-skip-link screen-reader-text" href="#main-content">
+	Skip to main content</a>
+
+<!-- Contextual Magnetic Physics Cursor -->
+<div id="nbk-cursor" class="nbk-cursor pointer-events-none fixed top-0 left-0 z-[100000] opacity-0" aria-hidden="true">
+	<div class="nbk-cursor__dot"></div>
+	<div class="nbk-cursor__ring"></div>
+	<span id="nbk-cursor-label" class="nbk-cursor__label"></span>
+</div>
+
+<!-- Floating Image Preview Follower -->
+<div id="nbk-floating-preview" class="nbk-floating-preview" aria-hidden="true">
+	<img id="nbk-floating-preview-img" src="" alt="Project Preview">
+</div>
+
+<!-- Header Landmark (Brand left, floating nav pill center, email right) -->
+<header id="masthead" class="fixed top-0 left-0 right-0 z-[100] py-3.5 sm:py-6 px-3.5 sm:px-8 md:px-12 pointer-events-none flex items-center justify-between" role="banner">
+	<!-- Protective Top Header Gradient Scrim (Guarantees 100% Contrast Against Rotating Hero Cards) -->
+	<div class="pointer-events-none absolute inset-x-0 top-0 h-24 sm:h-32 bg-gradient-to-b from-black/95 via-black/60 to-transparent -z-10"></div>
+
+	<!-- Left: Brand Avatar (Same Radiant Ethereal Aura Effect as Namaste) -->
+	<div class="nbk-branding pointer-events-auto flex items-center">
+		<a href="#intro" class="group relative block w-10 h-10 sm:w-12 sm:h-12 rounded-full transition-transform hover:scale-105" rel="home" aria-label="Home">
+			<!-- Ambient Radiant Ethereal Halo (Matches Namaste Section) -->
+			<span class="absolute -inset-1 rounded-full bg-gradient-to-tr from-purple-600 via-cyan-500 to-emerald-400 opacity-60 blur-md group-hover:opacity-100 transition-opacity duration-500 animate-pulse pointer-events-none"></span>
+			
+			<!-- Circular Avatar Frame with Personalized 3D Avatar Portrait (Clean Single Border) -->
+			<span class="relative block w-full h-full rounded-full overflow-hidden border-2 border-white/30 bg-[#0d0e12] shadow-2xl">
+				<img src="assets/avatar.jpg?v=trophy" class="w-full h-full object-cover object-center transform transition-transform duration-500 group-hover:scale-110" alt="Hem Shukla">
+			</span>
+		</a>
+	</div>
+
+	<!-- Center: Floating Navigation Pill (Mathematically Centered in Screen Viewport) -->
+	<nav id="site-navigation" class="nbk-nav pointer-events-auto hidden md:flex items-center gap-1.5 p-1.5 h-12 rounded-full bg-[#141416]/90 border border-white/10 backdrop-blur-2xl shadow-2xl absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2" role="navigation" aria-label="Primary Navigation">
+					<a href="#intro" class="nbk-nav-link is-active" data-section="intro">Intro</a>
+					<a href="#approach" class="nbk-nav-link" data-section="approach">Skills</a>
+					<a href="#experience" class="nbk-nav-link" data-section="experience">Experience</a>
+					<a href="#projects" class="nbk-nav-link" data-section="projects">Works</a>
+					<a href="#achievements" class="nbk-nav-link" data-section="achievements">Hackathon</a>
+					<a href="#about" class="nbk-nav-link" data-section="about">About</a>
+			</nav>
+
+	<!-- Right Group: Ambient Audio Controller + Available for Work Button -->
+	<div class="pointer-events-auto text-right flex items-center gap-2 sm:gap-2.5">
+		<!-- Audio Beat & Soundwave Toggle Button (Matches Exact h-12 / w-12 Pill Sizing) -->
+		<button id="nbk-audio-toggle" class="nbk-audio-btn is-paused group relative flex items-center justify-center w-10 h-10 sm:w-12 sm:h-12 p-1 sm:p-1.5 rounded-full bg-[#141416]/90 border border-white/10 backdrop-blur-2xl shadow-2xl hover:border-white/30 transition-all cursor-pointer" aria-label="Toggle Ambient Music">
+			<!-- Soundwave Ambient Beat Ripple Rings -->
+			<span class="nbk-audio-pulse-ring absolute inset-0 rounded-full border border-cyan-400/40 pointer-events-none"></span>
+			<span class="nbk-audio-pulse-glow absolute -inset-1 rounded-full bg-gradient-to-r from-purple-500/30 via-cyan-400/30 to-emerald-400/30 blur-sm pointer-events-none transition-opacity"></span>
+			
+			<!-- Inner Circle Container -->
+			<span class="nbk-audio-circle relative w-7 h-7 sm:w-9 sm:h-9 rounded-full bg-white/[0.1] group-hover:bg-white/[0.18] flex items-center justify-center transition-all">
+				<!-- SVG Sine Wave / Flat Line -->
+				<svg class="nbk-audio-svg w-4 h-4 sm:w-5 sm:h-5 text-white" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+					<!-- Animated Waveform Path (Moving when playing) -->
+					<path class="nbk-audio-wave" d="M3 12 C 5 7, 7 7, 9 12 C 11 17, 13 17, 15 12 C 17 7, 19 7, 21 12" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+					<!-- Flat Straight Line Path (Matching screenshot 2 when paused) -->
+					<line class="nbk-audio-line" x1="4" y1="12" x2="20" y2="12" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
+				</svg>
+			</span>
+		</button>
+
+		<!-- Ambient Music HTML5 Audio Element (Alternates tracks on refresh & continuous playback) -->
+				<audio id="nbk-ambient-audio" data-tracks="[&quot;assets/audio/ambient.mp3&quot;]" loop preload="none"></audio>
+
+		<!-- Available for Work Button (Matches EXACT Height and Pill Geometry of Menu) -->
+		<div class="h-10 sm:h-12 flex items-center p-1 sm:p-1.5 rounded-full bg-[#141416]/90 border border-white/10 backdrop-blur-2xl shadow-2xl hover:border-white/30 transition-all">
+			<a href="#contact" class="nbk-available-btn group relative h-8 sm:h-9 px-3.5 sm:px-5 inline-flex items-center gap-2 sm:gap-2.5 rounded-full text-xs font-semibold tracking-wide text-slate-200 transition-all duration-300 shadow-md">
+				<span class="w-2 h-2 rounded-full bg-emerald-400 shadow-[0_0_8px_#34d399] animate-pulse group-hover:bg-emerald-600 transition-colors"></span>
+				<span class="relative overflow-hidden h-4 flex items-center">
+					<span class="hidden sm:inline-block transition-transform duration-300 group-hover:-translate-y-full text-slate-200 group-hover:text-white">Available for Work</span>
+					<span class="sm:hidden text-slate-200 font-semibold">Let&#039;s Talk</span>
+					<span class="hidden sm:inline-block absolute inset-0 translate-y-full transition-transform duration-300 group-hover:translate-y-0 text-cyan-300 font-bold">Let&#039;s Talk</span>
+				</span>
+			</a>
+		</div>
+	</div>
+</header>
+
+<!-- Reusable Universal Big Rectangle Page Transition Aperture Frame (Applies to all pages/posts) -->
+<div id="nbk-transition-frame" class="pointer-events-none fixed inset-0 z-[200] opacity-0 invisible" aria-hidden="true">
+	<!-- Unified SVG Aperture: Both the mask cutout and the glowing border share the exact same SVG coordinate canvas -->
+	<svg class="transition-mask-svg fixed inset-0 w-full h-full pointer-events-none z-10" width="100%" height="100%">
+		<defs>
+			<mask id="nbk-aperture-mask">
+				<!-- Solid white backdrop keeps outer area opaque black -->
+				<rect width="100%" height="100%" fill="#ffffff" />
+				<!-- Rounded transparent cutout hole with 40px radius from frame zero -->
+				<rect class="transition-mask-hole" x="6%" y="10%" width="88%" height="80%" rx="40" ry="40" fill="#000000" />
+			</mask>
+		</defs>
+		<!-- Solid black curtain with smooth rounded cutout window -->
+		<rect width="100%" height="100%" fill="#000000" mask="url(#nbk-aperture-mask)" />
+		<!-- Center Aperture Border: Lives in the EXACT same SVG coordinate canvas, perfectly matching the cutout with 0 misalignment -->
+		<rect class="transition-mask-border" x="6%" y="10%" width="88%" height="80%" rx="40" ry="40" fill="none" stroke="rgba(255,255,255,0.35)" stroke-width="2" />
+	</svg>
+</div>
+
+<!-- Full-Screen Cinematic Namaste Intro Loader (Homepage Only) -->
+<div id="nbk-intro-loader" class="fixed inset-0 z-[300] bg-black flex flex-col items-center justify-center overflow-hidden select-none" aria-live="polite" aria-label="Loading Experience">
+	<!-- Ambient Background Glow -->
+	<div class="pointer-events-none absolute inset-0 flex items-center justify-center">
+		<div class="loader-bg-aura w-[600px] h-[600px] rounded-full bg-gradient-to-tr from-purple-900/30 via-cyan-900/20 to-transparent blur-3xl opacity-75"></div>
+	</div>
+
+	<div class="relative z-10 max-w-4xl mx-auto px-6 text-center flex flex-col items-center justify-center space-y-8">
+		<!-- Center Circular Avatar & Namaste Icon Group (Clean, No Rectangle in Loader) -->
+		<div class="loader-avatar-container relative flex items-center justify-center">
+			
+			<!-- Circular Loading Progress Spinner SVG (Traces around circular avatar) -->
+			<svg class="loader-spinner-svg absolute -inset-3 w-[calc(100%+24px)] h-[calc(100%+24px)] pointer-events-none -rotate-90" viewBox="0 0 220 220">
+				<defs>
+					<linearGradient id="loader-spinner-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+						<stop offset="0%" stop-color="#a855f7" />
+						<stop offset="50%" stop-color="#06b6d4" />
+						<stop offset="100%" stop-color="#10b981" />
+					</linearGradient>
+				</defs>
+				<circle class="loader-spinner-track" cx="110" cy="110" r="100" fill="none" stroke="rgba(255,255,255,0.06)" stroke-width="4" />
+				<circle class="loader-spinner-circle" cx="110" cy="110" r="100" fill="none" stroke="url(#loader-spinner-grad)" stroke-width="4" stroke-linecap="round" stroke-dasharray="628.3" stroke-dashoffset="628.3" />
+			</svg>
+
+			<!-- Ambient Ethereal Pulse Halo -->
+			<div class="loader-avatar-aura absolute -inset-2.5 rounded-full bg-gradient-to-tr from-purple-600 via-cyan-500 to-emerald-400 opacity-60 blur-xl animate-pulse pointer-events-none"></div>
+
+			<!-- Pure Circular Avatar Frame (Always rounded-full) -->
+			<div class="loader-avatar-frame relative w-36 h-36 sm:w-44 sm:h-44 md:w-52 md:h-52 rounded-full overflow-hidden border-2 border-white/30 bg-[#0d0e12] shadow-2xl flex items-center justify-center">
+				<!-- 1. Sacred Namaste Prayer SVG Icon -->
+				<div class="loader-namaste-icon absolute inset-0 flex items-center justify-center p-8 bg-black/40">
+					<img src="assets/icons/namaste-icon.svg" class="w-full h-full object-contain drop-shadow-[0_0_25px_rgba(168,85,247,0.9)]" alt="Namaste">
+				</div>
+
+				<!-- 2. Hem Shukla Personalized 3D Avatar Portrait -->
+				<img src="assets/avatar.jpg?v=trophy" class="loader-avatar-img absolute inset-0 w-full h-full object-cover object-center opacity-0 scale-90" alt="Hem Shukla">
+			</div>
+
+		</div>
+
+		<!-- Loader Typography Container (Limelight Spotlight Effect) -->
+		<div class="loader-texts pt-4 w-full max-w-4xl mx-auto flex flex-col items-center justify-center text-center space-y-2">
+			<div class="fx-spotlight" aria-label="Namaste">Namaste</div>
+			<div class="loader-subtext space-y-1 text-center max-w-xl mx-auto pt-1">
+				<p class="fx-spotlight fx-spotlight-sub m-0 leading-tight">
+					The light in me				</p>
+				<p class="fx-spotlight fx-spotlight-sub m-0 leading-tight">
+					greets the light in you.				</p>
+			</div>
+		</div>
+	</div>
+</div>
+
+<main id="main-content" class="nbk-main relative z-10 bg-transparent text-white" role="main">
+
+	<!-- Wholesome Three.js Interactive Animated Dot Matrix Grid for All Dark Backgrounds -->
+	<canvas id="dark-grid-canvas" class="pointer-events-none fixed inset-0 w-full h-full z-0 opacity-0 transition-opacity duration-500" aria-hidden="true"></canvas>
+
+	<!-- 1. Hero / Intro Section: True 3D Cylindrical Curved Case Study Wall with Zero Gaps (Reference Screenshot 1) -->
+	<section id="intro" class="relative min-h-[100vh] flex flex-col justify-between overflow-hidden pt-20 pb-8 bg-black select-none z-10" aria-labelledby="hero-title">
+		
+		<!-- 3D Cylindrical Curved Viewport (Zero Gaps + Uniform 24px Card Pitch + Auto-Movement) -->
+		<div class="curved-cylinder-viewport relative z-[1]" data-cursor="DRAG">
+			<div class="curved-cylinder-track">
+				<div class="curved-cylinder-col" data-col-index="0">
+					<div class="curved-preview-card"
+						data-cursor="VIEW"
+						data-title="TravelBharat"
+						data-link="https://mytravelbharat.netlify.app/"
+						data-btn-text="VIEW LIVE APP"
+						data-images="[{&quot;url&quot;: &quot;assets/projects/travelbharat-1.svg&quot;, &quot;alt&quot;: &quot;TravelBharat \u2013 28 States Tourism Platform&quot;}, {&quot;url&quot;: &quot;assets/projects/travelbharat-2.svg&quot;, &quot;alt&quot;: &quot;TravelBharat \u2013 Search &amp; Filtering&quot;}, {&quot;url&quot;: &quot;assets/projects/travelbharat-3.svg&quot;, &quot;alt&quot;: &quot;TravelBharat \u2013 Full Stack Architecture&quot;}]">
+						<img src="assets/projects/travelbharat-1.svg" alt="TravelBharat" loading="eager">
+					</div>
+					<div class="curved-preview-card"
+						data-cursor="VIEW"
+						data-title="Silent SOS"
+						data-link="https://silent-sos-rho.vercel.app/"
+						data-btn-text="VIEW LIVE APP"
+						data-images="[{&quot;url&quot;: &quot;assets/projects/silent-sos-1.svg&quot;, &quot;alt&quot;: &quot;Silent SOS \u2013 One-Action Emergency App&quot;}, {&quot;url&quot;: &quot;assets/projects/silent-sos-2.svg&quot;, &quot;alt&quot;: &quot;Silent SOS \u2013 Browser Geolocation API&quot;}, {&quot;url&quot;: &quot;assets/projects/silent-sos-3.svg&quot;, &quot;alt&quot;: &quot;Silent SOS \u2013 Alert Communication Flow&quot;}]">
+						<img src="assets/projects/silent-sos-1.svg" alt="Silent SOS" loading="eager">
+					</div>
+					<div class="curved-preview-card"
+						data-cursor="VIEW"
+						data-title="Sentiment Analysis IoT"
+						data-link="#projects"
+						data-btn-text="VIEW PROJECT"
+						data-images="[{&quot;url&quot;: &quot;assets/projects/sentiment-iot-1.svg&quot;, &quot;alt&quot;: &quot;Social Media Sentiment Analysis using IoT Data&quot;}, {&quot;url&quot;: &quot;assets/projects/sentiment-iot-2.svg&quot;, &quot;alt&quot;: &quot;NLP Multi-Class Sentiment Classifier&quot;}, {&quot;url&quot;: &quot;assets/projects/sentiment-iot-3.svg&quot;, &quot;alt&quot;: &quot;Power BI Sentiment Analytics Dashboard&quot;}]">
+						<img src="assets/projects/sentiment-iot-1.svg" alt="Sentiment Analysis IoT" loading="eager">
+					</div>
+				</div>
+				<div class="curved-cylinder-col" data-col-index="1">
+					<div class="curved-preview-card"
+						data-cursor="VIEW"
+						data-title="TravelBharat Explorer"
+						data-link="https://mytravelbharat.netlify.app/"
+						data-btn-text="VIEW LIVE APP"
+						data-images="[{&quot;url&quot;: &quot;assets/projects/travelbharat-2.svg&quot;, &quot;alt&quot;: &quot;TravelBharat \u2013 State Search &amp; REST APIs&quot;}, {&quot;url&quot;: &quot;assets/projects/travelbharat-1.svg&quot;, &quot;alt&quot;: &quot;TravelBharat \u2013 28 States Overview&quot;}, {&quot;url&quot;: &quot;assets/projects/travelbharat-3.svg&quot;, &quot;alt&quot;: &quot;TravelBharat \u2013 Netlify &amp; Render&quot;}]">
+						<img src="assets/projects/travelbharat-2.svg" alt="TravelBharat Explorer" loading="eager">
+					</div>
+					<div class="curved-preview-card"
+						data-cursor="VIEW"
+						data-title="Silent SOS Geolocation"
+						data-link="https://silent-sos-rho.vercel.app/"
+						data-btn-text="VIEW LIVE APP"
+						data-images="[{&quot;url&quot;: &quot;assets/projects/silent-sos-2.svg&quot;, &quot;alt&quot;: &quot;Silent SOS \u2013 Live GPS Tracking&quot;}, {&quot;url&quot;: &quot;assets/projects/silent-sos-1.svg&quot;, &quot;alt&quot;: &quot;Silent SOS \u2013 Distress Trigger&quot;}, {&quot;url&quot;: &quot;assets/projects/silent-sos-3.svg&quot;, &quot;alt&quot;: &quot;Silent SOS \u2013 Web Communication Flow&quot;}]">
+						<img src="assets/projects/silent-sos-2.svg" alt="Silent SOS Geolocation" loading="eager">
+					</div>
+					<div class="curved-preview-card"
+						data-cursor="VIEW"
+						data-title="NLP Sentiment Engine"
+						data-link="#projects"
+						data-btn-text="VIEW PROJECT"
+						data-images="[{&quot;url&quot;: &quot;assets/projects/sentiment-iot-2.svg&quot;, &quot;alt&quot;: &quot;Python NLP Classification Model&quot;}, {&quot;url&quot;: &quot;assets/projects/sentiment-iot-1.svg&quot;, &quot;alt&quot;: &quot;Social Media &amp; IoT Stream&quot;}, {&quot;url&quot;: &quot;assets/projects/sentiment-iot-3.svg&quot;, &quot;alt&quot;: &quot;Power BI Dashboard&quot;}]">
+						<img src="assets/projects/sentiment-iot-2.svg" alt="NLP Sentiment Engine" loading="eager">
+					</div>
+				</div>
+				<div class="curved-cylinder-col" data-col-index="2">
+					<div class="curved-preview-card"
+						data-cursor="VIEW"
+						data-title="TravelBharat Architecture"
+						data-link="https://mytravelbharat.netlify.app/"
+						data-btn-text="VIEW LIVE APP"
+						data-images="[{&quot;url&quot;: &quot;assets/projects/travelbharat-3.svg&quot;, &quot;alt&quot;: &quot;React, Node.js, MongoDB Atlas, Netlify &amp; Render&quot;}, {&quot;url&quot;: &quot;assets/projects/travelbharat-1.svg&quot;, &quot;alt&quot;: &quot;TravelBharat Overview&quot;}, {&quot;url&quot;: &quot;assets/projects/travelbharat-2.svg&quot;, &quot;alt&quot;: &quot;TravelBharat Explorer&quot;}]">
+						<img src="assets/projects/travelbharat-3.svg" alt="TravelBharat Architecture" loading="eager">
+					</div>
+					<div class="curved-preview-card"
+						data-cursor="VIEW"
+						data-title="Silent SOS Dispatch"
+						data-link="https://silent-sos-rho.vercel.app/"
+						data-btn-text="VIEW LIVE APP"
+						data-images="[{&quot;url&quot;: &quot;assets/projects/silent-sos-3.svg&quot;, &quot;alt&quot;: &quot;Silent SOS \u2013 Instant Alert Pipeline&quot;}, {&quot;url&quot;: &quot;assets/projects/silent-sos-1.svg&quot;, &quot;alt&quot;: &quot;Silent SOS Overview&quot;}, {&quot;url&quot;: &quot;assets/projects/silent-sos-2.svg&quot;, &quot;alt&quot;: &quot;Silent SOS Geolocation&quot;}]">
+						<img src="assets/projects/silent-sos-3.svg" alt="Silent SOS Dispatch" loading="eager">
+					</div>
+					<div class="curved-preview-card"
+						data-cursor="VIEW"
+						data-title="Power BI IoT Analytics"
+						data-link="#projects"
+						data-btn-text="VIEW PROJECT"
+						data-images="[{&quot;url&quot;: &quot;assets/projects/sentiment-iot-3.svg&quot;, &quot;alt&quot;: &quot;Interactive Power BI Dashboards&quot;}, {&quot;url&quot;: &quot;assets/projects/sentiment-iot-1.svg&quot;, &quot;alt&quot;: &quot;IoT Sentiment Overview&quot;}, {&quot;url&quot;: &quot;assets/projects/sentiment-iot-2.svg&quot;, &quot;alt&quot;: &quot;NLP Classifier&quot;}]">
+						<img src="assets/projects/sentiment-iot-3.svg" alt="Power BI IoT Analytics" loading="eager">
+					</div>
+				</div>
+				<div class="curved-cylinder-col" data-col-index="3">
+					<div class="curved-preview-card"
+						data-cursor="VIEW"
+						data-title="TravelBharat"
+						data-link="https://mytravelbharat.netlify.app/"
+						data-btn-text="VIEW LIVE APP"
+						data-images="[{&quot;url&quot;: &quot;assets/projects/travelbharat-1.svg&quot;, &quot;alt&quot;: &quot;TravelBharat \u2013 28 States Tourism Platform&quot;}, {&quot;url&quot;: &quot;assets/projects/travelbharat-2.svg&quot;, &quot;alt&quot;: &quot;TravelBharat \u2013 Search &amp; Filtering&quot;}, {&quot;url&quot;: &quot;assets/projects/travelbharat-3.svg&quot;, &quot;alt&quot;: &quot;TravelBharat \u2013 Full Stack Architecture&quot;}]">
+						<img src="assets/projects/travelbharat-1.svg" alt="TravelBharat" loading="eager">
+					</div>
+					<div class="curved-preview-card"
+						data-cursor="VIEW"
+						data-title="Silent SOS"
+						data-link="https://silent-sos-rho.vercel.app/"
+						data-btn-text="VIEW LIVE APP"
+						data-images="[{&quot;url&quot;: &quot;assets/projects/silent-sos-1.svg&quot;, &quot;alt&quot;: &quot;Silent SOS \u2013 One-Action Emergency App&quot;}, {&quot;url&quot;: &quot;assets/projects/silent-sos-2.svg&quot;, &quot;alt&quot;: &quot;Silent SOS \u2013 Browser Geolocation API&quot;}, {&quot;url&quot;: &quot;assets/projects/silent-sos-3.svg&quot;, &quot;alt&quot;: &quot;Silent SOS \u2013 Alert Communication Flow&quot;}]">
+						<img src="assets/projects/silent-sos-1.svg" alt="Silent SOS" loading="eager">
+					</div>
+					<div class="curved-preview-card"
+						data-cursor="VIEW"
+						data-title="Sentiment Analysis IoT"
+						data-link="#projects"
+						data-btn-text="VIEW PROJECT"
+						data-images="[{&quot;url&quot;: &quot;assets/projects/sentiment-iot-1.svg&quot;, &quot;alt&quot;: &quot;Social Media Sentiment Analysis using IoT Data&quot;}, {&quot;url&quot;: &quot;assets/projects/sentiment-iot-2.svg&quot;, &quot;alt&quot;: &quot;NLP Multi-Class Sentiment Classifier&quot;}, {&quot;url&quot;: &quot;assets/projects/sentiment-iot-3.svg&quot;, &quot;alt&quot;: &quot;Power BI Sentiment Analytics Dashboard&quot;}]">
+						<img src="assets/projects/sentiment-iot-1.svg" alt="Sentiment Analysis IoT" loading="eager">
+					</div>
+				</div>
+				<div class="curved-cylinder-col" data-col-index="4">
+					<div class="curved-preview-card"
+						data-cursor="VIEW"
+						data-title="TravelBharat Explorer"
+						data-link="https://mytravelbharat.netlify.app/"
+						data-btn-text="VIEW LIVE APP"
+						data-images="[{&quot;url&quot;: &quot;assets/projects/travelbharat-2.svg&quot;, &quot;alt&quot;: &quot;TravelBharat \u2013 State Search &amp; REST APIs&quot;}, {&quot;url&quot;: &quot;assets/projects/travelbharat-1.svg&quot;, &quot;alt&quot;: &quot;TravelBharat \u2013 28 States Overview&quot;}, {&quot;url&quot;: &quot;assets/projects/travelbharat-3.svg&quot;, &quot;alt&quot;: &quot;TravelBharat \u2013 Netlify &amp; Render&quot;}]">
+						<img src="assets/projects/travelbharat-2.svg" alt="TravelBharat Explorer" loading="eager">
+					</div>
+					<div class="curved-preview-card"
+						data-cursor="VIEW"
+						data-title="Silent SOS Geolocation"
+						data-link="https://silent-sos-rho.vercel.app/"
+						data-btn-text="VIEW LIVE APP"
+						data-images="[{&quot;url&quot;: &quot;assets/projects/silent-sos-2.svg&quot;, &quot;alt&quot;: &quot;Silent SOS \u2013 Live GPS Tracking&quot;}, {&quot;url&quot;: &quot;assets/projects/silent-sos-1.svg&quot;, &quot;alt&quot;: &quot;Silent SOS \u2013 Distress Trigger&quot;}, {&quot;url&quot;: &quot;assets/projects/silent-sos-3.svg&quot;, &quot;alt&quot;: &quot;Silent SOS \u2013 Web Communication Flow&quot;}]">
+						<img src="assets/projects/silent-sos-2.svg" alt="Silent SOS Geolocation" loading="eager">
+					</div>
+					<div class="curved-preview-card"
+						data-cursor="VIEW"
+						data-title="NLP Sentiment Engine"
+						data-link="#projects"
+						data-btn-text="VIEW PROJECT"
+						data-images="[{&quot;url&quot;: &quot;assets/projects/sentiment-iot-2.svg&quot;, &quot;alt&quot;: &quot;Python NLP Classification Model&quot;}, {&quot;url&quot;: &quot;assets/projects/sentiment-iot-1.svg&quot;, &quot;alt&quot;: &quot;Social Media &amp; IoT Stream&quot;}, {&quot;url&quot;: &quot;assets/projects/sentiment-iot-3.svg&quot;, &quot;alt&quot;: &quot;Power BI Dashboard&quot;}]">
+						<img src="assets/projects/sentiment-iot-2.svg" alt="NLP Sentiment Engine" loading="eager">
+					</div>
+				</div>
+				<div class="curved-cylinder-col" data-col-index="5">
+					<div class="curved-preview-card"
+						data-cursor="VIEW"
+						data-title="TravelBharat Architecture"
+						data-link="https://mytravelbharat.netlify.app/"
+						data-btn-text="VIEW LIVE APP"
+						data-images="[{&quot;url&quot;: &quot;assets/projects/travelbharat-3.svg&quot;, &quot;alt&quot;: &quot;React, Node.js, MongoDB Atlas, Netlify &amp; Render&quot;}, {&quot;url&quot;: &quot;assets/projects/travelbharat-1.svg&quot;, &quot;alt&quot;: &quot;TravelBharat Overview&quot;}, {&quot;url&quot;: &quot;assets/projects/travelbharat-2.svg&quot;, &quot;alt&quot;: &quot;TravelBharat Explorer&quot;}]">
+						<img src="assets/projects/travelbharat-3.svg" alt="TravelBharat Architecture" loading="eager">
+					</div>
+					<div class="curved-preview-card"
+						data-cursor="VIEW"
+						data-title="Silent SOS Dispatch"
+						data-link="https://silent-sos-rho.vercel.app/"
+						data-btn-text="VIEW LIVE APP"
+						data-images="[{&quot;url&quot;: &quot;assets/projects/silent-sos-3.svg&quot;, &quot;alt&quot;: &quot;Silent SOS \u2013 Instant Alert Pipeline&quot;}, {&quot;url&quot;: &quot;assets/projects/silent-sos-1.svg&quot;, &quot;alt&quot;: &quot;Silent SOS Overview&quot;}, {&quot;url&quot;: &quot;assets/projects/silent-sos-2.svg&quot;, &quot;alt&quot;: &quot;Silent SOS Geolocation&quot;}]">
+						<img src="assets/projects/silent-sos-3.svg" alt="Silent SOS Dispatch" loading="eager">
+					</div>
+					<div class="curved-preview-card"
+						data-cursor="VIEW"
+						data-title="Power BI IoT Analytics"
+						data-link="#projects"
+						data-btn-text="VIEW PROJECT"
+						data-images="[{&quot;url&quot;: &quot;assets/projects/sentiment-iot-3.svg&quot;, &quot;alt&quot;: &quot;Interactive Power BI Dashboards&quot;}, {&quot;url&quot;: &quot;assets/projects/sentiment-iot-1.svg&quot;, &quot;alt&quot;: &quot;IoT Sentiment Overview&quot;}, {&quot;url&quot;: &quot;assets/projects/sentiment-iot-2.svg&quot;, &quot;alt&quot;: &quot;NLP Classifier&quot;}]">
+						<img src="assets/projects/sentiment-iot-3.svg" alt="Power BI IoT Analytics" loading="eager">
+					</div>
+				</div>
+				<div class="curved-cylinder-col" data-col-index="6">
+					<div class="curved-preview-card"
+						data-cursor="VIEW"
+						data-title="TravelBharat"
+						data-link="https://mytravelbharat.netlify.app/"
+						data-btn-text="VIEW LIVE APP"
+						data-images="[{&quot;url&quot;: &quot;assets/projects/travelbharat-1.svg&quot;, &quot;alt&quot;: &quot;TravelBharat \u2013 28 States Tourism Platform&quot;}, {&quot;url&quot;: &quot;assets/projects/travelbharat-2.svg&quot;, &quot;alt&quot;: &quot;TravelBharat \u2013 Search &amp; Filtering&quot;}, {&quot;url&quot;: &quot;assets/projects/travelbharat-3.svg&quot;, &quot;alt&quot;: &quot;TravelBharat \u2013 Full Stack Architecture&quot;}]">
+						<img src="assets/projects/travelbharat-1.svg" alt="TravelBharat" loading="eager">
+					</div>
+					<div class="curved-preview-card"
+						data-cursor="VIEW"
+						data-title="Silent SOS"
+						data-link="https://silent-sos-rho.vercel.app/"
+						data-btn-text="VIEW LIVE APP"
+						data-images="[{&quot;url&quot;: &quot;assets/projects/silent-sos-1.svg&quot;, &quot;alt&quot;: &quot;Silent SOS \u2013 One-Action Emergency App&quot;}, {&quot;url&quot;: &quot;assets/projects/silent-sos-2.svg&quot;, &quot;alt&quot;: &quot;Silent SOS \u2013 Browser Geolocation API&quot;}, {&quot;url&quot;: &quot;assets/projects/silent-sos-3.svg&quot;, &quot;alt&quot;: &quot;Silent SOS \u2013 Alert Communication Flow&quot;}]">
+						<img src="assets/projects/silent-sos-1.svg" alt="Silent SOS" loading="eager">
+					</div>
+					<div class="curved-preview-card"
+						data-cursor="VIEW"
+						data-title="Sentiment Analysis IoT"
+						data-link="#projects"
+						data-btn-text="VIEW PROJECT"
+						data-images="[{&quot;url&quot;: &quot;assets/projects/sentiment-iot-1.svg&quot;, &quot;alt&quot;: &quot;Social Media Sentiment Analysis using IoT Data&quot;}, {&quot;url&quot;: &quot;assets/projects/sentiment-iot-2.svg&quot;, &quot;alt&quot;: &quot;NLP Multi-Class Sentiment Classifier&quot;}, {&quot;url&quot;: &quot;assets/projects/sentiment-iot-3.svg&quot;, &quot;alt&quot;: &quot;Power BI Sentiment Analytics Dashboard&quot;}]">
+						<img src="assets/projects/sentiment-iot-1.svg" alt="Sentiment Analysis IoT" loading="eager">
+					</div>
+				</div>
+				<div class="curved-cylinder-col" data-col-index="7">
+					<div class="curved-preview-card"
+						data-cursor="VIEW"
+						data-title="TravelBharat Explorer"
+						data-link="https://mytravelbharat.netlify.app/"
+						data-btn-text="VIEW LIVE APP"
+						data-images="[{&quot;url&quot;: &quot;assets/projects/travelbharat-2.svg&quot;, &quot;alt&quot;: &quot;TravelBharat \u2013 State Search &amp; REST APIs&quot;}, {&quot;url&quot;: &quot;assets/projects/travelbharat-1.svg&quot;, &quot;alt&quot;: &quot;TravelBharat \u2013 28 States Overview&quot;}, {&quot;url&quot;: &quot;assets/projects/travelbharat-3.svg&quot;, &quot;alt&quot;: &quot;TravelBharat \u2013 Netlify &amp; Render&quot;}]">
+						<img src="assets/projects/travelbharat-2.svg" alt="TravelBharat Explorer" loading="eager">
+					</div>
+					<div class="curved-preview-card"
+						data-cursor="VIEW"
+						data-title="Silent SOS Geolocation"
+						data-link="https://silent-sos-rho.vercel.app/"
+						data-btn-text="VIEW LIVE APP"
+						data-images="[{&quot;url&quot;: &quot;assets/projects/silent-sos-2.svg&quot;, &quot;alt&quot;: &quot;Silent SOS \u2013 Live GPS Tracking&quot;}, {&quot;url&quot;: &quot;assets/projects/silent-sos-1.svg&quot;, &quot;alt&quot;: &quot;Silent SOS \u2013 Distress Trigger&quot;}, {&quot;url&quot;: &quot;assets/projects/silent-sos-3.svg&quot;, &quot;alt&quot;: &quot;Silent SOS \u2013 Web Communication Flow&quot;}]">
+						<img src="assets/projects/silent-sos-2.svg" alt="Silent SOS Geolocation" loading="eager">
+					</div>
+					<div class="curved-preview-card"
+						data-cursor="VIEW"
+						data-title="NLP Sentiment Engine"
+						data-link="#projects"
+						data-btn-text="VIEW PROJECT"
+						data-images="[{&quot;url&quot;: &quot;assets/projects/sentiment-iot-2.svg&quot;, &quot;alt&quot;: &quot;Python NLP Classification Model&quot;}, {&quot;url&quot;: &quot;assets/projects/sentiment-iot-1.svg&quot;, &quot;alt&quot;: &quot;Social Media &amp; IoT Stream&quot;}, {&quot;url&quot;: &quot;assets/projects/sentiment-iot-3.svg&quot;, &quot;alt&quot;: &quot;Power BI Dashboard&quot;}]">
+						<img src="assets/projects/sentiment-iot-2.svg" alt="NLP Sentiment Engine" loading="eager">
+					</div>
+				</div>
+				<div class="curved-cylinder-col" data-col-index="8">
+					<div class="curved-preview-card"
+						data-cursor="VIEW"
+						data-title="TravelBharat Architecture"
+						data-link="https://mytravelbharat.netlify.app/"
+						data-btn-text="VIEW LIVE APP"
+						data-images="[{&quot;url&quot;: &quot;assets/projects/travelbharat-3.svg&quot;, &quot;alt&quot;: &quot;React, Node.js, MongoDB Atlas, Netlify &amp; Render&quot;}, {&quot;url&quot;: &quot;assets/projects/travelbharat-1.svg&quot;, &quot;alt&quot;: &quot;TravelBharat Overview&quot;}, {&quot;url&quot;: &quot;assets/projects/travelbharat-2.svg&quot;, &quot;alt&quot;: &quot;TravelBharat Explorer&quot;}]">
+						<img src="assets/projects/travelbharat-3.svg" alt="TravelBharat Architecture" loading="eager">
+					</div>
+					<div class="curved-preview-card"
+						data-cursor="VIEW"
+						data-title="Silent SOS Dispatch"
+						data-link="https://silent-sos-rho.vercel.app/"
+						data-btn-text="VIEW LIVE APP"
+						data-images="[{&quot;url&quot;: &quot;assets/projects/silent-sos-3.svg&quot;, &quot;alt&quot;: &quot;Silent SOS \u2013 Instant Alert Pipeline&quot;}, {&quot;url&quot;: &quot;assets/projects/silent-sos-1.svg&quot;, &quot;alt&quot;: &quot;Silent SOS Overview&quot;}, {&quot;url&quot;: &quot;assets/projects/silent-sos-2.svg&quot;, &quot;alt&quot;: &quot;Silent SOS Geolocation&quot;}]">
+						<img src="assets/projects/silent-sos-3.svg" alt="Silent SOS Dispatch" loading="eager">
+					</div>
+					<div class="curved-preview-card"
+						data-cursor="VIEW"
+						data-title="Power BI IoT Analytics"
+						data-link="#projects"
+						data-btn-text="VIEW PROJECT"
+						data-images="[{&quot;url&quot;: &quot;assets/projects/sentiment-iot-3.svg&quot;, &quot;alt&quot;: &quot;Interactive Power BI Dashboards&quot;}, {&quot;url&quot;: &quot;assets/projects/sentiment-iot-1.svg&quot;, &quot;alt&quot;: &quot;IoT Sentiment Overview&quot;}, {&quot;url&quot;: &quot;assets/projects/sentiment-iot-2.svg&quot;, &quot;alt&quot;: &quot;NLP Classifier&quot;}]">
+						<img src="assets/projects/sentiment-iot-3.svg" alt="Power BI IoT Analytics" loading="eager">
+					</div>
+				</div>
+				<div class="curved-cylinder-col" data-col-index="9">
+					<div class="curved-preview-card"
+						data-cursor="VIEW"
+						data-title="TravelBharat"
+						data-link="https://mytravelbharat.netlify.app/"
+						data-btn-text="VIEW LIVE APP"
+						data-images="[{&quot;url&quot;: &quot;assets/projects/travelbharat-1.svg&quot;, &quot;alt&quot;: &quot;TravelBharat \u2013 28 States Tourism Platform&quot;}, {&quot;url&quot;: &quot;assets/projects/travelbharat-2.svg&quot;, &quot;alt&quot;: &quot;TravelBharat \u2013 Search &amp; Filtering&quot;}, {&quot;url&quot;: &quot;assets/projects/travelbharat-3.svg&quot;, &quot;alt&quot;: &quot;TravelBharat \u2013 Full Stack Architecture&quot;}]">
+						<img src="assets/projects/travelbharat-1.svg" alt="TravelBharat" loading="eager">
+					</div>
+					<div class="curved-preview-card"
+						data-cursor="VIEW"
+						data-title="Silent SOS"
+						data-link="https://silent-sos-rho.vercel.app/"
+						data-btn-text="VIEW LIVE APP"
+						data-images="[{&quot;url&quot;: &quot;assets/projects/silent-sos-1.svg&quot;, &quot;alt&quot;: &quot;Silent SOS \u2013 One-Action Emergency App&quot;}, {&quot;url&quot;: &quot;assets/projects/silent-sos-2.svg&quot;, &quot;alt&quot;: &quot;Silent SOS \u2013 Browser Geolocation API&quot;}, {&quot;url&quot;: &quot;assets/projects/silent-sos-3.svg&quot;, &quot;alt&quot;: &quot;Silent SOS \u2013 Alert Communication Flow&quot;}]">
+						<img src="assets/projects/silent-sos-1.svg" alt="Silent SOS" loading="eager">
+					</div>
+					<div class="curved-preview-card"
+						data-cursor="VIEW"
+						data-title="Sentiment Analysis IoT"
+						data-link="#projects"
+						data-btn-text="VIEW PROJECT"
+						data-images="[{&quot;url&quot;: &quot;assets/projects/sentiment-iot-1.svg&quot;, &quot;alt&quot;: &quot;Social Media Sentiment Analysis using IoT Data&quot;}, {&quot;url&quot;: &quot;assets/projects/sentiment-iot-2.svg&quot;, &quot;alt&quot;: &quot;NLP Multi-Class Sentiment Classifier&quot;}, {&quot;url&quot;: &quot;assets/projects/sentiment-iot-3.svg&quot;, &quot;alt&quot;: &quot;Power BI Sentiment Analytics Dashboard&quot;}]">
+						<img src="assets/projects/sentiment-iot-1.svg" alt="Sentiment Analysis IoT" loading="eager">
+					</div>
+				</div>
+				<div class="curved-cylinder-col" data-col-index="10">
+					<div class="curved-preview-card"
+						data-cursor="VIEW"
+						data-title="TravelBharat Explorer"
+						data-link="https://mytravelbharat.netlify.app/"
+						data-btn-text="VIEW LIVE APP"
+						data-images="[{&quot;url&quot;: &quot;assets/projects/travelbharat-2.svg&quot;, &quot;alt&quot;: &quot;TravelBharat \u2013 State Search &amp; REST APIs&quot;}, {&quot;url&quot;: &quot;assets/projects/travelbharat-1.svg&quot;, &quot;alt&quot;: &quot;TravelBharat \u2013 28 States Overview&quot;}, {&quot;url&quot;: &quot;assets/projects/travelbharat-3.svg&quot;, &quot;alt&quot;: &quot;TravelBharat \u2013 Netlify &amp; Render&quot;}]">
+						<img src="assets/projects/travelbharat-2.svg" alt="TravelBharat Explorer" loading="eager">
+					</div>
+					<div class="curved-preview-card"
+						data-cursor="VIEW"
+						data-title="Silent SOS Geolocation"
+						data-link="https://silent-sos-rho.vercel.app/"
+						data-btn-text="VIEW LIVE APP"
+						data-images="[{&quot;url&quot;: &quot;assets/projects/silent-sos-2.svg&quot;, &quot;alt&quot;: &quot;Silent SOS \u2013 Live GPS Tracking&quot;}, {&quot;url&quot;: &quot;assets/projects/silent-sos-1.svg&quot;, &quot;alt&quot;: &quot;Silent SOS \u2013 Distress Trigger&quot;}, {&quot;url&quot;: &quot;assets/projects/silent-sos-3.svg&quot;, &quot;alt&quot;: &quot;Silent SOS \u2013 Web Communication Flow&quot;}]">
+						<img src="assets/projects/silent-sos-2.svg" alt="Silent SOS Geolocation" loading="eager">
+					</div>
+					<div class="curved-preview-card"
+						data-cursor="VIEW"
+						data-title="NLP Sentiment Engine"
+						data-link="#projects"
+						data-btn-text="VIEW PROJECT"
+						data-images="[{&quot;url&quot;: &quot;assets/projects/sentiment-iot-2.svg&quot;, &quot;alt&quot;: &quot;Python NLP Classification Model&quot;}, {&quot;url&quot;: &quot;assets/projects/sentiment-iot-1.svg&quot;, &quot;alt&quot;: &quot;Social Media &amp; IoT Stream&quot;}, {&quot;url&quot;: &quot;assets/projects/sentiment-iot-3.svg&quot;, &quot;alt&quot;: &quot;Power BI Dashboard&quot;}]">
+						<img src="assets/projects/sentiment-iot-2.svg" alt="NLP Sentiment Engine" loading="eager">
+					</div>
+				</div>
+				<div class="curved-cylinder-col" data-col-index="11">
+					<div class="curved-preview-card"
+						data-cursor="VIEW"
+						data-title="TravelBharat Architecture"
+						data-link="https://mytravelbharat.netlify.app/"
+						data-btn-text="VIEW LIVE APP"
+						data-images="[{&quot;url&quot;: &quot;assets/projects/travelbharat-3.svg&quot;, &quot;alt&quot;: &quot;React, Node.js, MongoDB Atlas, Netlify &amp; Render&quot;}, {&quot;url&quot;: &quot;assets/projects/travelbharat-1.svg&quot;, &quot;alt&quot;: &quot;TravelBharat Overview&quot;}, {&quot;url&quot;: &quot;assets/projects/travelbharat-2.svg&quot;, &quot;alt&quot;: &quot;TravelBharat Explorer&quot;}]">
+						<img src="assets/projects/travelbharat-3.svg" alt="TravelBharat Architecture" loading="eager">
+					</div>
+					<div class="curved-preview-card"
+						data-cursor="VIEW"
+						data-title="Silent SOS Dispatch"
+						data-link="https://silent-sos-rho.vercel.app/"
+						data-btn-text="VIEW LIVE APP"
+						data-images="[{&quot;url&quot;: &quot;assets/projects/silent-sos-3.svg&quot;, &quot;alt&quot;: &quot;Silent SOS \u2013 Instant Alert Pipeline&quot;}, {&quot;url&quot;: &quot;assets/projects/silent-sos-1.svg&quot;, &quot;alt&quot;: &quot;Silent SOS Overview&quot;}, {&quot;url&quot;: &quot;assets/projects/silent-sos-2.svg&quot;, &quot;alt&quot;: &quot;Silent SOS Geolocation&quot;}]">
+						<img src="assets/projects/silent-sos-3.svg" alt="Silent SOS Dispatch" loading="eager">
+					</div>
+					<div class="curved-preview-card"
+						data-cursor="VIEW"
+						data-title="Power BI IoT Analytics"
+						data-link="#projects"
+						data-btn-text="VIEW PROJECT"
+						data-images="[{&quot;url&quot;: &quot;assets/projects/sentiment-iot-3.svg&quot;, &quot;alt&quot;: &quot;Interactive Power BI Dashboards&quot;}, {&quot;url&quot;: &quot;assets/projects/sentiment-iot-1.svg&quot;, &quot;alt&quot;: &quot;IoT Sentiment Overview&quot;}, {&quot;url&quot;: &quot;assets/projects/sentiment-iot-2.svg&quot;, &quot;alt&quot;: &quot;NLP Classifier&quot;}]">
+						<img src="assets/projects/sentiment-iot-3.svg" alt="Power BI IoT Analytics" loading="eager">
+					</div>
+				</div>
+				<div class="curved-cylinder-col" data-col-index="12">
+					<div class="curved-preview-card"
+						data-cursor="VIEW"
+						data-title="TravelBharat"
+						data-link="https://mytravelbharat.netlify.app/"
+						data-btn-text="VIEW LIVE APP"
+						data-images="[{&quot;url&quot;: &quot;assets/projects/travelbharat-1.svg&quot;, &quot;alt&quot;: &quot;TravelBharat \u2013 28 States Tourism Platform&quot;}, {&quot;url&quot;: &quot;assets/projects/travelbharat-2.svg&quot;, &quot;alt&quot;: &quot;TravelBharat \u2013 Search &amp; Filtering&quot;}, {&quot;url&quot;: &quot;assets/projects/travelbharat-3.svg&quot;, &quot;alt&quot;: &quot;TravelBharat \u2013 Full Stack Architecture&quot;}]">
+						<img src="assets/projects/travelbharat-1.svg" alt="TravelBharat" loading="eager">
+					</div>
+					<div class="curved-preview-card"
+						data-cursor="VIEW"
+						data-title="Silent SOS"
+						data-link="https://silent-sos-rho.vercel.app/"
+						data-btn-text="VIEW LIVE APP"
+						data-images="[{&quot;url&quot;: &quot;assets/projects/silent-sos-1.svg&quot;, &quot;alt&quot;: &quot;Silent SOS \u2013 One-Action Emergency App&quot;}, {&quot;url&quot;: &quot;assets/projects/silent-sos-2.svg&quot;, &quot;alt&quot;: &quot;Silent SOS \u2013 Browser Geolocation API&quot;}, {&quot;url&quot;: &quot;assets/projects/silent-sos-3.svg&quot;, &quot;alt&quot;: &quot;Silent SOS \u2013 Alert Communication Flow&quot;}]">
+						<img src="assets/projects/silent-sos-1.svg" alt="Silent SOS" loading="eager">
+					</div>
+					<div class="curved-preview-card"
+						data-cursor="VIEW"
+						data-title="Sentiment Analysis IoT"
+						data-link="#projects"
+						data-btn-text="VIEW PROJECT"
+						data-images="[{&quot;url&quot;: &quot;assets/projects/sentiment-iot-1.svg&quot;, &quot;alt&quot;: &quot;Social Media Sentiment Analysis using IoT Data&quot;}, {&quot;url&quot;: &quot;assets/projects/sentiment-iot-2.svg&quot;, &quot;alt&quot;: &quot;NLP Multi-Class Sentiment Classifier&quot;}, {&quot;url&quot;: &quot;assets/projects/sentiment-iot-3.svg&quot;, &quot;alt&quot;: &quot;Power BI Sentiment Analytics Dashboard&quot;}]">
+						<img src="assets/projects/sentiment-iot-1.svg" alt="Sentiment Analysis IoT" loading="eager">
+					</div>
+				</div>
+				<div class="curved-cylinder-col" data-col-index="13">
+					<div class="curved-preview-card"
+						data-cursor="VIEW"
+						data-title="TravelBharat Explorer"
+						data-link="https://mytravelbharat.netlify.app/"
+						data-btn-text="VIEW LIVE APP"
+						data-images="[{&quot;url&quot;: &quot;assets/projects/travelbharat-2.svg&quot;, &quot;alt&quot;: &quot;TravelBharat \u2013 State Search &amp; REST APIs&quot;}, {&quot;url&quot;: &quot;assets/projects/travelbharat-1.svg&quot;, &quot;alt&quot;: &quot;TravelBharat \u2013 28 States Overview&quot;}, {&quot;url&quot;: &quot;assets/projects/travelbharat-3.svg&quot;, &quot;alt&quot;: &quot;TravelBharat \u2013 Netlify &amp; Render&quot;}]">
+						<img src="assets/projects/travelbharat-2.svg" alt="TravelBharat Explorer" loading="eager">
+					</div>
+					<div class="curved-preview-card"
+						data-cursor="VIEW"
+						data-title="Silent SOS Geolocation"
+						data-link="https://silent-sos-rho.vercel.app/"
+						data-btn-text="VIEW LIVE APP"
+						data-images="[{&quot;url&quot;: &quot;assets/projects/silent-sos-2.svg&quot;, &quot;alt&quot;: &quot;Silent SOS \u2013 Live GPS Tracking&quot;}, {&quot;url&quot;: &quot;assets/projects/silent-sos-1.svg&quot;, &quot;alt&quot;: &quot;Silent SOS \u2013 Distress Trigger&quot;}, {&quot;url&quot;: &quot;assets/projects/silent-sos-3.svg&quot;, &quot;alt&quot;: &quot;Silent SOS \u2013 Web Communication Flow&quot;}]">
+						<img src="assets/projects/silent-sos-2.svg" alt="Silent SOS Geolocation" loading="eager">
+					</div>
+					<div class="curved-preview-card"
+						data-cursor="VIEW"
+						data-title="NLP Sentiment Engine"
+						data-link="#projects"
+						data-btn-text="VIEW PROJECT"
+						data-images="[{&quot;url&quot;: &quot;assets/projects/sentiment-iot-2.svg&quot;, &quot;alt&quot;: &quot;Python NLP Classification Model&quot;}, {&quot;url&quot;: &quot;assets/projects/sentiment-iot-1.svg&quot;, &quot;alt&quot;: &quot;Social Media &amp; IoT Stream&quot;}, {&quot;url&quot;: &quot;assets/projects/sentiment-iot-3.svg&quot;, &quot;alt&quot;: &quot;Power BI Dashboard&quot;}]">
+						<img src="assets/projects/sentiment-iot-2.svg" alt="NLP Sentiment Engine" loading="eager">
+					</div>
+				</div>
+				<div class="curved-cylinder-col" data-col-index="14">
+					<div class="curved-preview-card"
+						data-cursor="VIEW"
+						data-title="TravelBharat Architecture"
+						data-link="https://mytravelbharat.netlify.app/"
+						data-btn-text="VIEW LIVE APP"
+						data-images="[{&quot;url&quot;: &quot;assets/projects/travelbharat-3.svg&quot;, &quot;alt&quot;: &quot;React, Node.js, MongoDB Atlas, Netlify &amp; Render&quot;}, {&quot;url&quot;: &quot;assets/projects/travelbharat-1.svg&quot;, &quot;alt&quot;: &quot;TravelBharat Overview&quot;}, {&quot;url&quot;: &quot;assets/projects/travelbharat-2.svg&quot;, &quot;alt&quot;: &quot;TravelBharat Explorer&quot;}]">
+						<img src="assets/projects/travelbharat-3.svg" alt="TravelBharat Architecture" loading="eager">
+					</div>
+					<div class="curved-preview-card"
+						data-cursor="VIEW"
+						data-title="Silent SOS Dispatch"
+						data-link="https://silent-sos-rho.vercel.app/"
+						data-btn-text="VIEW LIVE APP"
+						data-images="[{&quot;url&quot;: &quot;assets/projects/silent-sos-3.svg&quot;, &quot;alt&quot;: &quot;Silent SOS \u2013 Instant Alert Pipeline&quot;}, {&quot;url&quot;: &quot;assets/projects/silent-sos-1.svg&quot;, &quot;alt&quot;: &quot;Silent SOS Overview&quot;}, {&quot;url&quot;: &quot;assets/projects/silent-sos-2.svg&quot;, &quot;alt&quot;: &quot;Silent SOS Geolocation&quot;}]">
+						<img src="assets/projects/silent-sos-3.svg" alt="Silent SOS Dispatch" loading="eager">
+					</div>
+					<div class="curved-preview-card"
+						data-cursor="VIEW"
+						data-title="Power BI IoT Analytics"
+						data-link="#projects"
+						data-btn-text="VIEW PROJECT"
+						data-images="[{&quot;url&quot;: &quot;assets/projects/sentiment-iot-3.svg&quot;, &quot;alt&quot;: &quot;Interactive Power BI Dashboards&quot;}, {&quot;url&quot;: &quot;assets/projects/sentiment-iot-1.svg&quot;, &quot;alt&quot;: &quot;IoT Sentiment Overview&quot;}, {&quot;url&quot;: &quot;assets/projects/sentiment-iot-2.svg&quot;, &quot;alt&quot;: &quot;NLP Classifier&quot;}]">
+						<img src="assets/projects/sentiment-iot-3.svg" alt="Power BI IoT Analytics" loading="eager">
+					</div>
+				</div>
+				<div class="curved-cylinder-col" data-col-index="15">
+					<div class="curved-preview-card"
+						data-cursor="VIEW"
+						data-title="TravelBharat"
+						data-link="https://mytravelbharat.netlify.app/"
+						data-btn-text="VIEW LIVE APP"
+						data-images="[{&quot;url&quot;: &quot;assets/projects/travelbharat-1.svg&quot;, &quot;alt&quot;: &quot;TravelBharat \u2013 28 States Tourism Platform&quot;}, {&quot;url&quot;: &quot;assets/projects/travelbharat-2.svg&quot;, &quot;alt&quot;: &quot;TravelBharat \u2013 Search &amp; Filtering&quot;}, {&quot;url&quot;: &quot;assets/projects/travelbharat-3.svg&quot;, &quot;alt&quot;: &quot;TravelBharat \u2013 Full Stack Architecture&quot;}]">
+						<img src="assets/projects/travelbharat-1.svg" alt="TravelBharat" loading="eager">
+					</div>
+					<div class="curved-preview-card"
+						data-cursor="VIEW"
+						data-title="Silent SOS"
+						data-link="https://silent-sos-rho.vercel.app/"
+						data-btn-text="VIEW LIVE APP"
+						data-images="[{&quot;url&quot;: &quot;assets/projects/silent-sos-1.svg&quot;, &quot;alt&quot;: &quot;Silent SOS \u2013 One-Action Emergency App&quot;}, {&quot;url&quot;: &quot;assets/projects/silent-sos-2.svg&quot;, &quot;alt&quot;: &quot;Silent SOS \u2013 Browser Geolocation API&quot;}, {&quot;url&quot;: &quot;assets/projects/silent-sos-3.svg&quot;, &quot;alt&quot;: &quot;Silent SOS \u2013 Alert Communication Flow&quot;}]">
+						<img src="assets/projects/silent-sos-1.svg" alt="Silent SOS" loading="eager">
+					</div>
+					<div class="curved-preview-card"
+						data-cursor="VIEW"
+						data-title="Sentiment Analysis IoT"
+						data-link="#projects"
+						data-btn-text="VIEW PROJECT"
+						data-images="[{&quot;url&quot;: &quot;assets/projects/sentiment-iot-1.svg&quot;, &quot;alt&quot;: &quot;Social Media Sentiment Analysis using IoT Data&quot;}, {&quot;url&quot;: &quot;assets/projects/sentiment-iot-2.svg&quot;, &quot;alt&quot;: &quot;NLP Multi-Class Sentiment Classifier&quot;}, {&quot;url&quot;: &quot;assets/projects/sentiment-iot-3.svg&quot;, &quot;alt&quot;: &quot;Power BI Sentiment Analytics Dashboard&quot;}]">
+						<img src="assets/projects/sentiment-iot-1.svg" alt="Sentiment Analysis IoT" loading="eager">
+					</div>
+				</div>
+				<div class="curved-cylinder-col" data-col-index="16">
+					<div class="curved-preview-card"
+						data-cursor="VIEW"
+						data-title="TravelBharat Explorer"
+						data-link="https://mytravelbharat.netlify.app/"
+						data-btn-text="VIEW LIVE APP"
+						data-images="[{&quot;url&quot;: &quot;assets/projects/travelbharat-2.svg&quot;, &quot;alt&quot;: &quot;TravelBharat \u2013 State Search &amp; REST APIs&quot;}, {&quot;url&quot;: &quot;assets/projects/travelbharat-1.svg&quot;, &quot;alt&quot;: &quot;TravelBharat \u2013 28 States Overview&quot;}, {&quot;url&quot;: &quot;assets/projects/travelbharat-3.svg&quot;, &quot;alt&quot;: &quot;TravelBharat \u2013 Netlify &amp; Render&quot;}]">
+						<img src="assets/projects/travelbharat-2.svg" alt="TravelBharat Explorer" loading="eager">
+					</div>
+					<div class="curved-preview-card"
+						data-cursor="VIEW"
+						data-title="Silent SOS Geolocation"
+						data-link="https://silent-sos-rho.vercel.app/"
+						data-btn-text="VIEW LIVE APP"
+						data-images="[{&quot;url&quot;: &quot;assets/projects/silent-sos-2.svg&quot;, &quot;alt&quot;: &quot;Silent SOS \u2013 Live GPS Tracking&quot;}, {&quot;url&quot;: &quot;assets/projects/silent-sos-1.svg&quot;, &quot;alt&quot;: &quot;Silent SOS \u2013 Distress Trigger&quot;}, {&quot;url&quot;: &quot;assets/projects/silent-sos-3.svg&quot;, &quot;alt&quot;: &quot;Silent SOS \u2013 Web Communication Flow&quot;}]">
+						<img src="assets/projects/silent-sos-2.svg" alt="Silent SOS Geolocation" loading="eager">
+					</div>
+					<div class="curved-preview-card"
+						data-cursor="VIEW"
+						data-title="NLP Sentiment Engine"
+						data-link="#projects"
+						data-btn-text="VIEW PROJECT"
+						data-images="[{&quot;url&quot;: &quot;assets/projects/sentiment-iot-2.svg&quot;, &quot;alt&quot;: &quot;Python NLP Classification Model&quot;}, {&quot;url&quot;: &quot;assets/projects/sentiment-iot-1.svg&quot;, &quot;alt&quot;: &quot;Social Media &amp; IoT Stream&quot;}, {&quot;url&quot;: &quot;assets/projects/sentiment-iot-3.svg&quot;, &quot;alt&quot;: &quot;Power BI Dashboard&quot;}]">
+						<img src="assets/projects/sentiment-iot-2.svg" alt="NLP Sentiment Engine" loading="eager">
+					</div>
+				</div>
+				<div class="curved-cylinder-col" data-col-index="17">
+					<div class="curved-preview-card"
+						data-cursor="VIEW"
+						data-title="TravelBharat Architecture"
+						data-link="https://mytravelbharat.netlify.app/"
+						data-btn-text="VIEW LIVE APP"
+						data-images="[{&quot;url&quot;: &quot;assets/projects/travelbharat-3.svg&quot;, &quot;alt&quot;: &quot;React, Node.js, MongoDB Atlas, Netlify &amp; Render&quot;}, {&quot;url&quot;: &quot;assets/projects/travelbharat-1.svg&quot;, &quot;alt&quot;: &quot;TravelBharat Overview&quot;}, {&quot;url&quot;: &quot;assets/projects/travelbharat-2.svg&quot;, &quot;alt&quot;: &quot;TravelBharat Explorer&quot;}]">
+						<img src="assets/projects/travelbharat-3.svg" alt="TravelBharat Architecture" loading="eager">
+					</div>
+					<div class="curved-preview-card"
+						data-cursor="VIEW"
+						data-title="Silent SOS Dispatch"
+						data-link="https://silent-sos-rho.vercel.app/"
+						data-btn-text="VIEW LIVE APP"
+						data-images="[{&quot;url&quot;: &quot;assets/projects/silent-sos-3.svg&quot;, &quot;alt&quot;: &quot;Silent SOS \u2013 Instant Alert Pipeline&quot;}, {&quot;url&quot;: &quot;assets/projects/silent-sos-1.svg&quot;, &quot;alt&quot;: &quot;Silent SOS Overview&quot;}, {&quot;url&quot;: &quot;assets/projects/silent-sos-2.svg&quot;, &quot;alt&quot;: &quot;Silent SOS Geolocation&quot;}]">
+						<img src="assets/projects/silent-sos-3.svg" alt="Silent SOS Dispatch" loading="eager">
+					</div>
+					<div class="curved-preview-card"
+						data-cursor="VIEW"
+						data-title="Power BI IoT Analytics"
+						data-link="#projects"
+						data-btn-text="VIEW PROJECT"
+						data-images="[{&quot;url&quot;: &quot;assets/projects/sentiment-iot-3.svg&quot;, &quot;alt&quot;: &quot;Interactive Power BI Dashboards&quot;}, {&quot;url&quot;: &quot;assets/projects/sentiment-iot-1.svg&quot;, &quot;alt&quot;: &quot;IoT Sentiment Overview&quot;}, {&quot;url&quot;: &quot;assets/projects/sentiment-iot-2.svg&quot;, &quot;alt&quot;: &quot;NLP Classifier&quot;}]">
+						<img src="assets/projects/sentiment-iot-3.svg" alt="Power BI IoT Analytics" loading="eager">
+					</div>
+				</div>
+			</div>
+		</div>
+
+		<!-- Calibrated Dark Protective Gradient (Extended to reach above headline group for supreme contrast) -->
+		<div class="pointer-events-none absolute bottom-0 left-0 right-0 h-[460px] sm:h-[520px] bg-gradient-to-t from-black via-black/90 via-black/45 to-transparent z-[15]"></div>
+
+		<!-- Lower Hero: Giant Headline & Action Group (Reference Screenshot 1) -->
+		<div id="hero-headline-group" class="relative z-[20] max-w-7xl mx-auto px-6 text-center space-y-3 pointer-events-none mt-auto pb-6">
+			<!-- Lead Tagline Badge: Above H1, beautifully frosted, radiant ambient dot, properly visible -->
+			<div class="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full bg-black/70 border border-white/20 backdrop-blur-xl shadow-[0_4px_24px_rgba(0,0,0,0.8),0_0_15px_rgba(34,211,238,0.15)] pointer-events-auto">
+				<span class="w-2 h-2 rounded-full bg-cyan-400 shadow-[0_0_8px_#22d3ee] animate-pulse"></span>
+				<span class="text-xs sm:text-[13px] font-mono uppercase tracking-[0.25em] text-slate-200 font-semibold select-none drop-shadow-[0_2px_8px_rgba(0,0,0,0.9)]">
+					FULL STACK DEVELOPER • VARANASI, UP				</span>
+			</div>
+
+			<!-- Giant Condensed Title (With Calibrated Reduced Dark Shadow) -->
+			<h1 id="hero-title" class="nbk-giant-title text-white tracking-tighter m-0 drop-shadow-[0_4px_25px_rgba(0,0,0,0.9)]">
+				DESIGN. BUILD. DEPLOY.
+			</h1>
+
+			<!-- Subtitle Text: Catchy Handwritten Script Tagline -->
+			<p class="nbk-script-subtitle text-slate-100 m-0 drop-shadow-[0_2px_15px_rgba(0,0,0,0.9)] max-w-3xl mx-auto leading-tight">
+				<span class="block">Turning bold ideas into fast, living web experiences —</span>
+				<span class="block text-cyan-300">crafted cleanly, shipped to production.</span>
+			</p>
+
+			<!-- Prominent Hero Action Button -->
+			<div class="pt-2 pointer-events-auto">
+				<a href="#projects" class="nbk-pill-btn group">
+					<span>Explore Projects</span>
+				</a>
+			</div>
+		</div>
+	</section>
+
+	<!-- 2. Second Fold: Approach (Capabilities & Craft) -->
+	<section id="approach" class="relative bg-transparent select-none w-full z-10" aria-label="Capabilities &amp; Craft">
+		<span id="capabilities" class="pointer-events-none absolute -top-24 opacity-0" aria-hidden="true"></span>
+		
+		<!-- Subtle Radial Ambient Aura -->
+		<div class="pointer-events-none absolute inset-0 flex items-center justify-center">
+			<div class="w-[550px] sm:w-[850px] h-[550px] sm:h-[850px] rounded-full bg-gradient-to-tr from-purple-900/20 via-cyan-950/15 to-transparent blur-3xl opacity-80"></div>
+		</div>
+
+		<div class="text-drop-stage relative z-10 max-w-5xl mx-auto px-6 text-center pt-28 sm:pt-40 pb-12 sm:pb-16">
+			<!-- Greeting Lead: Extra Large & Highly Visible -->
+			<h2 class="text-6xl sm:text-8xl md:text-9xl lg:text-[10rem] font-black font-['Outfit'] tracking-tighter text-white m-0 leading-[0.95] flex flex-col items-center justify-center">
+				<span class="text-drop__line block select-none">Hi, I&#039;m</span>
+				<span class="text-drop__line block text-cyan-400 drop-shadow-[0_0_45px_rgba(6,182,212,0.65)] select-none">Hem Shukla.</span>
+			</h2>
+		</div>
+
+		<!-- Arc Carousel Cards: FULL WIDTH Pinned on Scroll Down -->
+		<div id="points-pin-wrapper" class="relative w-full py-8 select-none overflow-hidden touch-pan-y" data-cursor="DRAG">
+			<div class="arc-cards-container relative flex items-center justify-center min-h-[680px] sm:min-h-[700px] md:min-h-[720px] lg:min-h-[740px] w-full overflow-visible">
+					<div class="arc-card absolute w-[88vw] max-w-[360px] sm:max-w-[440px] md:max-w-[490px] lg:max-w-[530px] min-h-[640px] pt-7 sm:pt-8 pb-5 sm:pb-6 px-5 sm:px-7 rounded-[2.5rem] bg-[#131126] text-white shadow-[0_25px_60px_-15px_rgba(139,92,246,0.3)] border border-violet-500/30 flex flex-col items-center text-center group" data-card-index="0">
+						<div class="flex items-center justify-center shrink-0">
+							<span class="inline-flex items-center justify-center h-6 px-3.5 rounded-full border text-[10px] font-mono tracking-[0.25em] uppercase font-bold leading-none bg-violet-500/15 border-violet-400/30 text-violet-300">
+								PROGRAMMING
+							</span>
+						</div>
+
+						<div class="w-10 h-10 sm:w-11 sm:h-11 rounded-2xl bg-white/[0.04] border border-white/10 flex items-center justify-center shadow-inner mt-5 sm:mt-6 group-hover:scale-105 transition-transform duration-300 shrink-0" aria-hidden="true">
+							<svg class="w-5 h-5 text-violet-400" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8"><path stroke-linecap="round" stroke-linejoin="round" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"/></svg>
+						</div>
+
+						<div class="mt-2.5 sm:mt-3 min-h-[3.5rem] sm:min-h-[4.5rem] md:min-h-[5.5rem] lg:min-h-[5.8rem] flex items-center justify-center w-full px-2 shrink-0">
+							<h3 class="chroma-heading text-2xl sm:text-3xl md:text-[2.15rem] lg:text-[2.5rem] font-bold font-['Outfit'] tracking-tight text-white leading-[1.18] m-0">
+								Core Languages &amp; Logic
+							</h3>
+						</div>
+
+						<div class="mt-3.5 sm:mt-4 min-h-[3.75rem] sm:min-h-[4.25rem] flex items-center justify-center w-full px-1 shrink-0">
+							<p class="text-xs sm:text-sm text-slate-200 font-normal leading-relaxed max-w-md m-0">
+								Strong algorithmic problem-solving and clean software foundations across Python, JavaScript, C++, HTML5, and CSS3.
+							</p>
+						</div>
+
+						<div class="mt-auto w-full flex flex-col items-center shrink-0">
+							<div class="chip-fan-deck" aria-label="Core technologies">
+								<div class="chip-tile" style="transform: rotate(-10deg) translateY(10px); z-index: 1;">
+									<div class="chip-tile-icon">
+										<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" class="text-violet-400"><path stroke-linecap="round" stroke-linejoin="round" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"/></svg>
+									</div>
+									<span class="chip-tile-label">Python</span>
+								</div>
+								<div class="chip-tile" style="transform: rotate(-5deg) translateY(3px); z-index: 2;">
+									<div class="chip-tile-icon">
+										<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" class="text-violet-400"><path stroke-linecap="round" stroke-linejoin="round" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"/></svg>
+									</div>
+									<span class="chip-tile-label">JavaScript</span>
+								</div>
+								<div class="chip-tile" style="transform: rotate(0deg) translateY(0px); z-index: 5;">
+									<div class="chip-tile-icon">
+										<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" class="text-violet-400"><path stroke-linecap="round" stroke-linejoin="round" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"/></svg>
+									</div>
+									<span class="chip-tile-label">C++</span>
+								</div>
+								<div class="chip-tile" style="transform: rotate(5deg) translateY(3px); z-index: 2;">
+									<div class="chip-tile-icon">
+										<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" class="text-violet-400"><path stroke-linecap="round" stroke-linejoin="round" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"/></svg>
+									</div>
+									<span class="chip-tile-label">HTML5</span>
+								</div>
+								<div class="chip-tile" style="transform: rotate(10deg) translateY(10px); z-index: 1;">
+									<div class="chip-tile-icon">
+										<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" class="text-violet-400"><path stroke-linecap="round" stroke-linejoin="round" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"/></svg>
+									</div>
+									<span class="chip-tile-label">CSS3</span>
+								</div>
+							</div>
+
+							<div class="mt-4 sm:mt-4.5 pb-1 shrink-0 relative z-20 pointer-events-auto">
+								<a href="#how-i-work" class="nbk-pill-btn group text-xs relative z-20 pointer-events-auto" data-cursor="VIEW">
+									<span>Explore Education</span>
+								</a>
+							</div>
+						</div>
+					</div>
+					<div class="arc-card absolute w-[88vw] max-w-[360px] sm:max-w-[440px] md:max-w-[490px] lg:max-w-[530px] min-h-[640px] pt-7 sm:pt-8 pb-5 sm:pb-6 px-5 sm:px-7 rounded-[2.5rem] bg-[#0d141e] text-white shadow-[0_25px_60px_-15px_rgba(6,182,212,0.3)] border border-cyan-500/30 flex flex-col items-center text-center group" data-card-index="1">
+						<div class="flex items-center justify-center shrink-0">
+							<span class="inline-flex items-center justify-center h-6 px-3.5 rounded-full border text-[10px] font-mono tracking-[0.25em] uppercase font-bold leading-none bg-cyan-500/15 border-cyan-400/30 text-cyan-300">
+								FRONTEND
+							</span>
+						</div>
+
+						<div class="w-10 h-10 sm:w-11 sm:h-11 rounded-2xl bg-white/[0.04] border border-white/10 flex items-center justify-center shadow-inner mt-5 sm:mt-6 group-hover:scale-105 transition-transform duration-300 shrink-0" aria-hidden="true">
+							<svg class="w-5 h-5 text-cyan-400" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M8 20h8M12 18v2"/></svg>
+						</div>
+
+						<div class="mt-2.5 sm:mt-3 min-h-[3.5rem] sm:min-h-[4.5rem] md:min-h-[5.5rem] lg:min-h-[5.8rem] flex items-center justify-center w-full px-2 shrink-0">
+							<h3 class="chroma-heading text-2xl sm:text-3xl md:text-[2.15rem] lg:text-[2.5rem] font-bold font-['Outfit'] tracking-tight text-white leading-[1.18] m-0">
+								React.js &amp; Responsive Web
+							</h3>
+						</div>
+
+						<div class="mt-3.5 sm:mt-4 min-h-[3.75rem] sm:min-h-[4.25rem] flex items-center justify-center w-full px-1 shrink-0">
+							<p class="text-xs sm:text-sm text-slate-200 font-normal leading-relaxed max-w-md m-0">
+								Building fast, interactive, mobile-first web interfaces with React.js, Bootstrap, modern CSS, and browser Geolocation APIs.
+							</p>
+						</div>
+
+						<div class="mt-auto w-full flex flex-col items-center shrink-0">
+							<div class="chip-fan-deck" aria-label="Core technologies">
+								<div class="chip-tile" style="transform: rotate(-10deg) translateY(10px); z-index: 1;">
+									<div class="chip-tile-icon">
+										<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" class="text-cyan-400"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M8 20h8M12 18v2"/></svg>
+									</div>
+									<span class="chip-tile-label">React.js</span>
+								</div>
+								<div class="chip-tile" style="transform: rotate(-5deg) translateY(3px); z-index: 2;">
+									<div class="chip-tile-icon">
+										<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" class="text-cyan-400"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M8 20h8M12 18v2"/></svg>
+									</div>
+									<span class="chip-tile-label">JavaScript</span>
+								</div>
+								<div class="chip-tile" style="transform: rotate(0deg) translateY(0px); z-index: 5;">
+									<div class="chip-tile-icon">
+										<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" class="text-cyan-400"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M8 20h8M12 18v2"/></svg>
+									</div>
+									<span class="chip-tile-label">Bootstrap</span>
+								</div>
+								<div class="chip-tile" style="transform: rotate(5deg) translateY(3px); z-index: 2;">
+									<div class="chip-tile-icon">
+										<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" class="text-cyan-400"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M8 20h8M12 18v2"/></svg>
+									</div>
+									<span class="chip-tile-label">Responsive</span>
+								</div>
+								<div class="chip-tile" style="transform: rotate(10deg) translateY(10px); z-index: 1;">
+									<div class="chip-tile-icon">
+										<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" class="text-cyan-400"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M8 20h8M12 18v2"/></svg>
+									</div>
+									<span class="chip-tile-label">CSS3</span>
+								</div>
+							</div>
+
+							<div class="mt-4 sm:mt-4.5 pb-1 shrink-0 relative z-20 pointer-events-auto">
+								<a href="#projects" class="nbk-pill-btn group text-xs relative z-20 pointer-events-auto" data-cursor="VIEW">
+									<span>View Frontend Work</span>
+								</a>
+							</div>
+						</div>
+					</div>
+					<div class="arc-card absolute w-[88vw] max-w-[360px] sm:max-w-[440px] md:max-w-[490px] lg:max-w-[530px] min-h-[640px] pt-7 sm:pt-8 pb-5 sm:pb-6 px-5 sm:px-7 rounded-[2.5rem] bg-[#091b17] text-white shadow-[0_25px_60px_-15px_rgba(16,185,129,0.3)] border border-emerald-500/30 flex flex-col items-center text-center group" data-card-index="2">
+						<div class="flex items-center justify-center shrink-0">
+							<span class="inline-flex items-center justify-center h-6 px-3.5 rounded-full border text-[10px] font-mono tracking-[0.25em] uppercase font-bold leading-none bg-emerald-500/15 border-emerald-400/30 text-emerald-300">
+								BACKEND &amp; APIS
+							</span>
+						</div>
+
+						<div class="w-10 h-10 sm:w-11 sm:h-11 rounded-2xl bg-white/[0.04] border border-white/10 flex items-center justify-center shadow-inner mt-5 sm:mt-6 group-hover:scale-105 transition-transform duration-300 shrink-0" aria-hidden="true">
+							<svg class="w-5 h-5 text-emerald-400" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8"><path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+						</div>
+
+						<div class="mt-2.5 sm:mt-3 min-h-[3.5rem] sm:min-h-[4.5rem] md:min-h-[5.5rem] lg:min-h-[5.8rem] flex items-center justify-center w-full px-2 shrink-0">
+							<h3 class="chroma-heading text-2xl sm:text-3xl md:text-[2.15rem] lg:text-[2.5rem] font-bold font-['Outfit'] tracking-tight text-white leading-[1.18] m-0">
+								Node.js, Express &amp; FastAPI
+							</h3>
+						</div>
+
+						<div class="mt-3.5 sm:mt-4 min-h-[3.75rem] sm:min-h-[4.25rem] flex items-center justify-center w-full px-1 shrink-0">
+							<p class="text-xs sm:text-sm text-slate-200 font-normal leading-relaxed max-w-md m-0">
+								Architecting scalable REST APIs, server-side routes, search/filtering logic, and Python Full Stack backends with FastAPI and SQLAlchemy.
+							</p>
+						</div>
+
+						<div class="mt-auto w-full flex flex-col items-center shrink-0">
+							<div class="chip-fan-deck" aria-label="Core technologies">
+								<div class="chip-tile" style="transform: rotate(-10deg) translateY(10px); z-index: 1;">
+									<div class="chip-tile-icon">
+										<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" class="text-emerald-400"><path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+									</div>
+									<span class="chip-tile-label">Node.js</span>
+								</div>
+								<div class="chip-tile" style="transform: rotate(-5deg) translateY(3px); z-index: 2;">
+									<div class="chip-tile-icon">
+										<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" class="text-emerald-400"><path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+									</div>
+									<span class="chip-tile-label">Express.js</span>
+								</div>
+								<div class="chip-tile" style="transform: rotate(0deg) translateY(0px); z-index: 5;">
+									<div class="chip-tile-icon">
+										<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" class="text-emerald-400"><path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+									</div>
+									<span class="chip-tile-label">REST APIs</span>
+								</div>
+								<div class="chip-tile" style="transform: rotate(5deg) translateY(3px); z-index: 2;">
+									<div class="chip-tile-icon">
+										<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" class="text-emerald-400"><path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+									</div>
+									<span class="chip-tile-label">FastAPI</span>
+								</div>
+								<div class="chip-tile" style="transform: rotate(10deg) translateY(10px); z-index: 1;">
+									<div class="chip-tile-icon">
+										<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" class="text-emerald-400"><path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+									</div>
+									<span class="chip-tile-label">SQLAlchemy</span>
+								</div>
+							</div>
+
+							<div class="mt-4 sm:mt-4.5 pb-1 shrink-0 relative z-20 pointer-events-auto">
+								<a href="#experience" class="nbk-pill-btn group text-xs relative z-20 pointer-events-auto" data-cursor="VIEW">
+									<span>View Internships</span>
+								</a>
+							</div>
+						</div>
+					</div>
+					<div class="arc-card absolute w-[88vw] max-w-[360px] sm:max-w-[440px] md:max-w-[490px] lg:max-w-[530px] min-h-[640px] pt-7 sm:pt-8 pb-5 sm:pb-6 px-5 sm:px-7 rounded-[2.5rem] bg-[#181508] text-white shadow-[0_25px_60px_-15px_rgba(245,158,11,0.3)] border border-amber-500/30 flex flex-col items-center text-center group" data-card-index="3">
+						<div class="flex items-center justify-center shrink-0">
+							<span class="inline-flex items-center justify-center h-6 px-3.5 rounded-full border text-[10px] font-mono tracking-[0.25em] uppercase font-bold leading-none bg-amber-500/15 border-amber-400/30 text-amber-300">
+								DATABASE &amp; CLOUD
+							</span>
+						</div>
+
+						<div class="w-10 h-10 sm:w-11 sm:h-11 rounded-2xl bg-white/[0.04] border border-white/10 flex items-center justify-center shadow-inner mt-5 sm:mt-6 group-hover:scale-105 transition-transform duration-300 shrink-0" aria-hidden="true">
+							<svg class="w-5 h-5 text-amber-400" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/></svg>
+						</div>
+
+						<div class="mt-2.5 sm:mt-3 min-h-[3.5rem] sm:min-h-[4.5rem] md:min-h-[5.5rem] lg:min-h-[5.8rem] flex items-center justify-center w-full px-2 shrink-0">
+							<h3 class="chroma-heading text-2xl sm:text-3xl md:text-[2.15rem] lg:text-[2.5rem] font-bold font-['Outfit'] tracking-tight text-white leading-[1.18] m-0">
+								MongoDB Atlas, MySQL &amp; Deploy
+							</h3>
+						</div>
+
+						<div class="mt-3.5 sm:mt-4 min-h-[3.75rem] sm:min-h-[4.25rem] flex items-center justify-center w-full px-1 shrink-0">
+							<p class="text-xs sm:text-sm text-slate-200 font-normal leading-relaxed max-w-md m-0">
+								Structured relational and NoSQL data management with MongoDB Atlas &amp; MySQL, plus production cloud deployments on Netlify, Render, and Vercel.
+							</p>
+						</div>
+
+						<div class="mt-auto w-full flex flex-col items-center shrink-0">
+							<div class="chip-fan-deck" aria-label="Core technologies">
+								<div class="chip-tile" style="transform: rotate(-10deg) translateY(10px); z-index: 1;">
+									<div class="chip-tile-icon">
+										<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" class="text-amber-400"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/></svg>
+									</div>
+									<span class="chip-tile-label">MongoDB</span>
+								</div>
+								<div class="chip-tile" style="transform: rotate(-5deg) translateY(3px); z-index: 2;">
+									<div class="chip-tile-icon">
+										<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" class="text-amber-400"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/></svg>
+									</div>
+									<span class="chip-tile-label">MySQL</span>
+								</div>
+								<div class="chip-tile" style="transform: rotate(0deg) translateY(0px); z-index: 5;">
+									<div class="chip-tile-icon">
+										<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" class="text-amber-400"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/></svg>
+									</div>
+									<span class="chip-tile-label">Netlify</span>
+								</div>
+								<div class="chip-tile" style="transform: rotate(5deg) translateY(3px); z-index: 2;">
+									<div class="chip-tile-icon">
+										<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" class="text-amber-400"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/></svg>
+									</div>
+									<span class="chip-tile-label">Render</span>
+								</div>
+								<div class="chip-tile" style="transform: rotate(10deg) translateY(10px); z-index: 1;">
+									<div class="chip-tile-icon">
+										<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" class="text-amber-400"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/></svg>
+									</div>
+									<span class="chip-tile-label">Vercel</span>
+								</div>
+							</div>
+
+							<div class="mt-4 sm:mt-4.5 pb-1 shrink-0 relative z-20 pointer-events-auto">
+								<a href="#projects" class="nbk-pill-btn group text-xs relative z-20 pointer-events-auto" data-cursor="VIEW">
+									<span>View Live Apps</span>
+								</a>
+							</div>
+						</div>
+					</div>
+					<div class="arc-card absolute w-[88vw] max-w-[360px] sm:max-w-[440px] md:max-w-[490px] lg:max-w-[530px] min-h-[640px] pt-7 sm:pt-8 pb-5 sm:pb-6 px-5 sm:px-7 rounded-[2.5rem] bg-[#1a0c10] text-white shadow-[0_25px_60px_-15px_rgba(244,63,94,0.3)] border border-rose-500/30 flex flex-col items-center text-center group" data-card-index="4">
+						<div class="flex items-center justify-center shrink-0">
+							<span class="inline-flex items-center justify-center h-6 px-3.5 rounded-full border text-[10px] font-mono tracking-[0.25em] uppercase font-bold leading-none bg-rose-500/15 border-rose-400/30 text-rose-300">
+								DATA ANALYTICS
+							</span>
+						</div>
+
+						<div class="w-10 h-10 sm:w-11 sm:h-11 rounded-2xl bg-white/[0.04] border border-white/10 flex items-center justify-center shadow-inner mt-5 sm:mt-6 group-hover:scale-105 transition-transform duration-300 shrink-0" aria-hidden="true">
+							<svg class="w-5 h-5 text-rose-400" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8"><path d="M18 20V10M12 20V4M6 20v-6"/></svg>
+						</div>
+
+						<div class="mt-2.5 sm:mt-3 min-h-[3.5rem] sm:min-h-[4.5rem] md:min-h-[5.5rem] lg:min-h-[5.8rem] flex items-center justify-center w-full px-2 shrink-0">
+							<h3 class="chroma-heading text-2xl sm:text-3xl md:text-[2.15rem] lg:text-[2.5rem] font-bold font-['Outfit'] tracking-tight text-white leading-[1.18] m-0">
+								NLP, Power BI &amp; Python Data
+							</h3>
+						</div>
+
+						<div class="mt-3.5 sm:mt-4 min-h-[3.75rem] sm:min-h-[4.25rem] flex items-center justify-center w-full px-1 shrink-0">
+							<p class="text-xs sm:text-sm text-slate-200 font-normal leading-relaxed max-w-md m-0">
+								Processing real-time &amp; historical IoT and social datasets using Pandas, NumPy, NLP, Machine Learning, Excel, and Power BI dashboards.
+							</p>
+						</div>
+
+						<div class="mt-auto w-full flex flex-col items-center shrink-0">
+							<div class="chip-fan-deck" aria-label="Core technologies">
+								<div class="chip-tile" style="transform: rotate(-10deg) translateY(10px); z-index: 1;">
+									<div class="chip-tile-icon">
+										<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" class="text-rose-400"><path d="M18 20V10M12 20V4M6 20v-6"/></svg>
+									</div>
+									<span class="chip-tile-label">Power BI</span>
+								</div>
+								<div class="chip-tile" style="transform: rotate(-5deg) translateY(3px); z-index: 2;">
+									<div class="chip-tile-icon">
+										<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" class="text-rose-400"><path d="M18 20V10M12 20V4M6 20v-6"/></svg>
+									</div>
+									<span class="chip-tile-label">Pandas</span>
+								</div>
+								<div class="chip-tile" style="transform: rotate(0deg) translateY(0px); z-index: 5;">
+									<div class="chip-tile-icon">
+										<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" class="text-rose-400"><path d="M18 20V10M12 20V4M6 20v-6"/></svg>
+									</div>
+									<span class="chip-tile-label">NumPy</span>
+								</div>
+								<div class="chip-tile" style="transform: rotate(5deg) translateY(3px); z-index: 2;">
+									<div class="chip-tile-icon">
+										<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" class="text-rose-400"><path d="M18 20V10M12 20V4M6 20v-6"/></svg>
+									</div>
+									<span class="chip-tile-label">NLP / ML</span>
+								</div>
+								<div class="chip-tile" style="transform: rotate(10deg) translateY(10px); z-index: 1;">
+									<div class="chip-tile-icon">
+										<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" class="text-rose-400"><path d="M18 20V10M12 20V4M6 20v-6"/></svg>
+									</div>
+									<span class="chip-tile-label">Excel</span>
+								</div>
+							</div>
+
+							<div class="mt-4 sm:mt-4.5 pb-1 shrink-0 relative z-20 pointer-events-auto">
+								<a href="#projects" class="nbk-pill-btn group text-xs relative z-20 pointer-events-auto" data-cursor="VIEW">
+									<span>See Analytics Project</span>
+								</a>
+							</div>
+						</div>
+					</div>
+					<div class="arc-card absolute w-[88vw] max-w-[360px] sm:max-w-[440px] md:max-w-[490px] lg:max-w-[530px] min-h-[640px] pt-7 sm:pt-8 pb-5 sm:pb-6 px-5 sm:px-7 rounded-[2.5rem] bg-[#091428] text-white shadow-[0_25px_60px_-15px_rgba(59,130,246,0.3)] border border-blue-500/30 flex flex-col items-center text-center group" data-card-index="5">
+						<div class="flex items-center justify-center shrink-0">
+							<span class="inline-flex items-center justify-center h-6 px-3.5 rounded-full border text-[10px] font-mono tracking-[0.25em] uppercase font-bold leading-none bg-blue-500/15 border-blue-400/30 text-blue-300">
+								AI &amp; WORKFLOW
+							</span>
+						</div>
+
+						<div class="w-10 h-10 sm:w-11 sm:h-11 rounded-2xl bg-white/[0.04] border border-white/10 flex items-center justify-center shadow-inner mt-5 sm:mt-6 group-hover:scale-105 transition-transform duration-300 shrink-0" aria-hidden="true">
+							<svg class="w-5 h-5 text-blue-400" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8"><path d="M12 2v4m0 12v4M2 12h4m12 0h4m-3.17-6.83l-2.83 2.83m-8 8l-2.83 2.83m0-13.66l2.83 2.83m8 8l2.83 2.83"/></svg>
+						</div>
+
+						<div class="mt-2.5 sm:mt-3 min-h-[3.5rem] sm:min-h-[4.5rem] md:min-h-[5.5rem] lg:min-h-[5.8rem] flex items-center justify-center w-full px-2 shrink-0">
+							<h3 class="chroma-heading text-2xl sm:text-3xl md:text-[2.15rem] lg:text-[2.5rem] font-bold font-['Outfit'] tracking-tight text-white leading-[1.18] m-0">
+								Generative AI &amp; Dev Tools
+							</h3>
+						</div>
+
+						<div class="mt-3.5 sm:mt-4 min-h-[3.75rem] sm:min-h-[4.25rem] flex items-center justify-center w-full px-1 shrink-0">
+							<p class="text-xs sm:text-sm text-slate-200 font-normal leading-relaxed max-w-md m-0">
+								Certified in Generative AI with Snowflake Cortex, Prompt Engineering, AI Automation, alongside Git, GitHub, VS Code, and teamwork.
+							</p>
+						</div>
+
+						<div class="mt-auto w-full flex flex-col items-center shrink-0">
+							<div class="chip-fan-deck" aria-label="Core technologies">
+								<div class="chip-tile" style="transform: rotate(-10deg) translateY(10px); z-index: 1;">
+									<div class="chip-tile-icon">
+										<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" class="text-blue-400"><path d="M12 2v4m0 12v4M2 12h4m12 0h4m-3.17-6.83l-2.83 2.83m-8 8l-2.83 2.83m0-13.66l2.83 2.83m8 8l2.83 2.83"/></svg>
+									</div>
+									<span class="chip-tile-label">Gen AI</span>
+								</div>
+								<div class="chip-tile" style="transform: rotate(-5deg) translateY(3px); z-index: 2;">
+									<div class="chip-tile-icon">
+										<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" class="text-blue-400"><path d="M12 2v4m0 12v4M2 12h4m12 0h4m-3.17-6.83l-2.83 2.83m-8 8l-2.83 2.83m0-13.66l2.83 2.83m8 8l2.83 2.83"/></svg>
+									</div>
+									<span class="chip-tile-label">Prompts</span>
+								</div>
+								<div class="chip-tile" style="transform: rotate(0deg) translateY(0px); z-index: 5;">
+									<div class="chip-tile-icon">
+										<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" class="text-blue-400"><path d="M12 2v4m0 12v4M2 12h4m12 0h4m-3.17-6.83l-2.83 2.83m-8 8l-2.83 2.83m0-13.66l2.83 2.83m8 8l2.83 2.83"/></svg>
+									</div>
+									<span class="chip-tile-label">Snowflake</span>
+								</div>
+								<div class="chip-tile" style="transform: rotate(5deg) translateY(3px); z-index: 2;">
+									<div class="chip-tile-icon">
+										<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" class="text-blue-400"><path d="M12 2v4m0 12v4M2 12h4m12 0h4m-3.17-6.83l-2.83 2.83m-8 8l-2.83 2.83m0-13.66l2.83 2.83m8 8l2.83 2.83"/></svg>
+									</div>
+									<span class="chip-tile-label">Git</span>
+								</div>
+								<div class="chip-tile" style="transform: rotate(10deg) translateY(10px); z-index: 1;">
+									<div class="chip-tile-icon">
+										<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" class="text-blue-400"><path d="M12 2v4m0 12v4M2 12h4m12 0h4m-3.17-6.83l-2.83 2.83m-8 8l-2.83 2.83m0-13.66l2.83 2.83m8 8l2.83 2.83"/></svg>
+									</div>
+									<span class="chip-tile-label">GitHub</span>
+								</div>
+							</div>
+
+							<div class="mt-4 sm:mt-4.5 pb-1 shrink-0 relative z-20 pointer-events-auto">
+								<a href="#achievements" class="nbk-pill-btn group text-xs relative z-20 pointer-events-auto" data-cursor="VIEW">
+									<span>View Certifications</span>
+								</a>
+							</div>
+						</div>
+					</div>
+			</div>
+
+			<div class="flex items-center justify-center pt-8 pb-2 relative z-10">
+				<div id="points-dots" class="flex items-center gap-1 sm:gap-2" role="tablist" aria-label="Skills slider navigation">
+						<button type="button" role="tab" aria-selected="true" class="points-dot min-w-[32px] min-h-[32px] p-2 flex items-center justify-center cursor-pointer border-0 bg-transparent focus:outline-none" data-index="0" aria-label="Skill 1: PROGRAMMING">
+							<span class="points-dot-inner w-8 sm:w-10 h-2 sm:h-2.5 rounded-full bg-white shadow-[0_0_12px_rgba(255,255,255,0.85)] transition-all duration-300 block pointer-events-none"></span>
+						</button>
+						<button type="button" role="tab" aria-selected="false" class="points-dot min-w-[32px] min-h-[32px] p-2 flex items-center justify-center cursor-pointer border-0 bg-transparent focus:outline-none" data-index="1" aria-label="Skill 2: FRONTEND">
+							<span class="points-dot-inner w-2 sm:w-2.5 h-2 sm:h-2.5 rounded-full bg-white/30 hover:bg-white/60 transition-all duration-300 block pointer-events-none"></span>
+						</button>
+						<button type="button" role="tab" aria-selected="false" class="points-dot min-w-[32px] min-h-[32px] p-2 flex items-center justify-center cursor-pointer border-0 bg-transparent focus:outline-none" data-index="2" aria-label="Skill 3: BACKEND &amp; APIS">
+							<span class="points-dot-inner w-2 sm:w-2.5 h-2 sm:h-2.5 rounded-full bg-white/30 hover:bg-white/60 transition-all duration-300 block pointer-events-none"></span>
+						</button>
+						<button type="button" role="tab" aria-selected="false" class="points-dot min-w-[32px] min-h-[32px] p-2 flex items-center justify-center cursor-pointer border-0 bg-transparent focus:outline-none" data-index="3" aria-label="Skill 4: DATABASE &amp; CLOUD">
+							<span class="points-dot-inner w-2 sm:w-2.5 h-2 sm:h-2.5 rounded-full bg-white/30 hover:bg-white/60 transition-all duration-300 block pointer-events-none"></span>
+						</button>
+						<button type="button" role="tab" aria-selected="false" class="points-dot min-w-[32px] min-h-[32px] p-2 flex items-center justify-center cursor-pointer border-0 bg-transparent focus:outline-none" data-index="4" aria-label="Skill 5: DATA ANALYTICS">
+							<span class="points-dot-inner w-2 sm:w-2.5 h-2 sm:h-2.5 rounded-full bg-white/30 hover:bg-white/60 transition-all duration-300 block pointer-events-none"></span>
+						</button>
+						<button type="button" role="tab" aria-selected="false" class="points-dot min-w-[32px] min-h-[32px] p-2 flex items-center justify-center cursor-pointer border-0 bg-transparent focus:outline-none" data-index="5" aria-label="Skill 6: AI &amp; WORKFLOW">
+							<span class="points-dot-inner w-2 sm:w-2.5 h-2 sm:h-2.5 rounded-full bg-white/30 hover:bg-white/60 transition-all duration-300 block pointer-events-none"></span>
+						</button>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<!-- 3. HOW I WORK: The Method Section (Part of Approach) -->
+	<section id="how-i-work" class="py-32 bg-transparent relative z-10" aria-labelledby="how-i-work-title">
+		<div class="max-w-7xl mx-auto px-6 space-y-20">
+
+			<!-- Section Headline -->
+			<div class="text-drop-stage text-center py-8 overflow-visible max-w-4xl mx-auto">
+				<!-- Eyebrow: HOW I WORK -->
+				<div class="flex items-center justify-center gap-2 mb-5 sm:mb-6" style="perspective: 2000px; transform-style: preserve-3d;">
+					<div class="text-drop__eyebrow inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full bg-black/70 border border-white/20 backdrop-blur-xl shadow-[0_4px_24px_rgba(0,0,0,0.8),0_0_15px_rgba(34,211,238,0.15)]" data-no-split="true">
+						<span class="w-2 h-2 rounded-full bg-cyan-400 shadow-[0_0_8px_#22d3ee] animate-pulse"></span>
+						<span class="text-xs sm:text-[13px] font-mono uppercase tracking-[0.25em] text-slate-200 font-semibold select-none drop-shadow-[0_2px_8px_rgba(0,0,0,0.9)]">
+							EDUCATION JOURNEY						</span>
+					</div>
+				</div>
+
+				<!-- Headline: No surprises. / That is the whole method. (Strictly 2 lines) -->
+				<h2 id="how-i-work-title" class="text-3xl sm:text-5xl md:text-6xl lg:text-7xl xl:text-8xl font-black font-['Outfit'] tracking-tight text-white leading-[1.08] m-0" data-no-split="true">
+					<span class="text-drop__line block chroma-heading">
+						Academic Foundation.					</span>
+					<span class="text-drop__line block chroma-heading whitespace-normal sm:whitespace-nowrap">
+						Built on Strong Fundamentals.					</span>
+				</h2>
+			</div>
+
+			<!-- Circuit Stage with Moving Background and Sequential Alternating Cards -->
+			<div class="method-circuit-stage relative w-full max-w-5xl mx-auto min-h-[2000px] flex justify-center overflow-visible mt-8 sm:mt-12">
+
+				<!-- Centered Moving SVG Circuit Lines (Starts directly at top of cards stream and ends at bottom) -->
+				<svg id="svgPaths" class="method-svg-paths" width="740" height="2000" viewBox="0 0 740 2000" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+					<defs>
+						<linearGradient id="cl1" gradientUnits="objectBoundingBox" x1="0" y1="0" x2="1" y2="1">
+							<stop offset="20%" stop-color="#b169db"/>
+							<stop offset="45%" stop-color="#f7d152"/>
+							<stop offset="65%" stop-color="#46cf71"/>
+							<stop offset="85%" stop-color="#0fbffa"/>
+							<stop offset="100%" stop-color="#0fbffa"/>
+						</linearGradient>
+						<path id="linePath01" d="m 106,45h 375c 114,0 226,128 226,235v 236c 0,136 -122,222 -224,221l -182,-2c -89,1 -141,42 -142,158l -2,204c -1,117 37,173 134,173h 186c 110,-3 230,111 230,220v 280" />   
+						<path id="linePath02" d="m 33,85h 444c 96,0 190,107 190,201v 224c 0,116 -98,188 -190,187l -192,-2c -92,0 -166,75 -166,168v 278c 0,94 74,169 166,169h 194c 92,0 188,94 188,188v 260" />
+						<path id="linePath03" d="m 155,127h 308c 94,0 162,86 162,177v 178c 0,109 -50,174 -166,173L 277,653C 158,653 77,762 77,849v 302c 0,118 107,196 180,197l 204,4c 92,0 164,67 164,160v 240" />
+						<path id="linePath04" d="m 283,173c 2,0 165,0 165,0C 544,175 577,238 577,330v 156c 0,94 -48,126 -140,125L 269,609C 167,602 29,702 29,851v 312c 0,111 101,235 242,235h 162c 109,1 144,49 144,136v 210" />
+					</defs>
+
+					<g fill="none" stroke="url(#cl1)">
+						<use href="#linePath01" />
+						<use href="#linePath02" />
+						<use href="#linePath03" />
+						<use href="#linePath04" />
+					</g>
+
+					<!-- Glowing Energy Origin Beacon at Card 1 (Starts the circuit at x:106, y:45) -->
+					<g class="circuit-start-beacon" transform="translate(106, 45)">
+						<circle r="22" fill="rgba(6, 182, 212, 0.12)"></circle>
+						<circle r="10" fill="#22d3ee" filter="drop-shadow(0 0 12px #22d3ee)"></circle>
+						<circle r="4" fill="#ffffff"></circle>
+						<circle r="12" fill="none" stroke="#22d3ee" stroke-width="1.8" opacity="0.8">
+							<animate attributeName="r" values="8;24;8" dur="2s" repeatCount="indefinite" />
+							<animate attributeName="opacity" values="0.9;0;0.9" dur="2s" repeatCount="indefinite" />
+						</circle>
+					</g>
+
+					<!-- Moving Objects (Glowing Energy Comets) Traveling From Card 1 in Sequence Terminating at Card 4 -->
+					<circle r="9" fill="#22d3ee" filter="drop-shadow(0 0 16px #22d3ee)">
+						<animateMotion dur="7s" repeatCount="indefinite" path="m 106,45h 375c 114,0 226,128 226,235v 236c 0,136 -122,222 -224,221l -182,-2c -89,1 -141,42 -142,158l -2,204c -1,117 37,173 134,173h 186c 110,-3 230,111 230,220v 280" />
+					</circle>
+					<circle r="6" fill="#38bdf8" filter="drop-shadow(0 0 12px #38bdf8)">
+						<animateMotion dur="7s" begin="-3.5s" repeatCount="indefinite" path="m 106,45h 375c 114,0 226,128 226,235v 236c 0,136 -122,222 -224,221l -182,-2c -89,1 -141,42 -142,158l -2,204c -1,117 37,173 134,173h 186c 110,-3 230,111 230,220v 280" />
+					</circle>
+					<circle r="7" fill="#a855f7" filter="drop-shadow(0 0 14px #a855f7)">
+						<animateMotion dur="6.5s" begin="-1.8s" repeatCount="indefinite" path="m 33,85h 444c 96,0 190,107 190,201v 224c 0,116 -98,188 -190,187l -192,-2c -92,0 -166,75 -166,168v 278c 0,94 74,169 166,169h 194c 92,0 188,94 188,188v 260" />
+					</circle>
+				</svg>
+
+				<!-- Cards Stream: Alternating Left & Right along the track -->
+				<div class="method-cards-stream relative z-10 w-full flex flex-col gap-14 sm:gap-18">
+					
+					<!-- 01: UNDERSTAND (LEFT - 100% Cyan Opacity) -->
+					<div class="method-card-wrapper method-card--left">
+						<div class="method-step-card p-7 sm:p-8 flex flex-col h-full hover:border-cyan-400/50 group">
+							<span class="method-watermark">01</span>
+
+							<div class="relative z-10 flex-1 flex flex-col justify-start">
+								<div class="mb-5">
+									<div class="inline-flex items-center px-3 py-1 rounded-full border text-[11px] font-mono font-bold tracking-[0.2em] uppercase backdrop-blur-md bg-cyan-500/15 border-cyan-400/40 text-cyan-300">
+										<span>2019 • 10TH GRADE</span>
+									</div>
+								</div>
+
+								<div class="min-h-[4rem] sm:min-h-[4.5rem] lg:min-h-[5rem] flex items-start mb-3">
+									<h3 class="chroma-heading text-2xl sm:text-3xl md:text-[2.15rem] lg:text-[2.5rem] font-bold font-['Outfit'] tracking-tight text-white leading-[1.15] m-0">
+										Higher Secondary<br>(10th Grade)									</h3>
+								</div>
+
+								<div class="min-h-[3.75rem] sm:min-h-[4rem] flex items-start mb-5 sm:mb-6">
+									<p class="text-slate-300 text-sm sm:text-[15px] leading-relaxed font-light m-0 [text-wrap:pretty]">
+										Completed Higher Secondary from B B I C School in 2019, building strong fundamentals in mathematics, science, and analytical thinking.									</p>
+								</div>
+
+								<!-- Deliverable Promise Slot Anchored to Bottom -->
+								<div class="mt-auto min-h-[3.5rem] flex flex-col justify-center">
+									<div class="w-full h-[1px] bg-gradient-to-r from-cyan-400/50 via-cyan-400/15 to-transparent mb-4 group-hover:from-cyan-400 transition-all duration-500"></div>
+									<div class="flex flex-col gap-1.5">
+										<div class="text-[10px] sm:text-[11px] font-mono font-bold tracking-[0.22em] uppercase text-cyan-400 flex items-center gap-2 select-none">
+											<span class="w-1.5 h-1.5 rounded-full bg-cyan-400 shadow-[0_0_6px_#22d3ee]"></span>
+											<span>RESULT &amp; SCHOOL</span>
+										</div>
+										<p class="text-xs sm:text-[13.5px] text-slate-200 font-normal leading-snug m-0">
+											Score: 57.6% • B B I C School (2019)										</p>
+									</div>
+								</div>
+							</div>
+
+							<div class="relative z-10 w-full h-[1px] bg-gradient-to-r from-cyan-400/50 via-cyan-400/15 to-transparent mt-6 group-hover:from-cyan-400 transition-all duration-500"></div>
+						</div>
+					</div>
+
+					<!-- 02: ARCHITECT (RIGHT - 85% Cyan Opacity) -->
+					<div class="method-card-wrapper method-card--right">
+						<div class="method-step-card p-7 sm:p-8 flex flex-col h-full hover:border-cyan-400/[0.425] group">
+							<span class="method-watermark">02</span>
+
+							<div class="relative z-10 flex-1 flex flex-col justify-start">
+								<div class="mb-5">
+									<div class="inline-flex items-center px-3 py-1 rounded-full border text-[11px] font-mono font-bold tracking-[0.2em] uppercase backdrop-blur-md bg-cyan-500/[0.12] border-cyan-400/[0.34] text-cyan-300/85">
+										<span>2021 • 12TH GRADE</span>
+									</div>
+								</div>
+
+								<div class="min-h-[4rem] sm:min-h-[4.5rem] lg:min-h-[5rem] flex items-start mb-3">
+									<h3 class="chroma-heading text-2xl sm:text-3xl md:text-[2.15rem] lg:text-[2.5rem] font-bold font-['Outfit'] tracking-tight text-white leading-[1.15] m-0">
+										Senior Secondary<br>(12th Grade)									</h3>
+								</div>
+
+								<div class="min-h-[3.75rem] sm:min-h-[4rem] flex items-start mb-5 sm:mb-6">
+									<p class="text-slate-300 text-sm sm:text-[15px] leading-relaxed font-light m-0 [text-wrap:pretty]">
+										Completed Senior Secondary education from B B I C School in 2021 with a strong score of 71.3%, preparing for higher education in computer science.									</p>
+								</div>
+
+								<!-- Deliverable Promise Slot Anchored to Bottom -->
+								<div class="mt-auto min-h-[3.5rem] flex flex-col justify-center">
+									<div class="w-full h-[1px] bg-gradient-to-r from-cyan-400/[0.425] via-cyan-400/[0.12] to-transparent mb-4 group-hover:from-cyan-400/85 transition-all duration-500"></div>
+									<div class="flex flex-col gap-1.5">
+										<div class="text-[10px] sm:text-[11px] font-mono font-bold tracking-[0.22em] uppercase text-cyan-400/85 flex items-center gap-2 select-none">
+											<span class="w-1.5 h-1.5 rounded-full bg-cyan-400/85 shadow-[0_0_6px_rgba(34,211,238,0.85)]"></span>
+											<span>RESULT &amp; SCORE</span>
+										</div>
+										<p class="text-xs sm:text-[13.5px] text-slate-200 font-normal leading-snug m-0">
+											Score: 71.3% • B B I C School (2021)										</p>
+									</div>
+								</div>
+							</div>
+
+							<div class="relative z-10 w-full h-[1px] bg-gradient-to-r from-cyan-400/[0.425] via-cyan-400/[0.12] to-transparent mt-6 group-hover:from-cyan-400/85 transition-all duration-500"></div>
+						</div>
+					</div>
+
+					<!-- 03: BUILD (LEFT - 70% Cyan Opacity) -->
+					<div class="method-card-wrapper method-card--left">
+						<div class="method-step-card p-7 sm:p-8 flex flex-col h-full hover:border-cyan-400/[0.35] group">
+							<span class="method-watermark">03</span>
+
+							<div class="relative z-10 flex-1 flex flex-col justify-start">
+								<div class="mb-5">
+									<div class="inline-flex items-center px-3 py-1 rounded-full border text-[11px] font-mono font-bold tracking-[0.2em] uppercase backdrop-blur-md bg-cyan-500/[0.10] border-cyan-400/[0.28] text-cyan-300/70">
+										<span>2021 – 2024 • BCA</span>
+									</div>
+								</div>
+
+								<div class="min-h-[4rem] sm:min-h-[4.5rem] lg:min-h-[5rem] flex items-start mb-3">
+									<h3 class="chroma-heading text-2xl sm:text-3xl md:text-[2.15rem] lg:text-[2.5rem] font-bold font-['Outfit'] tracking-tight text-white leading-[1.15] m-0">
+										Bachelor of<br>Computer App									</h3>
+								</div>
+
+								<div class="min-h-[3.75rem] sm:min-h-[4rem] flex items-start mb-5 sm:mb-6">
+									<p class="text-slate-300 text-sm sm:text-[15px] leading-relaxed font-light m-0 [text-wrap:pretty]">
+										Completed Bachelor of Computer Application (BCA) in 2024 with 73.8% from Prof. Rajendra Prasad, Prayagraj. Mastered C++, Python, databases, and web design.									</p>
+								</div>
+
+								<!-- Deliverable Promise Slot Anchored to Bottom -->
+								<div class="mt-auto min-h-[3.5rem] flex flex-col justify-center">
+									<div class="w-full h-[1px] bg-gradient-to-r from-cyan-400/[0.35] via-cyan-400/[0.10] to-transparent mb-4 group-hover:from-cyan-400/70 transition-all duration-500"></div>
+									<div class="flex flex-col gap-1.5">
+										<div class="text-[10px] sm:text-[11px] font-mono font-bold tracking-[0.22em] uppercase text-cyan-400/70 flex items-center gap-2 select-none">
+											<span class="w-1.5 h-1.5 rounded-full bg-cyan-400/70 shadow-[0_0_6px_rgba(34,211,238,0.7)]"></span>
+											<span>RESULT &amp; SCORE</span>
+										</div>
+										<p class="text-xs sm:text-[13.5px] text-slate-200 font-normal leading-snug m-0">
+											Score: 73.8% • Prof. Rajendra Prasad, Prayagraj (2024)										</p>
+									</div>
+								</div>
+							</div>
+
+							<div class="relative z-10 w-full h-[1px] bg-gradient-to-r from-cyan-400/[0.35] via-cyan-400/[0.10] to-transparent mt-6 group-hover:from-cyan-400/70 transition-all duration-500"></div>
+						</div>
+					</div>
+
+					<!-- 04: HAND OVER (RIGHT - 55% Cyan Opacity) -->
+					<div class="method-card-wrapper method-card--right">
+						<div class="method-step-card p-7 sm:p-8 flex flex-col h-full hover:border-cyan-400/[0.275] group">
+							<span class="method-watermark">04</span>
+
+							<div class="relative z-10 flex-1 flex flex-col justify-start">
+								<div class="mb-5">
+									<div class="inline-flex items-center px-3 py-1 rounded-full border text-[11px] font-mono font-bold tracking-[0.2em] uppercase backdrop-blur-md bg-cyan-500/[0.08] border-cyan-400/[0.22] text-cyan-300/55">
+										<span>2025 – 2027 • MCA</span>
+									</div>
+								</div>
+
+								<div class="min-h-[4rem] sm:min-h-[4.5rem] lg:min-h-[5rem] flex items-start mb-3">
+									<h3 class="chroma-heading text-2xl sm:text-3xl md:text-[2.15rem] lg:text-[2.5rem] font-bold font-['Outfit'] tracking-tight text-white leading-[1.15] m-0">
+										Master of<br>Computer App									</h3>
+								</div>
+
+								<div class="min-h-[3.75rem] sm:min-h-[4rem] flex items-start mb-5 sm:mb-6">
+									<p class="text-slate-300 text-sm sm:text-[15px] leading-relaxed font-light m-0 [text-wrap:pretty]">
+										Currently pursuing Master of Computer Application (MCA) at Invertis University with a 75% score. Deepening expertise in full stack, AI/ML, and scalable web engineering.									</p>
+								</div>
+
+								<!-- Deliverable Promise Slot Anchored to Bottom -->
+								<div class="mt-auto min-h-[3.5rem] flex flex-col justify-center">
+									<div class="w-full h-[1px] bg-gradient-to-r from-cyan-400/[0.275] via-cyan-400/[0.08] to-transparent mb-4 group-hover:from-cyan-400/55 transition-all duration-500"></div>
+									<div class="flex flex-col gap-1.5">
+										<div class="text-[10px] sm:text-[11px] font-mono font-bold tracking-[0.22em] uppercase text-cyan-400/55 flex items-center gap-2 select-none">
+											<span class="w-1.5 h-1.5 rounded-full bg-cyan-400/55 shadow-[0_0_6px_rgba(34,211,238,0.55)]"></span>
+											<span>RESULT &amp; SCORE</span>
+										</div>
+										<p class="text-xs sm:text-[13.5px] text-slate-200 font-normal leading-snug m-0">
+											Current Score: 75% • Invertis University (2025–2027)										</p>
+									</div>
+								</div>
+							</div>
+
+							<div class="relative z-10 w-full h-[1px] bg-gradient-to-r from-cyan-400/[0.275] via-cyan-400/[0.08] to-transparent mt-6 group-hover:from-cyan-400/55 transition-all duration-500"></div>
+						</div>
+					</div>
+
+				</div>
+
+			</div>
+
+			<!-- Closing Method Philosophy Quote -->
+			<div class="text-drop-stage relative pt-16 sm:pt-24 pb-8 max-w-4xl mx-auto text-center z-10" aria-label="Method Philosophy">
+				<blockquote class="m-0 space-y-6 relative">
+					<!-- Refined Editorial Quotation Mark -->
+					<span class="block font-serif text-5xl sm:text-7xl text-cyan-400/40 select-none leading-none mx-auto" aria-hidden="true">“</span>
+
+					<p class="text-drop__line text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-light font-['Outfit'] text-slate-200 leading-snug sm:leading-snug m-0">
+						Nothing here is unusual.						<span class="text-white font-medium drop-shadow-[0_0_20px_rgba(255,255,255,0.3)]">
+							It is just done in order, every time,						</span>
+						<span class="text-cyan-300 font-bold drop-shadow-[0_0_25px_rgba(6,182,212,0.6)]">
+							which turns out to be the difference.						</span>
+					</p>
+
+					<div class="pt-4 flex items-center justify-center gap-4">
+						<span class="w-16 h-[1px] bg-gradient-to-r from-transparent via-cyan-400/50 to-transparent"></span>
+						<span class="w-2 h-2 rounded-full bg-cyan-400 shadow-[0_0_8px_#22d3ee]"></span>
+						<span class="w-16 h-[1px] bg-gradient-to-r from-transparent via-cyan-400/50 to-transparent"></span>
+					</div>
+				</blockquote>
+
+				<!-- Explore How I Work CTA Button -->
+				<div class="pt-8 sm:pt-10 flex items-center justify-center">
+					<a href="#experience" class="nbk-pill-btn group text-xs sm:text-sm py-3 px-8 font-mono font-bold tracking-wider inline-flex items-center shadow-[0_10px_30px_rgba(0,0,0,0.8),0_0_25px_rgba(34,211,238,0.25)]" data-cursor="EXPLORE">
+						<span>EXPLORE MY EXPERIENCE</span>
+					</a>
+				</div>
+			</div>
+		</div>
+	</section>
+
+		<!-- 3.5 EXPERIENCE SECTION: Industry Internships -->
+	<section id="experience" class="py-24 sm:py-32 bg-transparent relative z-10" aria-labelledby="experience-title">
+		<div class="max-w-7xl mx-auto px-6 space-y-16">
+			<div class="text-drop-stage text-center py-6 overflow-visible max-w-4xl mx-auto">
+				<div class="flex items-center justify-center gap-2 mb-4" style="perspective: 2000px; transform-style: preserve-3d;">
+					<div class="text-drop__eyebrow inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full bg-black/70 border border-cyan-400/30 backdrop-blur-xl shadow-[0_4px_24px_rgba(0,0,0,0.8),0_0_15px_rgba(34,211,238,0.2)]" data-no-split="true">
+						<span class="w-2 h-2 rounded-full bg-cyan-400 shadow-[0_0_8px_#22d3ee] animate-pulse"></span>
+						<span class="text-xs sm:text-[13px] font-mono uppercase tracking-[0.25em] text-cyan-300 font-semibold select-none">
+							WORK EXPERIENCE
+						</span>
+					</div>
+				</div>
+
+				<h2 id="experience-title" class="text-3xl sm:text-5xl md:text-6xl lg:text-7xl font-black font-['Outfit'] tracking-tight text-white leading-[1.08] m-0" data-no-split="true">
+					<span class="text-drop__line block chroma-heading">
+						Production Internships &amp;
+					</span>
+					<span class="text-drop__line block chroma-heading">
+						Real-World Delivery.
+					</span>
+				</h2>
+			</div>
+
+			<div class="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-6xl mx-auto">
+				<!-- 1. Unified Mentor -->
+				<div class="relative p-8 rounded-3xl bg-[#0c0d18]/90 border border-cyan-400/40 hover:border-cyan-400 transition-all duration-300 backdrop-blur-xl shadow-[0_15px_40px_rgba(0,0,0,0.8),0_0_25px_rgba(34,211,238,0.15)] group flex flex-col justify-between">
+					<div class="space-y-4">
+						<div class="flex items-center justify-between gap-4 flex-wrap">
+							<span class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-cyan-500/15 border border-cyan-400/40 text-cyan-300 text-xs font-mono font-bold tracking-wider">
+								<span class="w-1.5 h-1.5 rounded-full bg-cyan-400 animate-pulse"></span>
+								APR 2026 – OCT 2026 • 6 MONTHS
+							</span>
+							<span class="text-xs font-mono text-slate-400">FULL STACK INTERN</span>
+						</div>
+
+						<h3 class="text-2xl sm:text-3xl font-bold font-['Outfit'] text-white group-hover:text-cyan-200 transition-colors">
+							Unified Mentor Private Limited
+						</h3>
+						<p class="text-sm font-mono text-cyan-300">
+							Full Stack Developer Intern
+						</p>
+
+						<ul class="space-y-2.5 text-sm text-slate-300 leading-relaxed font-light list-disc pl-5">
+							<li>Contributing to end-to-end development of live web applications.</li>
+							<li>Built <strong>TravelBharat</strong>, a full-stack tourism platform (React.js, Node.js, MongoDB Atlas).</li>
+							<li>Developed <strong>Silent SOS Emergency Web Application</strong> for real-time alerts, location sharing, and emergency communication.</li>
+						</ul>
+					</div>
+
+					<div class="pt-6 mt-6 border-t border-white/10 space-y-4">
+						<div class="flex flex-wrap items-center gap-2">
+							<span class="px-2.5 py-0.5 rounded-md bg-white/5 text-[11px] font-mono text-slate-300">React.js</span>
+							<span class="px-2.5 py-0.5 rounded-md bg-white/5 text-[11px] font-mono text-slate-300">Node.js</span>
+							<span class="px-2.5 py-0.5 rounded-md bg-white/5 text-[11px] font-mono text-slate-300">Express.js</span>
+							<span class="px-2.5 py-0.5 rounded-md bg-white/5 text-[11px] font-mono text-slate-300">MongoDB Atlas</span>
+						</div>
+						<div class="flex flex-wrap items-center gap-2.5">
+							<a href="assets/certificates/unified-mentor-certificate.pdf" target="_blank" rel="noopener noreferrer" class="cert-pill-link" data-cursor="VIEW">
+								<span>📄 View Certificate</span>
+								<span>↗</span>
+							</a>
+							<a href="assets/certificates/unified-mentor-offer-letter.pdf" target="_blank" rel="noopener noreferrer" class="cert-pill-link cert-pill-link--subtle" data-cursor="VIEW">
+								<span>Offer Letter (UNID: UMID02042687078)</span>
+								<span>↗</span>
+							</a>
+						</div>
+					</div>
+				</div>
+
+				<!-- 2. AICTE / EduSkills -->
+				<div class="relative p-8 rounded-3xl bg-[#0c0d18]/90 border border-emerald-400/30 hover:border-emerald-400 transition-all duration-300 backdrop-blur-xl shadow-[0_15px_40px_rgba(0,0,0,0.8),0_0_20px_rgba(16,185,129,0.12)] group flex flex-col justify-between">
+					<div class="space-y-4">
+						<div class="flex items-center justify-between gap-4 flex-wrap">
+							<span class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-emerald-500/15 border border-emerald-400/40 text-emerald-300 text-xs font-mono font-bold tracking-wider">
+								<span class="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse"></span>
+								JAN 2026 – MAR 2026 • 10 WEEKS
+							</span>
+							<span class="text-xs font-mono text-slate-400">EDUSKILLS ACADEMY</span>
+						</div>
+
+						<h3 class="text-2xl sm:text-3xl font-bold font-['Outfit'] text-white group-hover:text-emerald-200 transition-colors">
+							AICTE / EduSkills
+						</h3>
+						<p class="text-sm font-mono text-emerald-300">
+							Python Full Stack Development Virtual Intern
+						</p>
+
+						<ul class="space-y-2.5 text-sm text-slate-300 leading-relaxed font-light list-disc pl-5">
+							<li>Completed a 10-week internship in Python Full Stack Development (Issued Mar 15, 2026 • Cert ID: <strong>2026-5F3615F79F</strong>).</li>
+							<li>Built FastAPI + Pydantic REST APIs, SQLAlchemy databases, and React apps using Hooks, Redux/Zustand, and routing.</li>
+							<li>Completed Capstone Project: E-commerce Platform with User Authentication &amp; Product Catalog.</li>
+						</ul>
+					</div>
+
+					<div class="pt-6 mt-6 border-t border-white/10 space-y-4">
+						<div class="flex flex-wrap items-center gap-2">
+							<span class="px-2.5 py-0.5 rounded-md bg-white/5 text-[11px] font-mono text-slate-300">Python</span>
+							<span class="px-2.5 py-0.5 rounded-md bg-white/5 text-[11px] font-mono text-slate-300">FastAPI</span>
+							<span class="px-2.5 py-0.5 rounded-md bg-white/5 text-[11px] font-mono text-slate-300">React</span>
+							<span class="px-2.5 py-0.5 rounded-md bg-white/5 text-[11px] font-mono text-slate-300">SQLAlchemy</span>
+						</div>
+						<div class="flex flex-wrap items-center gap-2.5">
+							<a href="assets/certificates/eduskills-python-fullstack.pdf" target="_blank" rel="noopener noreferrer" class="cert-pill-link cert-pill-link--emerald" data-cursor="VIEW">
+								<span>📄 View Certificate</span>
+								<span>↗</span>
+							</a>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</section>
+
+<!-- 4. Featured Projects Section (Authentic Portfolio Projects Only) -->
+	<section id="projects" class="py-32 bg-transparent relative z-10" aria-labelledby="featured-projects-title">
+		<div class="max-w-7xl mx-auto px-6 space-y-24">
+
+			<!-- Massive Section Headline (Selected Work) -->
+			<div class="text-drop-stage text-center py-12 sm:py-16 overflow-visible">
+				<div class="flex items-center justify-center gap-2 mb-5 sm:mb-6" style="perspective: 2000px; transform-style: preserve-3d;">
+					<div class="text-drop__eyebrow inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full bg-black/70 border border-white/20 backdrop-blur-xl shadow-[0_4px_24px_rgba(0,0,0,0.8),0_0_15px_rgba(34,211,238,0.15)]" data-no-split="true">
+						<span class="w-2 h-2 rounded-full bg-cyan-400 shadow-[0_0_8px_#22d3ee] animate-pulse"></span>
+						<span class="text-xs sm:text-[13px] font-mono uppercase tracking-[0.25em] text-slate-200 font-semibold select-none drop-shadow-[0_2px_8px_rgba(0,0,0,0.9)]">
+							FEATURED PROJECTS
+						</span>
+					</div>
+				</div>
+
+				<h2 id="featured-projects-title" class="text-4xl sm:text-6xl md:text-7xl lg:text-8xl font-black font-['Outfit'] tracking-tight text-white leading-[1.08] m-0 max-w-5xl mx-auto">
+					<span class="text-drop__line block chroma-heading">
+						Real Systems.
+					</span>
+					<span class="text-drop__line block chroma-heading">
+						Deployed &amp; Live.
+					</span>
+				</h2>
+			</div>
+
+			<!-- Selected Work Item: TravelBharat -->
+			<div class="space-y-8 ">
+				<div class="text-drop-stage max-w-3xl space-y-4">
+					<div class="text-drop__eyebrow flex flex-wrap items-center gap-2 sm:gap-2.5" data-no-split="true">
+						<div class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full border text-[11px] font-mono font-bold tracking-[0.2em] uppercase backdrop-blur-md bg-cyan-500/10 border-cyan-400/30 text-cyan-300 shadow-[0_2px_12px_rgba(0,0,0,0.4)]">
+							<span class="w-1.5 h-1.5 rounded-full bg-cyan-400 shadow-[0_0_6px_#22d3ee] animate-pulse"></span>
+							<span>KEY CONTRIBUTION</span>
+						</div>
+						<div class="inline-flex items-center px-3 py-1 rounded-full bg-white/[0.07] border border-white/20 text-[11px] font-mono font-bold tracking-[0.18em] uppercase text-white/90 backdrop-blur-md shadow-sm">
+							<span>FULL STACK</span>
+						</div>
+						<div class="inline-flex items-center px-3 py-1 rounded-full bg-white/[0.05] border border-white/15 text-[11px] font-mono font-semibold tracking-[0.18em] uppercase text-slate-300 backdrop-blur-md shadow-sm">
+							<span>2026</span>
+						</div>
+					</div>
+
+					<h3 class="text-drop__line text-4xl sm:text-5xl font-black font-['Outfit'] text-white tracking-tight">
+						<span class="chroma-heading">TravelBharat – Full Stack Tourism Information Platform</span>
+					</h3>
+
+					<p class="text-drop__line text-slate-300 text-base sm:text-lg leading-relaxed font-light" data-no-split="true">
+						Built a tourism platform covering 28 Indian states with responsive UI and REST APIs. Integrated MongoDB Atlas for data management with search and filtering, and deployed frontend on Netlify and backend on Render.
+					</p>
+
+					<div class="flex flex-wrap items-center gap-2 pt-1" data-no-split="true">
+							<span class="px-2.5 py-0.5 rounded-md bg-white/[0.06] border border-white/10 text-[11px] font-mono text-slate-300">React.js</span>
+							<span class="px-2.5 py-0.5 rounded-md bg-white/[0.06] border border-white/10 text-[11px] font-mono text-slate-300">Node.js</span>
+							<span class="px-2.5 py-0.5 rounded-md bg-white/[0.06] border border-white/10 text-[11px] font-mono text-slate-300">Express.js</span>
+							<span class="px-2.5 py-0.5 rounded-md bg-white/[0.06] border border-white/10 text-[11px] font-mono text-slate-300">MongoDB Atlas</span>
+							<span class="px-2.5 py-0.5 rounded-md bg-white/[0.06] border border-white/10 text-[11px] font-mono text-slate-300">Netlify</span>
+							<span class="px-2.5 py-0.5 rounded-md bg-white/[0.06] border border-white/10 text-[11px] font-mono text-slate-300">Render</span>
+					</div>
+
+					<div class="text-drop__btn pt-2">
+						<a href="https://mytravelbharat.netlify.app/" target="_blank" rel="noopener noreferrer" class="nbk-pill-btn group" aria-label="View TravelBharat">
+							<span>VIEW LIVE SITE</span>
+						</a>
+					</div>
+				</div>
+
+				<div class="curved-slider-wrapper">
+					<div class="curved-slider-container text-drop__img-reveal" data-cursor="SLIDE">
+						<div class="curved-slider-track">
+									<div class="curved-screen-item w-[280px] sm:w-[360px] md:w-[420px] lg:w-[460px] aspect-square relative rounded-2xl overflow-hidden group bg-[#0a0b0e] border border-white/10 shrink-0 cursor-pointer"
+										data-cursor="VIEW"
+										data-index="0"
+										data-images="[{&quot;url&quot;: &quot;assets/projects/travelbharat-1.svg&quot;, &quot;alt&quot;: &quot;TravelBharat \u2013 28 States Tourism Platform&quot;}, {&quot;url&quot;: &quot;assets/projects/travelbharat-2.svg&quot;, &quot;alt&quot;: &quot;TravelBharat \u2013 State Search &amp; Filtering&quot;}, {&quot;url&quot;: &quot;assets/projects/travelbharat-3.svg&quot;, &quot;alt&quot;: &quot;TravelBharat \u2013 Full Stack Deployment&quot;}]"
+										data-title="TravelBharat"
+										data-link="https://mytravelbharat.netlify.app/"
+										data-btn-text="VIEW LIVE SITE">
+										<img src="assets/projects/travelbharat-1.svg" alt="TravelBharat – 28 States Tourism Platform" width="460" height="460" decoding="async" sizes="(max-width: 640px) 280px, (max-width: 1024px) 420px, 460px" class="w-full h-full object-cover object-center transform transition-transform duration-700 ease-out group-hover:scale-105" loading="lazy">
+										<div class="pointer-events-none absolute inset-0 bg-gradient-to-t from-black/50 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+									</div>
+									<div class="curved-screen-item w-[280px] sm:w-[360px] md:w-[420px] lg:w-[460px] aspect-square relative rounded-2xl overflow-hidden group bg-[#0a0b0e] border border-white/10 shrink-0 cursor-pointer"
+										data-cursor="VIEW"
+										data-index="1"
+										data-images="[{&quot;url&quot;: &quot;assets/projects/travelbharat-1.svg&quot;, &quot;alt&quot;: &quot;TravelBharat \u2013 28 States Tourism Platform&quot;}, {&quot;url&quot;: &quot;assets/projects/travelbharat-2.svg&quot;, &quot;alt&quot;: &quot;TravelBharat \u2013 State Search &amp; Filtering&quot;}, {&quot;url&quot;: &quot;assets/projects/travelbharat-3.svg&quot;, &quot;alt&quot;: &quot;TravelBharat \u2013 Full Stack Deployment&quot;}]"
+										data-title="TravelBharat"
+										data-link="https://mytravelbharat.netlify.app/"
+										data-btn-text="VIEW LIVE SITE">
+										<img src="assets/projects/travelbharat-2.svg" alt="TravelBharat – State Search &amp; Filtering" width="460" height="460" decoding="async" sizes="(max-width: 640px) 280px, (max-width: 1024px) 420px, 460px" class="w-full h-full object-cover object-center transform transition-transform duration-700 ease-out group-hover:scale-105" loading="lazy">
+										<div class="pointer-events-none absolute inset-0 bg-gradient-to-t from-black/50 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+									</div>
+									<div class="curved-screen-item w-[280px] sm:w-[360px] md:w-[420px] lg:w-[460px] aspect-square relative rounded-2xl overflow-hidden group bg-[#0a0b0e] border border-white/10 shrink-0 cursor-pointer"
+										data-cursor="VIEW"
+										data-index="2"
+										data-images="[{&quot;url&quot;: &quot;assets/projects/travelbharat-1.svg&quot;, &quot;alt&quot;: &quot;TravelBharat \u2013 28 States Tourism Platform&quot;}, {&quot;url&quot;: &quot;assets/projects/travelbharat-2.svg&quot;, &quot;alt&quot;: &quot;TravelBharat \u2013 State Search &amp; Filtering&quot;}, {&quot;url&quot;: &quot;assets/projects/travelbharat-3.svg&quot;, &quot;alt&quot;: &quot;TravelBharat \u2013 Full Stack Deployment&quot;}]"
+										data-title="TravelBharat"
+										data-link="https://mytravelbharat.netlify.app/"
+										data-btn-text="VIEW LIVE SITE">
+										<img src="assets/projects/travelbharat-3.svg" alt="TravelBharat – Full Stack Deployment" width="460" height="460" decoding="async" sizes="(max-width: 640px) 280px, (max-width: 1024px) 420px, 460px" class="w-full h-full object-cover object-center transform transition-transform duration-700 ease-out group-hover:scale-105" loading="lazy">
+										<div class="pointer-events-none absolute inset-0 bg-gradient-to-t from-black/50 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+									</div>
+						</div>
+
+						<div class="flex items-center justify-center pt-3 pb-2">
+							<div class="curved-slider-dots-pill">
+											<button type="button" class="curved-slider-dot active" aria-label="Slide 1" data-cursor="SLIDE"></button>
+											<button type="button" class="curved-slider-dot " aria-label="Slide 2" data-cursor="SLIDE"></button>
+											<button type="button" class="curved-slider-dot " aria-label="Slide 3" data-cursor="SLIDE"></button>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+			<!-- Selected Work Item: Silent SOS -->
+			<div class="space-y-8 pt-16 sm:pt-24">
+				<div class="text-drop-stage max-w-3xl space-y-4">
+					<div class="text-drop__eyebrow flex flex-wrap items-center gap-2 sm:gap-2.5" data-no-split="true">
+						<div class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full border text-[11px] font-mono font-bold tracking-[0.2em] uppercase backdrop-blur-md bg-rose-500/10 border-rose-400/30 text-rose-300 shadow-[0_2px_12px_rgba(0,0,0,0.4)]">
+							<span class="w-1.5 h-1.5 rounded-full bg-rose-400 shadow-[0_0_6px_#fb7185] animate-pulse"></span>
+							<span>SAFETY TECH</span>
+						</div>
+						<div class="inline-flex items-center px-3 py-1 rounded-full bg-white/[0.07] border border-white/20 text-[11px] font-mono font-bold tracking-[0.18em] uppercase text-white/90 backdrop-blur-md shadow-sm">
+							<span>REAL-TIME</span>
+						</div>
+						<div class="inline-flex items-center px-3 py-1 rounded-full bg-white/[0.05] border border-white/15 text-[11px] font-mono font-semibold tracking-[0.18em] uppercase text-slate-300 backdrop-blur-md shadow-sm">
+							<span>2026</span>
+						</div>
+					</div>
+
+					<h3 class="text-drop__line text-4xl sm:text-5xl font-black font-['Outfit'] text-white tracking-tight">
+						<span class="chroma-heading">Silent SOS Emergency Web Application</span>
+					</h3>
+
+					<p class="text-drop__line text-slate-300 text-base sm:text-lg leading-relaxed font-light" data-no-split="true">
+						A one-click emergency alert web application built to send rapid SOS alerts without verbal communication. Shares real-time emergency location via Google Maps &amp; Browser Geolocation API with trusted contacts and triggers instant emergency notifications.
+					</p>
+
+					<div class="flex flex-wrap items-center gap-2 pt-1" data-no-split="true">
+							<span class="px-2.5 py-0.5 rounded-md bg-white/[0.06] border border-white/10 text-[11px] font-mono text-slate-300">React.js</span>
+							<span class="px-2.5 py-0.5 rounded-md bg-white/[0.06] border border-white/10 text-[11px] font-mono text-slate-300">Node.js</span>
+							<span class="px-2.5 py-0.5 rounded-md bg-white/[0.06] border border-white/10 text-[11px] font-mono text-slate-300">Express.js</span>
+							<span class="px-2.5 py-0.5 rounded-md bg-white/[0.06] border border-white/10 text-[11px] font-mono text-slate-300">MongoDB</span>
+							<span class="px-2.5 py-0.5 rounded-md bg-white/[0.06] border border-white/10 text-[11px] font-mono text-slate-300">Google Maps &amp; Geolocation</span>
+					</div>
+
+					<div class="text-drop__btn pt-2">
+						<a href="https://silent-sos-rho.vercel.app/" target="_blank" rel="noopener noreferrer" class="nbk-pill-btn group" aria-label="View Silent SOS">
+							<span>VIEW LIVE SITE</span>
+						</a>
+					</div>
+				</div>
+
+				<div class="curved-slider-wrapper">
+					<div class="curved-slider-container text-drop__img-reveal" data-cursor="SLIDE">
+						<div class="curved-slider-track">
+									<div class="curved-screen-item w-[280px] sm:w-[360px] md:w-[420px] lg:w-[460px] aspect-square relative rounded-2xl overflow-hidden group bg-[#0a0b0e] border border-white/10 shrink-0 cursor-pointer"
+										data-cursor="VIEW"
+										data-index="0"
+										data-images="[{&quot;url&quot;: &quot;assets/projects/silent-sos-1.svg&quot;, &quot;alt&quot;: &quot;Silent SOS \u2013 One-Action Emergency Trigger&quot;}, {&quot;url&quot;: &quot;assets/projects/silent-sos-2.svg&quot;, &quot;alt&quot;: &quot;Silent SOS \u2013 Browser Geolocation Tracking&quot;}, {&quot;url&quot;: &quot;assets/projects/silent-sos-3.svg&quot;, &quot;alt&quot;: &quot;Silent SOS \u2013 Emergency Dispatch Flow&quot;}]"
+										data-title="Silent SOS"
+										data-link="https://silent-sos-rho.vercel.app/"
+										data-btn-text="VIEW LIVE SITE">
+										<img src="assets/projects/silent-sos-1.svg" alt="Silent SOS – One-Action Emergency Trigger" width="460" height="460" decoding="async" sizes="(max-width: 640px) 280px, (max-width: 1024px) 420px, 460px" class="w-full h-full object-cover object-center transform transition-transform duration-700 ease-out group-hover:scale-105" loading="lazy">
+										<div class="pointer-events-none absolute inset-0 bg-gradient-to-t from-black/50 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+									</div>
+									<div class="curved-screen-item w-[280px] sm:w-[360px] md:w-[420px] lg:w-[460px] aspect-square relative rounded-2xl overflow-hidden group bg-[#0a0b0e] border border-white/10 shrink-0 cursor-pointer"
+										data-cursor="VIEW"
+										data-index="1"
+										data-images="[{&quot;url&quot;: &quot;assets/projects/silent-sos-1.svg&quot;, &quot;alt&quot;: &quot;Silent SOS \u2013 One-Action Emergency Trigger&quot;}, {&quot;url&quot;: &quot;assets/projects/silent-sos-2.svg&quot;, &quot;alt&quot;: &quot;Silent SOS \u2013 Browser Geolocation Tracking&quot;}, {&quot;url&quot;: &quot;assets/projects/silent-sos-3.svg&quot;, &quot;alt&quot;: &quot;Silent SOS \u2013 Emergency Dispatch Flow&quot;}]"
+										data-title="Silent SOS"
+										data-link="https://silent-sos-rho.vercel.app/"
+										data-btn-text="VIEW LIVE SITE">
+										<img src="assets/projects/silent-sos-2.svg" alt="Silent SOS – Browser Geolocation Tracking" width="460" height="460" decoding="async" sizes="(max-width: 640px) 280px, (max-width: 1024px) 420px, 460px" class="w-full h-full object-cover object-center transform transition-transform duration-700 ease-out group-hover:scale-105" loading="lazy">
+										<div class="pointer-events-none absolute inset-0 bg-gradient-to-t from-black/50 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+									</div>
+									<div class="curved-screen-item w-[280px] sm:w-[360px] md:w-[420px] lg:w-[460px] aspect-square relative rounded-2xl overflow-hidden group bg-[#0a0b0e] border border-white/10 shrink-0 cursor-pointer"
+										data-cursor="VIEW"
+										data-index="2"
+										data-images="[{&quot;url&quot;: &quot;assets/projects/silent-sos-1.svg&quot;, &quot;alt&quot;: &quot;Silent SOS \u2013 One-Action Emergency Trigger&quot;}, {&quot;url&quot;: &quot;assets/projects/silent-sos-2.svg&quot;, &quot;alt&quot;: &quot;Silent SOS \u2013 Browser Geolocation Tracking&quot;}, {&quot;url&quot;: &quot;assets/projects/silent-sos-3.svg&quot;, &quot;alt&quot;: &quot;Silent SOS \u2013 Emergency Dispatch Flow&quot;}]"
+										data-title="Silent SOS"
+										data-link="https://silent-sos-rho.vercel.app/"
+										data-btn-text="VIEW LIVE SITE">
+										<img src="assets/projects/silent-sos-3.svg" alt="Silent SOS – Emergency Dispatch Flow" width="460" height="460" decoding="async" sizes="(max-width: 640px) 280px, (max-width: 1024px) 420px, 460px" class="w-full h-full object-cover object-center transform transition-transform duration-700 ease-out group-hover:scale-105" loading="lazy">
+										<div class="pointer-events-none absolute inset-0 bg-gradient-to-t from-black/50 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+									</div>
+						</div>
+
+						<div class="flex items-center justify-center pt-3 pb-2">
+							<div class="curved-slider-dots-pill">
+											<button type="button" class="curved-slider-dot active" aria-label="Slide 1" data-cursor="SLIDE"></button>
+											<button type="button" class="curved-slider-dot " aria-label="Slide 2" data-cursor="SLIDE"></button>
+											<button type="button" class="curved-slider-dot " aria-label="Slide 3" data-cursor="SLIDE"></button>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+			<!-- Selected Work Item: Sentiment Analysis with IoT -->
+			<div class="space-y-8 pt-16 sm:pt-24">
+				<div class="text-drop-stage max-w-3xl space-y-4">
+					<div class="text-drop__eyebrow flex flex-wrap items-center gap-2 sm:gap-2.5" data-no-split="true">
+						<div class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full border text-[11px] font-mono font-bold tracking-[0.2em] uppercase backdrop-blur-md bg-purple-500/10 border-purple-400/30 text-purple-300 shadow-[0_2px_12px_rgba(0,0,0,0.4)]">
+							<span class="w-1.5 h-1.5 rounded-full bg-purple-400 shadow-[0_0_6px_#c084fc] animate-pulse"></span>
+							<span>ACADEMIC PROJECT</span>
+						</div>
+						<div class="inline-flex items-center px-3 py-1 rounded-full bg-white/[0.07] border border-white/20 text-[11px] font-mono font-bold tracking-[0.18em] uppercase text-white/90 backdrop-blur-md shadow-sm">
+							<span>NLP &amp; POWER BI</span>
+						</div>
+						<div class="inline-flex items-center px-3 py-1 rounded-full bg-white/[0.05] border border-white/15 text-[11px] font-mono font-semibold tracking-[0.18em] uppercase text-slate-300 backdrop-blur-md shadow-sm">
+							<span>SEP – OCT 2025</span>
+						</div>
+					</div>
+
+					<h3 class="text-drop__line text-4xl sm:text-5xl font-black font-['Outfit'] text-white tracking-tight">
+						<span class="chroma-heading">Social Media Sentiment Analysis using IoT Data Analytics</span>
+					</h3>
+
+					<p class="text-drop__line text-slate-300 text-base sm:text-lg leading-relaxed font-light" data-no-split="true">
+						Processed real-time and historical social media and IoT data using Natural Language Processing (NLP) to classify sentiment (positive/negative/neutral), paired with interactive Power BI dashboards to visualize sentiment trends and insights.
+					</p>
+
+					<div class="flex flex-wrap items-center gap-2 pt-1" data-no-split="true">
+							<span class="px-2.5 py-0.5 rounded-md bg-white/[0.06] border border-white/10 text-[11px] font-mono text-slate-300">Python</span>
+							<span class="px-2.5 py-0.5 rounded-md bg-white/[0.06] border border-white/10 text-[11px] font-mono text-slate-300">NLP</span>
+							<span class="px-2.5 py-0.5 rounded-md bg-white/[0.06] border border-white/10 text-[11px] font-mono text-slate-300">Machine Learning</span>
+							<span class="px-2.5 py-0.5 rounded-md bg-white/[0.06] border border-white/10 text-[11px] font-mono text-slate-300">Power BI</span>
+					</div>
+
+					<div class="text-drop__btn pt-2">
+						<a href="#projects" class="nbk-pill-btn group" aria-label="View Sentiment Analysis with IoT">
+							<span>EXPLORE DETAILS</span>
+						</a>
+					</div>
+				</div>
+
+				<div class="curved-slider-wrapper">
+					<div class="curved-slider-container text-drop__img-reveal" data-cursor="SLIDE">
+						<div class="curved-slider-track">
+									<div class="curved-screen-item w-[280px] sm:w-[360px] md:w-[420px] lg:w-[460px] aspect-square relative rounded-2xl overflow-hidden group bg-[#0a0b0e] border border-white/10 shrink-0 cursor-pointer"
+										data-cursor="VIEW"
+										data-index="0"
+										data-images="[{&quot;url&quot;: &quot;assets/projects/sentiment-iot-1.svg&quot;, &quot;alt&quot;: &quot;Sentiment Analysis with IoT \u2013 Overview&quot;}, {&quot;url&quot;: &quot;assets/projects/sentiment-iot-2.svg&quot;, &quot;alt&quot;: &quot;Sentiment Analysis \u2013 Multi-Class NLP Engine&quot;}, {&quot;url&quot;: &quot;assets/projects/sentiment-iot-3.svg&quot;, &quot;alt&quot;: &quot;Sentiment Analysis \u2013 Power BI Dashboards&quot;}]"
+										data-title="Sentiment Analysis with IoT"
+										data-link="#projects"
+										data-btn-text="EXPLORE DETAILS">
+										<img src="assets/projects/sentiment-iot-1.svg" alt="Sentiment Analysis with IoT – Overview" width="460" height="460" decoding="async" sizes="(max-width: 640px) 280px, (max-width: 1024px) 420px, 460px" class="w-full h-full object-cover object-center transform transition-transform duration-700 ease-out group-hover:scale-105" loading="lazy">
+										<div class="pointer-events-none absolute inset-0 bg-gradient-to-t from-black/50 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+									</div>
+									<div class="curved-screen-item w-[280px] sm:w-[360px] md:w-[420px] lg:w-[460px] aspect-square relative rounded-2xl overflow-hidden group bg-[#0a0b0e] border border-white/10 shrink-0 cursor-pointer"
+										data-cursor="VIEW"
+										data-index="1"
+										data-images="[{&quot;url&quot;: &quot;assets/projects/sentiment-iot-1.svg&quot;, &quot;alt&quot;: &quot;Sentiment Analysis with IoT \u2013 Overview&quot;}, {&quot;url&quot;: &quot;assets/projects/sentiment-iot-2.svg&quot;, &quot;alt&quot;: &quot;Sentiment Analysis \u2013 Multi-Class NLP Engine&quot;}, {&quot;url&quot;: &quot;assets/projects/sentiment-iot-3.svg&quot;, &quot;alt&quot;: &quot;Sentiment Analysis \u2013 Power BI Dashboards&quot;}]"
+										data-title="Sentiment Analysis with IoT"
+										data-link="#projects"
+										data-btn-text="EXPLORE DETAILS">
+										<img src="assets/projects/sentiment-iot-2.svg" alt="Sentiment Analysis – Multi-Class NLP Engine" width="460" height="460" decoding="async" sizes="(max-width: 640px) 280px, (max-width: 1024px) 420px, 460px" class="w-full h-full object-cover object-center transform transition-transform duration-700 ease-out group-hover:scale-105" loading="lazy">
+										<div class="pointer-events-none absolute inset-0 bg-gradient-to-t from-black/50 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+									</div>
+									<div class="curved-screen-item w-[280px] sm:w-[360px] md:w-[420px] lg:w-[460px] aspect-square relative rounded-2xl overflow-hidden group bg-[#0a0b0e] border border-white/10 shrink-0 cursor-pointer"
+										data-cursor="VIEW"
+										data-index="2"
+										data-images="[{&quot;url&quot;: &quot;assets/projects/sentiment-iot-1.svg&quot;, &quot;alt&quot;: &quot;Sentiment Analysis with IoT \u2013 Overview&quot;}, {&quot;url&quot;: &quot;assets/projects/sentiment-iot-2.svg&quot;, &quot;alt&quot;: &quot;Sentiment Analysis \u2013 Multi-Class NLP Engine&quot;}, {&quot;url&quot;: &quot;assets/projects/sentiment-iot-3.svg&quot;, &quot;alt&quot;: &quot;Sentiment Analysis \u2013 Power BI Dashboards&quot;}]"
+										data-title="Sentiment Analysis with IoT"
+										data-link="#projects"
+										data-btn-text="EXPLORE DETAILS">
+										<img src="assets/projects/sentiment-iot-3.svg" alt="Sentiment Analysis – Power BI Dashboards" width="460" height="460" decoding="async" sizes="(max-width: 640px) 280px, (max-width: 1024px) 420px, 460px" class="w-full h-full object-cover object-center transform transition-transform duration-700 ease-out group-hover:scale-105" loading="lazy">
+										<div class="pointer-events-none absolute inset-0 bg-gradient-to-t from-black/50 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+									</div>
+						</div>
+
+						<div class="flex items-center justify-center pt-3 pb-2">
+							<div class="curved-slider-dots-pill">
+											<button type="button" class="curved-slider-dot active" aria-label="Slide 1" data-cursor="SLIDE"></button>
+											<button type="button" class="curved-slider-dot " aria-label="Slide 2" data-cursor="SLIDE"></button>
+											<button type="button" class="curved-slider-dot " aria-label="Slide 3" data-cursor="SLIDE"></button>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+
+			<!-- Explore All Repositories CTA -->
+			<div class="pt-4 flex flex-wrap items-center justify-center gap-4">
+				<a href="https://github.com/codewithhem" target="_blank" rel="noopener noreferrer nofollow" class="nbk-pill-btn group text-xs sm:text-sm py-3 px-8 font-mono font-bold tracking-wider inline-flex items-center gap-2.5 shadow-[0_10px_30px_rgba(0,0,0,0.8),0_0_25px_rgba(34,211,238,0.25)]" data-cursor="GITHUB">
+					<span>Explore More on GitHub (@codewithhem) ↗</span>
+				</a>
+			</div>
+		</div>
+	</section>
+
+	<!-- 4.5 ACHIEVEMENTS & HACKATHONS SECTION -->
+	<section id="achievements" class="py-28 sm:py-36 bg-transparent relative z-10" aria-labelledby="achievements-title">
+		<div class="max-w-7xl mx-auto px-6 space-y-16">
+
+			<!-- Section Headline -->
+			<div class="text-drop-stage text-center py-6 overflow-visible max-w-4xl mx-auto">
+				<!-- Eyebrow: HACKATHONS & RECOGNITIONS -->
+				<div class="flex items-center justify-center gap-2 mb-4" style="perspective: 2000px; transform-style: preserve-3d;">
+					<div class="text-drop__eyebrow inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full bg-black/70 border border-amber-400/30 backdrop-blur-xl shadow-[0_4px_24px_rgba(0,0,0,0.8),0_0_15px_rgba(245,158,11,0.2)]" data-no-split="true">
+						<span class="w-2 h-2 rounded-full bg-amber-400 shadow-[0_0_8px_#fbbf24] animate-pulse"></span>
+						<span class="text-xs sm:text-[13px] font-mono uppercase tracking-[0.25em] text-amber-300 font-semibold select-none">
+							HACKATHONS &amp; RECOGNITIONS
+						</span>
+					</div>
+				</div>
+
+				<!-- Headline -->
+				<h2 id="achievements-title" class="text-3xl sm:text-5xl md:text-6xl lg:text-7xl font-black font-['Outfit'] tracking-tight text-white leading-[1.08] m-0" data-no-split="true">
+					<span class="text-drop__line block chroma-heading">
+						Competitive Hackathons &amp;
+					</span>
+					<span class="text-drop__line block chroma-heading">
+						Industry Certifications.
+					</span>
+				</h2>
+				<p class="text-slate-400 text-sm sm:text-base font-light mt-4 max-w-2xl mx-auto">
+					Prototyping under pressure, architecting real-world web systems, and validating specialized AI capabilities.
+				</p>
+			</div>
+
+			<!-- Grid of Achievement Cards -->
+			<div class="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-6xl mx-auto">
+				
+				<!-- 1. HackBhoomi 2.0 (Smart India Hackathon) -->
+				<div class="relative p-8 rounded-3xl bg-[#0c0d18]/90 border border-amber-400/40 hover:border-amber-400 transition-all duration-300 backdrop-blur-xl shadow-[0_15px_40px_rgba(0,0,0,0.8),0_0_25px_rgba(245,158,11,0.15)] group flex flex-col justify-between">
+					<div class="space-y-4">
+						<div class="flex items-center justify-between gap-4 flex-wrap">
+							<span class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-amber-500/15 border border-amber-400/40 text-amber-300 text-xs font-mono font-bold tracking-wider">
+								<span class="w-1.5 h-1.5 rounded-full bg-amber-400 animate-pulse"></span>
+								3RD PLACE TEAM WINNER 🏆
+							</span>
+							<span class="text-xs font-mono text-slate-400">SMART INDIA HACKATHON</span>
+						</div>
+
+						<h3 class="text-2xl sm:text-3xl font-bold font-['Outfit'] text-white group-hover:text-amber-200 transition-colors">
+							HackBhoomi 2.0
+						</h3>
+						<p class="text-sm font-mono text-cyan-300">
+							Internal Smart India Hackathon Qualifier
+						</p>
+
+						<p class="text-sm text-slate-300 leading-relaxed font-light">
+							Secured 3rd place in a high-intensity hackathon with multi-member team collaboration. Rapidly designed, engineered, and demonstrated a full-stack solution addressing real-world problem statements under rigid time constraints.
+						</p>
+
+						<button type="button" class="nbk-trophy-preview" data-trophy-lightbox="true" data-src="assets/hackbhoomi-trophy.jpg" data-title="HackBhoomi 2.0 — 3rd Place Team Winner 🏆" data-cursor="VIEW" aria-label="View HackBhoomi 2.0 Winning Trophy Photo">
+							<img src="assets/hackbhoomi-trophy.jpg" alt="Hem Shukla holding HackBhoomi 2.0 Third Prize Trophy">
+							<span class="nbk-trophy-preview__overlay">
+								<span class="nbk-trophy-preview__pill">🏆 Winning Moment • Click to Expand</span>
+							</span>
+						</button>
+					</div>
+
+					<div class="pt-6 mt-6 border-t border-white/10 space-y-4">
+						<div class="flex flex-wrap items-center gap-2">
+							<span class="px-2.5 py-0.5 rounded-md bg-white/5 text-[11px] font-mono text-slate-300">Rapid Prototyping</span>
+							<span class="px-2.5 py-0.5 rounded-md bg-white/5 text-[11px] font-mono text-slate-300">Team Leadership</span>
+							<span class="px-2.5 py-0.5 rounded-md bg-white/5 text-[11px] font-mono text-slate-300">Full Stack System</span>
+						</div>
+						<div>
+							<button type="button" class="cert-pill-link cert-pill-link--amber" data-trophy-lightbox="true" data-src="assets/hackbhoomi-trophy.jpg" data-title="HackBhoomi 2.0 — 3rd Place Team Winner 🏆" data-cursor="VIEW">
+								<span>📸 View Trophy Photo</span>
+								<span>↗</span>
+							</button>
+						</div>
+					</div>
+				</div>
+
+				<!-- 2. EY & Microsoft: AI Skills Passport -->
+				<div class="relative p-8 rounded-3xl bg-[#0c0d18]/90 border border-blue-500/30 hover:border-blue-400 transition-all duration-300 backdrop-blur-xl shadow-[0_15px_40px_rgba(0,0,0,0.8),0_0_20px_rgba(59,130,246,0.14)] group flex flex-col justify-between">
+					<div class="space-y-4">
+						<div class="flex items-center justify-between gap-4 flex-wrap">
+							<span class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-blue-500/15 border border-blue-500/30 text-blue-300 text-xs font-mono font-bold tracking-wider">
+								<span class="w-1.5 h-1.5 rounded-full bg-blue-400 animate-pulse"></span>
+								CERTIFIED • EY &amp; MICROSOFT
+							</span>
+							<span class="text-xs font-mono text-slate-400">COMPLETION</span>
+						</div>
+
+						<h3 class="text-2xl sm:text-3xl font-bold font-['Outfit'] text-white transition-colors">
+							AI Skills Passport
+						</h3>
+						<p class="text-sm font-mono text-blue-300">
+							Offered by EY &amp; Microsoft
+						</p>
+
+						<p class="text-sm text-slate-300 leading-relaxed font-light">
+							Completed EY and Microsoft's AI Skills Passport covering general AI foundations and employability modules across Technology, Sustainability, Business &amp; Entrepreneurship.
+						</p>
+					</div>
+
+					<div class="pt-6 mt-6 border-t border-white/10 space-y-4">
+						<div class="flex flex-wrap items-center gap-2">
+							<span class="px-2.5 py-0.5 rounded-md bg-white/5 text-[11px] font-mono text-slate-300">AI Foundations</span>
+							<span class="px-2.5 py-0.5 rounded-md bg-white/5 text-[11px] font-mono text-slate-300">Technology</span>
+							<span class="px-2.5 py-0.5 rounded-md bg-white/5 text-[11px] font-mono text-slate-300">Employability</span>
+						</div>
+						<div>
+							<a href="assets/certificates/ey-microsoft-ai-skills-passport.pdf" target="_blank" rel="noopener noreferrer" class="cert-pill-link cert-pill-link--blue" data-cursor="VIEW">
+								<span>📄 View Certificate</span>
+								<span>↗</span>
+							</a>
+						</div>
+					</div>
+				</div>
+
+				<!-- 3. IndiaAI x Meta x Nasscom FutureSkills: LLM For Young Developers -->
+				<div class="relative p-8 rounded-3xl bg-[#0c0d18]/90 border border-rose-500/30 hover:border-rose-400 transition-all duration-300 backdrop-blur-xl shadow-[0_15px_40px_rgba(0,0,0,0.8),0_0_20px_rgba(244,63,94,0.14)] group flex flex-col justify-between">
+					<div class="space-y-4">
+						<div class="flex items-center justify-between gap-4 flex-wrap">
+							<span class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-rose-500/15 border border-rose-400/30 text-rose-300 text-xs font-mono font-bold tracking-wider">
+								<span class="w-1.5 h-1.5 rounded-full bg-rose-400 animate-pulse"></span>
+								FEB 2026 • META &amp; INDIAAI
+							</span>
+							<span class="text-xs font-mono text-slate-400">NASSCOM FUTURESKILLS</span>
+						</div>
+
+						<h3 class="text-2xl sm:text-3xl font-bold font-['Outfit'] text-white transition-colors">
+							LLM For Young Developers
+						</h3>
+						<p class="text-sm font-mono text-rose-300">
+							IndiaAI × Meta × AICTE × Nasscom
+						</p>
+
+						<p class="text-sm text-slate-300 leading-relaxed font-light">
+							Completed the foundational Large Language Models course (Issued Feb 18, 2026) under the IndiaAI, Meta, AICTE, and Nasscom FutureSkills Prime emerging technologies initiative.
+						</p>
+					</div>
+
+					<div class="pt-6 mt-6 border-t border-white/10 space-y-4">
+						<div class="flex flex-wrap items-center gap-2">
+							<span class="px-2.5 py-0.5 rounded-md bg-white/5 text-[11px] font-mono text-slate-300">Large Language Models</span>
+							<span class="px-2.5 py-0.5 rounded-md bg-white/5 text-[11px] font-mono text-slate-300">Meta AI</span>
+							<span class="px-2.5 py-0.5 rounded-md bg-white/5 text-[11px] font-mono text-slate-300">FutureSkills Prime</span>
+						</div>
+						<div>
+							<a href="assets/certificates/indiaai-meta-llm.pdf" target="_blank" rel="noopener noreferrer" class="cert-pill-link cert-pill-link--rose" data-cursor="VIEW">
+								<span>📄 View Certificate</span>
+								<span>↗</span>
+							</a>
+						</div>
+					</div>
+				</div>
+
+				<!-- 4. Python Full Stack Virtual Internship (EduSkills / AICTE) -->
+				<div class="relative p-8 rounded-3xl bg-[#0c0d18]/90 border border-emerald-400/30 hover:border-emerald-400 transition-all duration-300 backdrop-blur-xl shadow-[0_15px_40px_rgba(0,0,0,0.8),0_0_20px_rgba(16,185,129,0.12)] group flex flex-col justify-between">
+					<div class="space-y-4">
+						<div class="flex items-center justify-between gap-4 flex-wrap">
+							<span class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-emerald-500/15 border border-emerald-400/40 text-emerald-300 text-xs font-mono font-bold tracking-wider">
+								<span class="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse"></span>
+								INTERNSHIP CERTIFIED 🐍
+							</span>
+							<span class="text-xs font-mono text-slate-400">EDUSKILLS • MAR 2026</span>
+						</div>
+
+						<h3 class="text-2xl sm:text-3xl font-bold font-['Outfit'] text-white group-hover:text-emerald-200 transition-colors">
+							Python Full Stack Development
+						</h3>
+						<p class="text-sm font-mono text-emerald-300">
+							10-Week Internship Credential • ID: 2026-5F3615F79F
+						</p>
+
+						<p class="text-sm text-slate-300 leading-relaxed font-light">
+							Completed 10-week intensive internship building FastAPI + Pydantic + SQLAlchemy backends integrated with React (Hooks, Redux/Zustand) &amp; an E-Commerce Platform Capstone.
+						</p>
+					</div>
+
+					<div class="pt-6 mt-6 border-t border-white/10 space-y-4">
+						<div class="flex flex-wrap items-center gap-2">
+							<span class="px-2.5 py-0.5 rounded-md bg-white/5 text-[11px] font-mono text-slate-300">Python</span>
+							<span class="px-2.5 py-0.5 rounded-md bg-white/5 text-[11px] font-mono text-slate-300">FastAPI</span>
+							<span class="px-2.5 py-0.5 rounded-md bg-white/5 text-[11px] font-mono text-slate-300">React</span>
+							<span class="px-2.5 py-0.5 rounded-md bg-white/5 text-[11px] font-mono text-slate-300">SQLAlchemy</span>
+						</div>
+						<div>
+							<a href="assets/certificates/eduskills-python-fullstack.pdf" target="_blank" rel="noopener noreferrer" class="cert-pill-link cert-pill-link--emerald" data-cursor="VIEW">
+								<span>📄 View Certificate</span>
+								<span>↗</span>
+							</a>
+						</div>
+					</div>
+				</div>
+
+				<!-- 5. Generative AI with Snowflake -->
+				<div class="relative p-8 rounded-3xl bg-[#0c0d18]/90 border border-cyan-400/30 hover:border-cyan-400 transition-all duration-300 backdrop-blur-xl shadow-[0_15px_40px_rgba(0,0,0,0.8),0_0_20px_rgba(34,211,238,0.12)] group flex flex-col justify-between">
+					<div class="space-y-4">
+						<div class="flex items-center justify-between gap-4 flex-wrap">
+							<span class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-cyan-500/15 border border-cyan-400/40 text-cyan-300 text-xs font-mono font-bold tracking-wider">
+								<span class="w-1.5 h-1.5 rounded-full bg-cyan-400 animate-pulse"></span>
+								CERTIFIED 2025 ❄️
+							</span>
+							<span class="text-xs font-mono text-slate-400">LINKEDIN LEARNING</span>
+						</div>
+
+						<h3 class="text-2xl sm:text-3xl font-bold font-['Outfit'] text-white group-hover:text-cyan-200 transition-colors">
+							Generative AI with Snowflake
+						</h3>
+						<p class="text-sm font-mono text-cyan-300">
+							Snowflake Cortex &amp; LLM Architecture
+						</p>
+
+						<p class="text-sm text-slate-300 leading-relaxed font-light">
+							Mastered enterprise generative AI implementation, prompt engineering strategies, AI SQL queries, and Snowflake Cortex features for seamless data intelligence and LLM integration.
+						</p>
+					</div>
+
+					<div class="pt-6 mt-6 border-t border-white/10 flex flex-wrap items-center gap-2">
+						<span class="px-2.5 py-0.5 rounded-md bg-white/5 text-[11px] font-mono text-slate-300">LLMs</span>
+						<span class="px-2.5 py-0.5 rounded-md bg-white/5 text-[11px] font-mono text-slate-300">Prompt Engineering</span>
+						<span class="px-2.5 py-0.5 rounded-md bg-white/5 text-[11px] font-mono text-slate-300">Snowflake Cortex</span>
+					</div>
+				</div>
+
+				<!-- 6. AI Tools & ChatGPT Workshop -->
+				<div class="relative p-8 rounded-3xl bg-[#0c0d18]/90 border border-purple-400/30 hover:border-purple-400 transition-all duration-300 backdrop-blur-xl shadow-[0_15px_40px_rgba(0,0,0,0.8),0_0_20px_rgba(168,85,247,0.12)] group flex flex-col justify-between">
+					<div class="space-y-4">
+						<div class="flex items-center justify-between gap-4 flex-wrap">
+							<span class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-purple-500/15 border border-purple-400/40 text-purple-300 text-xs font-mono font-bold tracking-wider">
+								<span class="w-1.5 h-1.5 rounded-full bg-purple-400 animate-pulse"></span>
+								WORKSHOP CERTIFIED ⚡
+							</span>
+							<span class="text-xs font-mono text-slate-400">BE10X • 2025</span>
+						</div>
+
+						<h3 class="text-2xl sm:text-3xl font-bold font-['Outfit'] text-white group-hover:text-purple-200 transition-colors">
+							AI Tools &amp; Automation
+						</h3>
+						<p class="text-sm font-mono text-purple-300">
+							AI Productivity &amp; Workflow Acceleration
+						</p>
+
+						<p class="text-sm text-slate-300 leading-relaxed font-light">
+							Hands-on training in leveraging advanced AI tools and LLM automations to drastically reduce development latency and accelerate modern software delivery.
+						</p>
+					</div>
+
+					<div class="pt-6 mt-6 border-t border-white/10 flex flex-wrap items-center gap-2">
+						<span class="px-2.5 py-0.5 rounded-md bg-white/5 text-[11px] font-mono text-slate-300">AI Productivity</span>
+						<span class="px-2.5 py-0.5 rounded-md bg-white/5 text-[11px] font-mono text-slate-300">ChatGPT</span>
+						<span class="px-2.5 py-0.5 rounded-md bg-white/5 text-[11px] font-mono text-slate-300">Automation</span>
+					</div>
+				</div>
+
+			</div>
+		</div>
+	</section>
+
+
+	<!-- Editorial Philosophy Quote: Positioned above About Section -->
+	<section class="text-drop-stage relative bg-transparent py-28 sm:py-36 px-6 flex items-center justify-center select-none overflow-hidden z-20" aria-label="Philosophy Quote">
+		<div class="max-w-4xl mx-auto text-center relative z-10">
+			<blockquote class="m-0 space-y-6 relative">
+				<!-- Refined Editorial Quotation Mark -->
+				<span class="block font-serif text-5xl sm:text-7xl text-cyan-400/50 select-none leading-none mx-auto" aria-hidden="true">“</span>
+
+				<p class="text-drop__line text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-light font-['Outfit'] italic text-slate-200 leading-snug sm:leading-snug m-0">
+					Design without engineering is a picture.					<span class="text-white font-medium not-italic drop-shadow-[0_0_20px_rgba(255,255,255,0.35)]">Engineering without design is a tool.</span>
+					<span class="text-cyan-300 font-bold not-italic drop-shadow-[0_0_25px_rgba(6,182,212,0.6)]">You need both.</span>
+				</p>
+
+				<footer class="text-drop__line pt-4 flex items-center justify-center gap-4">
+					<span class="w-12 h-[1px] bg-gradient-to-r from-transparent via-cyan-400/60 to-transparent"></span>
+					<cite class="not-italic text-sm sm:text-base font-mono font-bold tracking-[0.3em] text-cyan-400 uppercase">
+						— HEM SHUKLA —
+					</cite>
+					<span class="w-12 h-[1px] bg-gradient-to-r from-transparent via-cyan-400/60 to-transparent"></span>
+				</footer>
+			</blockquote>
+		</div>
+	</section>
+
+	<!-- 5. Editorial About Title Section -->
+	<section id="about" class="pt-28 pb-12 sm:pb-14 bg-transparent relative z-20 flex flex-col items-center justify-center select-none" aria-labelledby="about-title">
+		
+		<!-- Ambient Atmosphere Auras -->
+		<div class="pointer-events-none absolute left-1/2 -translate-x-1/2 top-1/2 -translate-y-1/2 w-[600px] h-[600px] rounded-full bg-gradient-to-tr from-cyan-500/[0.07] via-purple-600/[0.05] to-transparent blur-[140px]"></div>
+		<div class="pointer-events-none absolute left-1/2 -translate-x-1/2 top-1/2 -translate-y-1/2 text-[14rem] sm:text-[22rem] font-black font-['Outfit'] text-white/[0.012] select-none tracking-tighter leading-none z-0">
+			HS
+		</div>
+
+		<div class="max-w-4xl mx-auto px-6 w-full text-center relative z-10">
+			<!-- Centered Section Header: Eyebrow & Giant Headline (Restored Original 2-Line Layout) -->
+			<div class="text-drop-stage text-center space-y-4 sm:space-y-6 max-w-4xl mx-auto">
+				<!-- Eyebrow: ABOUT -->
+				<div class="flex items-center justify-center gap-2" style="perspective: 2000px; transform-style: preserve-3d;">
+					<div class="text-drop__eyebrow inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full bg-black/70 border border-white/20 backdrop-blur-xl shadow-[0_4px_24px_rgba(0,0,0,0.8),0_0_15px_rgba(34,211,238,0.15)]" data-no-split="true">
+						<span class="w-2 h-2 rounded-full bg-cyan-400 shadow-[0_0_8px_#22d3ee] animate-pulse"></span>
+						<span class="text-xs sm:text-[13px] font-mono uppercase tracking-[0.25em] text-slate-200 font-semibold select-none drop-shadow-[0_2px_8px_rgba(0,0,0,0.9)]">
+							ABOUT						</span>
+					</div>
+				</div>
+
+				<!-- Giant Heading: Namaste, properly / this time. -->
+				<h2 id="about-title" class="text-4xl sm:text-6xl md:text-7xl lg:text-8xl font-black font-['Outfit'] tracking-tight text-white leading-[1.06] m-0 text-center" data-no-split="true">
+					<span class="text-drop__line block chroma-heading">
+						Namaste, properly					</span>
+					<span class="text-drop__line block chroma-heading">
+						this time.					</span>
+				</h2>
+			</div>
+		</div>
+	</section>
+
+	<!-- 3D Perspective Double-Door Window Showcase Section -->
+	<section id="about-window-showcase-section" class="relative w-full py-12 sm:py-16 min-h-[580px] bg-transparent z-20 flex flex-col items-center justify-center select-none overflow-visible" aria-label="About Window Showcase">
+		
+		<div id="about-window-pin-wrapper" class="relative w-full max-w-4xl mx-auto px-4 sm:px-6 flex flex-col items-center justify-center select-none overflow-visible">
+				
+				<!-- 3D Window Box: Same fixed container width closed and open, doors swing out-of-the-box -->
+				<div id="about-window" class="nbk-window relative w-full min-h-[500px] sm:min-h-[530px] rounded-[2rem] bg-[#0c0d16] border border-white/15 shadow-[0_25px_70px_-15px_rgba(0,0,0,0.95),0_0_40px_rgba(34,211,238,0.1)] flex flex-col items-center justify-center overflow-visible" style="perspective: 1200px; transform-style: preserve-3d;">
+					
+					<!-- Deep Luxury Chamber Surface Background -->
+					<div class="nbk-window__chamber absolute inset-0 rounded-[2rem] bg-gradient-to-b from-[#111322] via-[#090a10] to-[#040407] z-0 overflow-hidden">
+						<!-- Subtle Static Atmospheric Radial Glows -->
+						<div class="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_50%_35%,rgba(34,211,238,0.14),transparent_65%)]"></div>
+						<div class="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_50%_80%,rgba(168,85,247,0.10),transparent_70%)]"></div>
+					</div>
+
+					<!-- Revealed Interior Content: Avatar, First Name, Role, Description, Socials & CTA Button -->
+					<div class="nbk-window__content absolute inset-0 z-20 flex flex-col items-center justify-center p-6 sm:p-8 md:p-10 text-white select-none">
+						
+						<!-- 1. Avatar Nexus with Radiant Ethereal Aura -->
+						<div class="nbk-window__avatar relative flex flex-col items-center text-center mb-1">
+							<div class="relative group/avatar flex flex-col items-center text-center">
+								<!-- Multi-Layer Radiant Ethereal Glow Halo -->
+								<div class="absolute -inset-2.5 rounded-full bg-gradient-to-tr from-purple-600/40 via-cyan-400/40 to-emerald-400/30 opacity-75 blur-xl pointer-events-none animate-pulse"></div>
+								
+								<!-- Outer Concentric Glass Ring Bezel -->
+								<div class="relative w-20 h-20 sm:w-24 sm:h-24 rounded-full p-1 bg-gradient-to-b from-white/25 via-white/10 to-white/15 border border-white/20 backdrop-blur-2xl shadow-[0_15px_40px_-10px_rgba(0,0,0,0.9),0_0_25px_rgba(34,211,238,0.25)] transition-transform duration-500 hover:scale-105">
+									<div class="w-full h-full rounded-full overflow-hidden bg-gradient-to-tr from-cyan-950/40 to-slate-900 border border-white/20 shadow-inner flex items-center justify-center">
+										<img src="assets/avatar.jpg?v=trophy" alt="Hem Shukla" class="w-full h-full object-cover object-center transform transition-transform duration-700 hover:scale-110">
+									</div>
+								</div>
+							</div>
+						</div>
+
+						<!-- 2. First Name Only: "Hem Shukla" (Transitions in AFTER avatar) -->
+						<div class="nbk-window__name text-center">
+							<h3 class="text-2xl sm:text-3xl font-bold font-['Outfit'] text-white tracking-tight m-0 drop-shadow-[0_2px_15px_rgba(0,0,0,0.8)]">
+								Hem Shukla
+							</h3>
+						</div>
+
+						<!-- 3. Web Engineer Badge (Transitions in AFTER name) -->
+						<div class="nbk-window__role text-center mt-1">
+							<div class="inline-flex items-center gap-2 px-3 py-0.5 rounded-full bg-cyan-500/15 border border-cyan-400/30 text-[10px] sm:text-[11px] font-mono uppercase tracking-[0.22em] text-cyan-300 font-semibold shadow-[0_0_12px_rgba(34,211,238,0.15)]">
+								<span class="w-1.5 h-1.5 rounded-full bg-cyan-400 animate-pulse"></span>
+								FULL STACK AI ENGINEER							</div>
+						</div>
+
+						<!-- 4. Professional Bio Description (Transitions in AFTER role) -->
+						<div class="nbk-window__desc text-center max-w-xl mx-auto px-4 mt-3">
+							<p class="text-xs sm:text-sm md:text-base text-slate-200 font-light leading-relaxed drop-shadow-[0_1px_8px_rgba(0,0,0,0.7)]">
+								I’m a Full Stack &amp; AI Developer pursuing my MCA at Invertis University, focused on building fast, scalable, and user-centric web applications. During my Web Development internship at Unified Mentor, I engineered production solutions including TravelBharat and Silent SOS, backed by AICTE EduSkills Python Full Stack training and a 3rd Place finish at HackBhoomi 2.0 (SIH).							</p>
+						</div>
+
+						<!-- 5. Social Media Links Below Description -->
+						<div class="nbk-window__socials flex flex-wrap items-center justify-center gap-2 sm:gap-2.5 mt-4 pointer-events-auto" aria-label="Social Channels">
+							<!-- GitHub -->
+							<a href="https://github.com/codewithhem" target="_blank" rel="noopener noreferrer nofollow" class="group/soc flex items-center gap-2 px-3 py-1.5 rounded-full bg-white/[0.05] border border-white/10 hover:border-cyan-400/40 hover:bg-cyan-500/10 text-slate-300 hover:text-cyan-300 transition-all duration-300 backdrop-blur-md shadow-sm" title="GitHub" data-cursor="GITHUB">
+								<svg class="w-3.5 h-3.5 text-slate-400 group-hover/soc:text-cyan-300 transition-colors" viewBox="0 0 24 24" fill="currentColor">
+									<path fill-rule="evenodd" clip-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/>
+								</svg>
+								<span class="text-[11px] font-mono tracking-wider font-medium">GitHub</span>
+								<span class="text-[9px] text-slate-500 group-hover/soc:text-cyan-400 transition-colors">↗</span>
+							</a>
+
+							<!-- LinkedIn -->
+							<a href="https://www.linkedin.com/in/hem-shukla" target="_blank" rel="noopener noreferrer nofollow" class="group/soc flex items-center gap-2 px-3 py-1.5 rounded-full bg-white/[0.05] border border-white/10 hover:border-cyan-400/40 hover:bg-cyan-500/10 text-slate-300 hover:text-cyan-300 transition-all duration-300 backdrop-blur-md shadow-sm" title="LinkedIn" data-cursor="LINKEDIN">
+								<svg class="w-3.5 h-3.5 text-slate-400 group-hover/soc:text-cyan-300 transition-colors" viewBox="0 0 24 24" fill="currentColor">
+									<path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.46 10.9v8.37H9.2V10.9H6.46M7.83 6.45a1.6 1.6 0 0 0-1.6 1.6 1.6 1.6 0 0 0 1.6 1.6 1.6 1.6 0 0 0 1.6-1.6 1.6 1.6 0 0 0-1.6-1.6Z"/>
+								</svg>
+								<span class="text-[11px] font-mono tracking-wider font-medium">LinkedIn</span>
+								<span class="text-[9px] text-slate-500 group-hover/soc:text-cyan-400 transition-colors">↗</span>
+							</a>
+
+							<!-- Instagram -->
+							<a href="https://www.instagram.com/hem_shukla/" target="_blank" rel="noopener noreferrer nofollow" class="group/soc flex items-center gap-2 px-3 py-1.5 rounded-full bg-white/[0.05] border border-white/10 hover:border-cyan-400/40 hover:bg-cyan-500/10 text-slate-300 hover:text-cyan-300 transition-all duration-300 backdrop-blur-md shadow-sm" title="Instagram @hem_shukla" data-cursor="INSTAGRAM">
+								<svg class="w-3.5 h-3.5 text-slate-400 group-hover/soc:text-cyan-300 transition-colors" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+									<rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+									<path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+									<line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+								</svg>
+								<span class="text-[11px] font-mono tracking-wider font-medium">Instagram</span>
+								<span class="text-[9px] text-slate-500 group-hover/soc:text-cyan-400 transition-colors">↗</span>
+							</a>
+
+							<!-- Email -->
+							<a href="mailto:hemshukla46@gmail.com" class="group/soc flex items-center gap-2 px-3 py-1.5 rounded-full bg-white/[0.05] border border-white/10 hover:border-cyan-400/40 hover:bg-cyan-500/10 text-slate-300 hover:text-cyan-300 transition-all duration-300 backdrop-blur-md shadow-sm" title="Email" data-cursor="EMAIL">
+								<svg class="w-3.5 h-3.5 text-slate-400 group-hover/soc:text-cyan-300 transition-colors" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+									<rect width="20" height="16" x="2" y="4" rx="2"></rect>
+									<path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+								</svg>
+								<span class="text-[11px] font-mono tracking-wider font-medium">Email</span>
+								<span class="text-[9px] text-slate-500 group-hover/soc:text-cyan-400 transition-colors">↗</span>
+							</a>
+						</div>
+
+						<!-- 6. "Download Resume" & "Get in Touch" CTA Buttons (Transitions in AFTER socials) -->
+						<div class="nbk-window__cta pt-4 flex flex-wrap items-center justify-center gap-3">
+							<a href="assets/Hem_Shukla_Resume.pdf" download="Hem_Shukla_Resume.pdf" target="_blank" rel="noopener noreferrer" class="nbk-pill-btn group text-xs sm:text-sm py-2.5 px-7 font-mono font-semibold tracking-wider inline-flex items-center justify-center shadow-[0_10px_25px_rgba(0,0,0,0.8),0_0_20px_rgba(34,211,238,0.2)]" data-cursor="RESUME">
+								<span>Download Resume</span>
+							</a>
+						</div>
+					</div>
+
+					<!-- Left 3D Door Shutter (Swings open -130deg in true 3D perspective as in Screenshot 1) -->
+					<div class="nbk-window__door nbk-window__door--left" aria-hidden="true"></div>
+
+					<!-- Right 3D Door Shutter (Swings open +130deg in true 3D perspective as in Screenshot 1) -->
+					<div class="nbk-window__door nbk-window__door--right" aria-hidden="true"></div>
+
+					<!-- Center Namaste Emblem & Return CTA (displayed across closed doors) -->
+					<div class="nbk-window__namaste-seal absolute inset-0 z-40 flex flex-col items-center justify-center text-center">
+						<!-- Circular Seal Medallion with Icon -->
+						<div class="relative w-24 h-24 sm:w-28 sm:h-28 rounded-full bg-[#0e101c]/95 border border-white/20 backdrop-blur-2xl shadow-[0_15px_45px_rgba(0,0,0,0.85),0_0_30px_rgba(34,211,238,0.3)] flex items-center justify-center p-4">
+							<div class="absolute -inset-4 rounded-full bg-gradient-to-tr from-purple-600/35 via-cyan-400/35 to-emerald-400/30 opacity-80 blur-xl pointer-events-none animate-pulse"></div>
+							<img src="assets/icons/namaste-icon.svg" alt="Namaste" class="w-full h-full object-contain filter drop-shadow-[0_0_12px_rgba(34,211,238,0.75)]">
+						</div>
+						<span class="nbk-window__hint">Click Namaste to open</span>
+
+						<!-- "Still reading? Let's talk" CTA button: Positioned under Namaste seal, reveals after closing on scroll down -->
+						<div id="about-still-reading" class="mt-5 pointer-events-none opacity-0 scale-90">
+							<a href="#contact" class="nbk-pill-btn group text-xs sm:text-sm py-2.5 px-6 font-mono font-semibold tracking-wider inline-flex items-center justify-center shadow-[0_10px_25px_rgba(0,0,0,0.85),0_0_20px_rgba(34,211,238,0.25)]" data-cursor="TALK">
+								<span>Still reading? Let’s talk</span>
+							</a>
+						</div>
+					</div>
+
+				</div>
+			</div>
+	</section>
+</main>
+
+<footer id="colophon" class="nbk-footer relative pt-0 overflow-hidden" role="contentinfo">
+
+	<!-- 1. The Curve Line (Solar Eclipse Horizon Line - Immediately below about card) -->
+	<div class="relative z-20 w-full flex flex-col items-center justify-center pointer-events-none -mt-3 sm:-mt-6 mb-2 sm:mb-4">
+		<!-- The Solar Eclipse Arc SVG -->
+		<div class="relative w-full max-w-6xl mx-auto px-4 flex justify-center items-center">
+			<svg class="w-full h-16 sm:h-24 overflow-visible" viewBox="0 0 1200 100" fill="none" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
+				<defs>
+					<!-- Solar Eclipse Corona Gradient: White-Hot Core transitioning to Electric Cyan & Cosmic Indigo -->
+					<linearGradient id="nbk-eclipse-rim" x1="0%" y1="0%" x2="100%" y2="0%">
+						<stop offset="0%" stop-color="#818cf8" stop-opacity="0" />
+						<stop offset="12%" stop-color="#818cf8" stop-opacity="0.25" />
+						<stop offset="28%" stop-color="#38bdf8" stop-opacity="0.65" />
+						<stop offset="45%" stop-color="#67e8f9" stop-opacity="0.95" />
+						<stop offset="49%" stop-color="#ffffff" stop-opacity="1" />
+						<stop offset="50%" stop-color="#ffffff" stop-opacity="1" />
+						<stop offset="51%" stop-color="#ffffff" stop-opacity="1" />
+						<stop offset="55%" stop-color="#67e8f9" stop-opacity="0.95" />
+						<stop offset="72%" stop-color="#38bdf8" stop-opacity="0.65" />
+						<stop offset="88%" stop-color="#818cf8" stop-opacity="0.25" />
+						<stop offset="100%" stop-color="#818cf8" stop-opacity="0" />
+					</linearGradient>
+
+					<!-- Multi-stage Optical Corona Bloom Filter -->
+					<filter id="nbk-eclipse-glow" x="-20%" y="-150%" width="140%" height="400%">
+						<feGaussianBlur stdDeviation="7" result="wideCorona" />
+						<feGaussianBlur stdDeviation="2.5" result="sharpCorona" />
+						<feMerge>
+							<feMergeNode in="wideCorona" />
+							<feMergeNode in="sharpCorona" />
+							<feMergeNode in="SourceGraphic" />
+						</feMerge>
+					</filter>
+				</defs>
+
+				<!-- Layer 1: Outer Corona Ethereal Halo -->
+				<path d="M0,85 Q600,12 1200,85" stroke="url(#nbk-eclipse-rim)" stroke-width="8" filter="url(#nbk-eclipse-glow)" opacity="0.45" />
+
+				<!-- Layer 2: Mid-layer Vibrant Solar Flare Filament -->
+				<path d="M0,85 Q600,12 1200,85" stroke="url(#nbk-eclipse-rim)" stroke-width="3" filter="url(#nbk-eclipse-glow)" opacity="0.9" />
+
+				<!-- Layer 3: Razor-Sharp Blazing Rim (The White-Hot Solar Limb) -->
+				<path d="M0,85 Q600,12 1200,85" stroke="url(#nbk-eclipse-rim)" stroke-width="1.5" />
+			</svg>
+		</div>
+	</div>
+
+	<!-- 2. Gateway Flow Stage: Displayed AFTER the curve line -->
+	<div class="nbk-gateway-flow-stage relative w-full min-h-[460px] sm:min-h-[540px] flex flex-col justify-between items-center py-8 sm:py-12 px-6 overflow-hidden">
+		
+		<!-- Flow Canvas Engine strictly contained within this stage below the curve line -->
+		<div class="nbk-footer-flow-wrapper absolute inset-0 z-0 overflow-hidden pointer-events-none select-none" aria-hidden="true">
+			<canvas id="footer-flow-canvas" class="nbk-footer-flow-canvas absolute inset-0 w-full h-full pointer-events-auto"></canvas>
+		</div>
+
+		<!-- TOP SIDE of Gateway Flow: Quick Section Navigation -->
+		<nav class="relative z-10 flex flex-wrap items-center justify-center gap-5 sm:gap-7 text-xs sm:text-sm font-mono tracking-wider pt-2 sm:pt-4" aria-label="Footer Quick Navigation">
+			<a href="#intro" class="text-slate-400 hover:text-cyan-300 transition-colors duration-200" data-cursor="TOP">
+				Intro
+			</a>
+			<span class="text-slate-700 select-none">•</span>
+			<a href="#approach" class="text-slate-400 hover:text-cyan-300 transition-colors duration-200" data-cursor="SKILLS">
+				Skills
+			</a>
+			<span class="text-slate-700 select-none">•</span>
+			<a href="#experience" class="text-slate-400 hover:text-cyan-300 transition-colors duration-200" data-cursor="EXP">
+				Experience
+			</a>
+			<span class="text-slate-700 select-none">•</span>
+			<a href="#projects" class="text-slate-400 hover:text-cyan-300 transition-colors duration-200" data-cursor="WORK">
+				Projects
+			</a>
+			<span class="text-slate-700 select-none">•</span>
+			<a href="#achievements" class="text-slate-400 hover:text-cyan-300 transition-colors duration-200" data-cursor="HACK">
+				Hackathon
+			</a>
+			<span class="text-slate-700 select-none">•</span>
+			<a href="#about" class="text-slate-400 hover:text-cyan-300 transition-colors duration-200" data-cursor="ABOUT">
+				About
+			</a>
+		</nav>
+
+		<!-- CENTER GATEWAY CTA: Direct Collaboration & Contact Stage -->
+		<div class="nbk-footer-cta relative z-10 flex flex-col items-center justify-center text-center my-8 px-4">
+			<div class="nbk-footer-badge">
+				<span class="nbk-footer-badge-dot"></span>
+				<span>Open for Internships, Full-Stack &amp; AI Roles</span>
+			</div>
+			<h3 class="nbk-footer-heading font-['Outfit']">
+				Let’s build something <span class="text-cyan-400">impactful.</span>
+			</h3>
+			<p class="nbk-footer-subtext">
+				Have an opportunity, collaboration, or engineering challenge in mind? Reach out directly or inspect my resume.
+			</p>
+			<div class="nbk-footer-actions">
+				<a href="#contact" class="nbk-pill-btn text-xs sm:text-sm py-2.5 px-7 font-mono font-semibold tracking-wider inline-flex items-center justify-center shadow-[0_10px_25px_rgba(0,0,0,0.85),0_0_20px_rgba(34,211,238,0.22)]" data-cursor="CONTACT">
+					<span>Get in Touch</span>
+				</a>
+				<a href="assets/Hem_Shukla_Resume.pdf" download="Hem_Shukla_Resume.pdf" target="_blank" rel="noopener noreferrer" class="cert-pill-link cert-pill-link--subtle" data-cursor="RESUME">
+					<span>📄 Download Resume</span>
+					<span>↗</span>
+				</a>
+			</div>
+		</div>
+
+		<!-- BOTTOM SIDE of Gateway Flow: Social Links, Craft Statement & Dynamic Copyright Line -->
+		<div class="relative z-10 flex flex-col items-center justify-center space-y-5 sm:space-y-6 pb-2 sm:pb-4 text-center">
+			<div class="nbk-footer-links" aria-label="Direct Contact Links">
+				<a href="https://github.com/codewithhem" target="_blank" rel="noopener noreferrer nofollow" data-cursor="GITHUB">GitHub ↗</a>
+				<span class="text-slate-700 select-none">•</span>
+				<a href="https://www.linkedin.com/in/hem-shukla" target="_blank" rel="noopener noreferrer nofollow" data-cursor="LINKEDIN">LinkedIn ↗</a>
+				<span class="text-slate-700 select-none">•</span>
+				<a href="https://www.instagram.com/hem_shukla/" target="_blank" rel="noopener noreferrer nofollow" data-cursor="INSTAGRAM">Instagram ↗</a>
+				<span class="text-slate-700 select-none">•</span>
+				<a href="mailto:hemshukla46@gmail.com" data-cursor="EMAIL">hemshukla46@gmail.com</a>
+			</div>
+
+			<!-- Crafted with Three.js, GSAP & Express.js. -->
+			<div class="flex items-center justify-center gap-2.5 text-xs sm:text-sm font-mono text-slate-300 tracking-wider">
+				<span class="relative flex h-2 w-2">
+					<span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-cyan-400 opacity-75"></span>
+					<span class="relative inline-flex rounded-full h-2 w-2 bg-cyan-400 shadow-[0_0_8px_rgba(34,211,238,0.8)]"></span>
+				</span>
+				<span>Crafted with Three.js, GSAP &amp; Express.js.</span>
+			</div>
+
+			<!-- Dynamic Copyright Line -->
+			<div class="text-[11px] sm:text-xs font-mono text-slate-500 tracking-widest text-center">
+				<p class="m-0">
+					&copy; 2026 Hem Shukla. All rights reserved.				</p>
+			</div>
+		</div>
+
+	</div>
+</footer>
+
+<!-- Global Interactive Lightbox Modal for Project Previews & Showcase Images -->
+<div id="nbk-lightbox-modal" class="fixed inset-0 z-[99999] bg-black/90 backdrop-blur-2xl opacity-0 pointer-events-none transition-all duration-300 flex items-center justify-center p-4 sm:p-8" role="dialog" aria-modal="true" aria-hidden="true">
+	<div class="nbk-lightbox-content relative max-w-5xl w-full flex flex-col items-center">
+		<!-- Prominent Floating Cross Button (✕) with high visibility -->
+		<button id="nbk-lightbox-close" type="button" class="absolute -top-3 -right-3 sm:-top-4 sm:-right-4 z-30 w-11 h-11 sm:w-12 sm:h-12 rounded-full bg-[#141416]/95 border border-white/25 text-white hover:bg-white hover:text-black hover:scale-105 active:scale-95 transition-all flex items-center justify-center shadow-[0_4px_24px_rgba(0,0,0,0.8)] backdrop-blur-xl group cursor-pointer" aria-label="Close Modal">
+			<svg class="w-5 h-5 transition-transform duration-300 group-hover:rotate-90" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+				<line x1="18" y1="6" x2="6" y2="18"></line>
+				<line x1="6" y1="6" x2="18" y2="18"></line>
+			</svg>
+		</button>
+
+		<!-- Image Display Container with Slide Controls -->
+		<div class="relative w-full max-h-[72vh] flex items-center justify-center overflow-hidden rounded-2xl border border-white/15 shadow-2xl bg-[#08090d] group/lightbox-stage">
+			<img id="nbk-lightbox-img" src="" alt="Project Case Study" class="max-h-[72vh] w-auto max-w-full object-contain rounded-2xl transition-opacity duration-200">
+
+			<!-- Navigation Prev Button (Shown when project has multiple images) -->
+			<button id="nbk-lightbox-prev" type="button" class="lightbox-nav-btn absolute left-3 sm:left-5 top-1/2 -translate-y-1/2 z-20 w-11 h-11 sm:w-12 sm:h-12 rounded-full bg-[#141416]/85 hover:bg-white hover:text-black text-white border border-white/20 backdrop-blur-xl shadow-xl flex items-center justify-center transition-all duration-200 opacity-90 sm:opacity-0 group-hover/lightbox-stage:opacity-100 hover:scale-105 active:scale-95 cursor-pointer hidden" aria-label="Previous Image">
+				<svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+					<polyline points="15 18 9 12 15 6"></polyline>
+				</svg>
+			</button>
+
+			<!-- Navigation Next Button (Shown when project has multiple images) -->
+			<button id="nbk-lightbox-next" type="button" class="lightbox-nav-btn absolute right-3 sm:right-5 top-1/2 -translate-y-1/2 z-20 w-11 h-11 sm:w-12 sm:h-12 rounded-full bg-[#141416]/85 hover:bg-white hover:text-black text-white border border-white/20 backdrop-blur-xl shadow-xl flex items-center justify-center transition-all duration-200 opacity-90 sm:opacity-0 group-hover/lightbox-stage:opacity-100 hover:scale-105 active:scale-95 cursor-pointer hidden" aria-label="Next Image">
+				<svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+					<polyline points="9 18 15 12 9 6"></polyline>
+				</svg>
+			</button>
+
+			<!-- Image Counter Pill (e.g. 1 / 3) -->
+			<div id="nbk-lightbox-counter" class="absolute bottom-3 left-1/2 -translate-x-1/2 z-20 px-3.5 py-1 rounded-full bg-black/80 border border-white/15 text-[11px] font-mono font-bold tracking-widest text-slate-200 backdrop-blur-md shadow-md hidden">
+				<span id="nbk-lightbox-current-index">1</span> / <span id="nbk-lightbox-total-count">3</span>
+			</div>
+		</div>
+
+		<div class="mt-4 flex flex-col sm:flex-row items-center justify-between gap-4 w-full px-1">
+			<div class="flex flex-col text-center sm:text-left">
+				<h3 id="nbk-lightbox-title" class="text-xl sm:text-2xl font-bold font-['Outfit'] text-white tracking-tight m-0"></h3>
+				<p id="nbk-lightbox-caption" class="text-xs font-mono text-slate-400 mt-1 m-0 hidden"></p>
+			</div>
+			
+			<!-- Dedicated Lightbox CTA Button -->
+			<a id="nbk-lightbox-cta-btn" href="#" class="nbk-pill-btn group text-xs sm:text-sm py-2.5 px-6 font-mono font-bold tracking-wider shrink-0" data-cursor="VIEW">
+				<span id="nbk-lightbox-cta-text">VIEW PROJECT</span>
+			</a>
+		</div>
+	</div>
+</div>
+
+
+
+<script type="module" id="nbk-main-js-js" src="js/main.js"></script>
+<script type="module" id="nbk-home-js-js" src="js/home.js"></script>
+<script type="module" src="js/about-window.js"></script>
+<script src="js/config.js"></script>
+
+<!-- Interactive Contact Modal for Direct Inquiries -->
+<div id="nbk-contact-modal" class="fixed inset-0 z-[100000] bg-black/85 backdrop-blur-2xl opacity-0 pointer-events-none transition-all duration-300 flex items-center justify-center p-4 sm:p-6" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="contact-modal-title">
+	<div class="relative max-w-lg w-full rounded-3xl bg-[#0d0e18]/95 border border-white/15 p-6 sm:p-8 shadow-[0_25px_70px_rgba(0,0,0,0.95),0_0_35px_rgba(34,211,238,0.2)]">
+		<!-- Close Button -->
+		<button id="nbk-contact-close" type="button" class="absolute top-4 right-4 w-10 h-10 rounded-full bg-white/5 border border-white/15 text-slate-300 hover:text-white hover:bg-white/10 transition-all flex items-center justify-center cursor-pointer" aria-label="Close Contact Modal">
+			<svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+				<line x1="18" y1="6" x2="6" y2="18"></line>
+				<line x1="6" y1="6" x2="18" y2="18"></line>
+			</svg>
+		</button>
+
+		<div class="mb-6">
+			<div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-cyan-500/10 border border-cyan-400/30 text-cyan-300 text-xs font-mono uppercase tracking-wider mb-3">
+				<span class="w-1.5 h-1.5 rounded-full bg-cyan-400 animate-pulse"></span>
+				<span>Get In Touch</span>
+			</div>
+			<h3 id="contact-modal-title" class="text-2xl sm:text-3xl font-bold font-['Outfit'] text-white tracking-tight">Let's work together.</h3>
+			<p class="text-xs sm:text-sm font-light text-slate-400 mt-1">Have a project, opportunity, or idea in mind? Leave a message or connect directly.</p>
+			<div class="flex flex-wrap items-center gap-2 mt-3">
+				<a href="https://www.linkedin.com/in/hem-shukla" target="_blank" rel="noopener noreferrer nofollow" class="cert-pill-link cert-pill-link--blue" data-cursor="LINKEDIN">
+					<span>LinkedIn</span>
+					<span>↗</span>
+				</a>
+				<a href="https://github.com/codewithhem" target="_blank" rel="noopener noreferrer nofollow" class="cert-pill-link cert-pill-link--subtle" data-cursor="GITHUB">
+					<span>GitHub (@codewithhem)</span>
+					<span>↗</span>
+				</a>
+			</div>
+		</div>
+
+		<form id="nbk-contact-form" class="space-y-4">
+			<div>
+				<label for="contact-name" class="block text-xs font-mono uppercase tracking-wider text-slate-300 mb-1.5">Your Name *</label>
+				<input type="text" id="contact-name" name="name" required placeholder="e.g. Alex Sharma" class="w-full px-4 py-2.5 rounded-xl bg-white/[0.04] border border-white/15 text-white placeholder-slate-500 text-sm focus:outline-none focus:border-cyan-400 focus:bg-white/[0.07] transition-all">
+			</div>
+
+			<div>
+				<label for="contact-email" class="block text-xs font-mono uppercase tracking-wider text-slate-300 mb-1.5">Your Email *</label>
+				<input type="email" id="contact-email" name="email" required placeholder="alex@example.com" class="w-full px-4 py-2.5 rounded-xl bg-white/[0.04] border border-white/15 text-white placeholder-slate-500 text-sm focus:outline-none focus:border-cyan-400 focus:bg-white/[0.07] transition-all">
+			</div>
+
+			<div>
+				<label for="contact-subject" class="block text-xs font-mono uppercase tracking-wider text-slate-300 mb-1.5">Subject</label>
+				<input type="text" id="contact-subject" name="subject" placeholder="Project Inquiry / Job Opportunity" class="w-full px-4 py-2.5 rounded-xl bg-white/[0.04] border border-white/15 text-white placeholder-slate-500 text-sm focus:outline-none focus:border-cyan-400 focus:bg-white/[0.07] transition-all">
+			</div>
+
+			<div>
+				<label for="contact-message" class="block text-xs font-mono uppercase tracking-wider text-slate-300 mb-1.5">Message *</label>
+				<textarea id="contact-message" name="message" rows="4" required placeholder="Tell me about your project, timeline, or query..." class="w-full px-4 py-2.5 rounded-xl bg-white/[0.04] border border-white/15 text-white placeholder-slate-500 text-sm focus:outline-none focus:border-cyan-400 focus:bg-white/[0.07] transition-all resize-none"></textarea>
+			</div>
+
+			<div class="pt-2 flex items-center justify-between">
+				<span class="text-[11px] font-mono text-slate-500">Fast response within 24h</span>
+				<button id="nbk-contact-submit" type="submit" class="nbk-pill-btn group text-xs sm:text-sm py-2.5 px-6 font-mono font-bold tracking-wider" data-cursor="SEND">
+					<span>SEND MESSAGE</span>
+				</button>
+			</div>
+		</form>
+	</div>
+</div>
+
+<!-- Floating Notification Toast -->
+<div id="nbk-contact-toast" class="fixed bottom-6 right-6 z-[100001] px-5 py-3 rounded-xl backdrop-blur-xl border font-mono text-xs sm:text-sm tracking-wide shadow-2xl transition-all duration-300 transform translate-y-8 opacity-0 pointer-events-none" role="status" aria-live="polite"></div>
+
+<!-- AI Portfolio Representative ("Hem AI") Floating Chat Widget -->
+<button id="hem-chat-launcher" type="button" class="hem-chat-launcher" aria-label="Chat with Hem Shukla's AI Assistant" data-cursor="CHAT">
+	<span class="hem-chat-launcher-avatar">
+		<img src="assets/avatar.jpg?v=trophy" alt="Hem AI">
+		<span class="hem-chat-online-dot"></span>
+	</span>
+	<span>Ask Hem AI</span>
+</button>
+
+<aside id="hem-chat-panel" class="hem-chat-panel" role="dialog" aria-modal="false" aria-hidden="true" aria-label="Hem Shukla AI Assistant" data-lenis-prevent>
+	<div class="hem-chat-header">
+		<div class="hem-chat-header-info">
+			<span class="hem-chat-launcher-avatar">
+				<img src="assets/avatar.jpg?v=trophy" alt="Hem Shukla">
+				<span class="hem-chat-online-dot"></span>
+			</span>
+			<div>
+				<div class="hem-chat-header-title">Hem Shukla • AI Assistant</div>
+				<div class="hem-chat-header-sub">Replies on Hem's behalf</div>
+			</div>
+		</div>
+		<div class="hem-chat-header-actions">
+			<button id="hem-chat-reset" type="button" class="hem-chat-icon-btn" title="Reset Chat" aria-label="Reset Chat">
+				<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+					<path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"></path>
+					<path d="M3 3v5h5"></path>
+				</svg>
+			</button>
+			<button id="hem-chat-close" type="button" class="hem-chat-icon-btn" title="Close Chat" aria-label="Close Chat">
+				<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+					<line x1="18" y1="6" x2="6" y2="18"></line>
+					<line x1="6" y1="6" x2="18" y2="18"></line>
+				</svg>
+			</button>
+		</div>
+	</div>
+
+	<div id="hem-chat-messages" class="hem-chat-messages" data-lenis-prevent></div>
+	<div id="hem-chat-chips" class="hem-chat-chips"></div>
+
+	<div class="hem-chat-footer">
+		<form id="hem-chat-form" class="hem-chat-form">
+			<input id="hem-chat-input" type="text" class="hem-chat-input" placeholder="Ask about projects, skills, resume..." autocomplete="off" maxlength="600" aria-label="Ask Hem AI a question">
+			<button id="hem-chat-send" type="submit" class="hem-chat-send-btn" aria-label="Send message" data-cursor="SEND">
+				<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+					<line x1="22" y1="2" x2="11" y2="13"></line>
+					<polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+				</svg>
+			</button>
+		</form>
+		<div class="hem-chat-subfooter">
+			<span>Powered by Hem's Portfolio AI</span>
+			<button id="hem-chat-contact-trigger" type="button" class="hem-chat-contact-trigger">Open Contact Form</button>
+		</div>
+	</div>
+</aside>
+
+<script src="js/contact.js"></script>
+<script src="js/chat.js"></script>
+</body>
+</html>

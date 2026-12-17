@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" width="640" height="640">
+  <rect width="640" height="640" fill="#09090d"/>
+  <rect x="34" y="34" width="572" height="572" rx="22" fill="#121016" stroke="rgba(239,68,68,0.35)" stroke-width="1.5"/>
+
+  <text x="60" y="88" fill="#fca5a5" font-family="monospace" font-size="12" font-weight="700" letter-spacing="2">COMMUNICATION WORKFLOW</text>
+  <text x="60" y="128" fill="#ffffff" font-family="sans-serif" font-size="30" font-weight="800">Emergency Dispatch Pipeline</text>
+
+  <g transform="translate(60, 174)">
+    <rect width="520" height="84" rx="14" fill="rgba(239,68,68,0.12)" stroke="rgba(239,68,68,0.4)"/>
+    <text x="24" y="34" fill="#f87171" font-family="monospace" font-size="12" font-weight="700">STEP 1 • ONE-ACTION TRIGGER</text>
+    <text x="24" y="60" fill="#ffffff" font-family="sans-serif" font-size="16" font-weight="600">User taps SOS button on mobile or desktop browser</text>
+
+    <rect y="112" width="520" height="84" rx="14" fill="rgba(56,189,248,0.1)" stroke="rgba(56,189,248,0.35)"/>
+    <text x="24" y="146" fill="#38bdf8" font-family="monospace" font-size="12" font-weight="700">STEP 2 • GEOLOCATION CAPTURE</text>
+    <text x="24" y="172" fill="#ffffff" font-family="sans-serif" font-size="16" font-weight="600">navigator.geolocation fetches live latitude &amp; longitude</text>
+
+    <rect y="224" width="520" height="84" rx="14" fill="rgba(16,185,129,0.1)" stroke="rgba(52,211,153,0.35)"/>
+    <text x="24" y="258" fill="#34d399" font-family="monospace" font-size="12" font-weight="700">STEP 3 • INSTANT ALERT DISPATCH</text>
+    <text x="24" y="284" fill="#ffffff" font-family="sans-serif" font-size="16" font-weight="600">Sends location-tagged emergency message silently</text>
+
+    <rect y="336" width="520" height="60" rx="12" fill="rgba(255,255,255,0.05)" stroke="rgba(255,255,255,0.14)"/>
+    <text x="260" y="372" fill="#e2e8f0" font-family="monospace" font-size="13" font-weight="700" text-anchor="middle">LIVE ON VERCEL • silent-sos-rho.vercel.app</text>
+  </g>
+</svg>

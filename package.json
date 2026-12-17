@@ -1,0 +1,12 @@
+{
+  "name": "hem-shukla-portfolio",
+  "version": "1.0.0",
+  "description": "Hem Shukla | Full Stack Developer & AI Engineer Portfolio",
+  "scripts": {
+    "start": "node backend/server.js",
+    "dev": "node --watch backend/server.js",
+    "install:backend": "cd backend && npm install"
+  },
+  "author": "Hem Shukla",
+  "license": "MIT"
+}

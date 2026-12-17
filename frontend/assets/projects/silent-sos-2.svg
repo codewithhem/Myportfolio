@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" width="640" height="640">
+  <rect width="640" height="640" fill="#0d090b"/>
+  <rect x="34" y="34" width="572" height="572" rx="22" fill="#131118" stroke="rgba(248,113,113,0.35)" stroke-width="1.5"/>
+
+  <text x="60" y="88" fill="#f87171" font-family="monospace" font-size="12" font-weight="700" letter-spacing="2">BROWSER GEOLOCATION API</text>
+  <text x="60" y="128" fill="#ffffff" font-family="sans-serif" font-size="30" font-weight="800">Live Coordinates Tracking</text>
+
+  <!-- Radar Grid Box -->
+  <rect x="60" y="160" width="520" height="230" rx="16" fill="#090a10" stroke="rgba(255,255,255,0.12)"/>
+  <circle cx="320" cy="275" r="88" fill="none" stroke="rgba(239,68,68,0.28)" stroke-width="1.5"/>
+  <circle cx="320" cy="275" r="52" fill="none" stroke="rgba(239,68,68,0.45)" stroke-width="1.5"/>
+  <line x1="200" y1="275" x2="440" y2="275" stroke="rgba(255,255,255,0.08)"/>
+  <line x1="320" y1="175" x2="320" y2="375" stroke="rgba(255,255,255,0.08)"/>
+  <circle cx="320" cy="275" r="12" fill="#ef4444" stroke="#ffffff" stroke-width="3"/>
+  <rect x="190" y="346" width="260" height="28" rx="8" fill="rgba(239,68,68,0.2)" stroke="rgba(239,68,68,0.45)"/>
+  <text x="320" y="364" fill="#fecaca" font-family="monospace" font-size="12" font-weight="700" text-anchor="middle">LAT 25.3176° N • LON 82.9739° E</text>
+
+  <!-- Flow Cards -->
+  <g transform="translate(60, 414)">
+    <rect width="250" height="148" rx="14" fill="rgba(255,255,255,0.04)" stroke="rgba(255,255,255,0.12)"/>
+    <text x="20" y="36" fill="#f87171" font-family="monospace" font-size="12" font-weight="700">01. ZERO-SPEECH UX</text>
+    <text x="20" y="68" fill="#ffffff" font-family="sans-serif" font-size="16" font-weight="700">Silent Activation</text>
+    <text x="20" y="96" fill="#94a3b8" font-family="sans-serif" font-size="13">Triggers alert with one click</text>
+    <text x="20" y="116" fill="#94a3b8" font-family="sans-serif" font-size="13">when voice calls aren't safe.</text>
+
+    <rect x="270" width="250" height="148" rx="14" fill="rgba(255,255,255,0.04)" stroke="rgba(255,255,255,0.12)"/>
+    <text x="290" y="36" fill="#34d399" font-family="monospace" font-size="12" font-weight="700">02. REAL-TIME DISPATCH</text>
+    <text x="290" y="68" fill="#ffffff" font-family="sans-serif" font-size="16" font-weight="700">Live Map Link</text>
+    <text x="290" y="96" fill="#94a3b8" font-family="sans-serif" font-size="13">Packages GPS coordinates</text>
+    <text x="290" y="116" fill="#94a3b8" font-family="sans-serif" font-size="13">into web messaging flows.</text>
+  </g>
+</svg>

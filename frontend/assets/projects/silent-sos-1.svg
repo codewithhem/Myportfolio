@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" width="640" height="640">
+  <defs>
+    <linearGradient id="sos1-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#14090b"/>
+      <stop offset="55%" stop-color="#3f0b0f"/>
+      <stop offset="100%" stop-color="#09090b"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="640" fill="url(#sos1-bg)"/>
+  <circle cx="320" cy="360" r="160" fill="#ef4444" opacity="0.16"/>
+
+  <rect x="34" y="34" width="572" height="572" rx="22" fill="rgba(15,15,20,0.94)" stroke="rgba(239,68,68,0.4)" stroke-width="1.5"/>
+  <circle cx="66" cy="66" r="6" fill="#ef4444"/>
+  <circle cx="86" cy="66" r="6" fill="#eab308"/>
+  <circle cx="106" cy="66" r="6" fill="#22c55e"/>
+  <rect x="132" y="52" width="330" height="28" rx="8" fill="rgba(255,255,255,0.07)"/>
+  <text x="148" y="70" fill="#fca5a5" font-family="monospace" font-size="12">https://silent-sos-rho.vercel.app/</text>
+
+  <rect x="56" y="106" width="235" height="26" rx="13" fill="rgba(239,68,68,0.16)" stroke="rgba(248,113,113,0.45)"/>
+  <text x="173" y="123" fill="#f87171" font-family="monospace" font-size="11" font-weight="700" text-anchor="middle">EMERGENCY WEB APPLICATION</text>
+
+  <text x="56" y="176" fill="#ffffff" font-family="sans-serif" font-size="40" font-weight="800">Silent SOS</text>
+  <text x="56" y="206" fill="#cbd5e1" font-family="sans-serif" font-size="14">One-Action Distress Alert Without Verbal Communication</text>
+
+  <!-- Center SOS Pulse -->
+  <g transform="translate(320, 358)">
+    <circle r="118" fill="none" stroke="#ef4444" stroke-width="1.5" opacity="0.28" stroke-dasharray="8 6"/>
+    <circle r="94" fill="none" stroke="#f87171" stroke-width="2" opacity="0.5"/>
+    <circle r="76" fill="#dc2626" stroke="#fca5a5" stroke-width="3"/>
+    <text y="6" fill="#ffffff" font-family="sans-serif" font-size="34" font-weight="900" text-anchor="middle" letter-spacing="3">SOS</text>
+    <text y="32" fill="#fee2e2" font-family="monospace" font-size="11" font-weight="700" text-anchor="middle">ONE-TAP TRIGGER</text>
+  </g>
+
+  <rect x="64" y="514" width="512" height="58" rx="14" fill="rgba(239,68,68,0.12)" stroke="rgba(239,68,68,0.35)"/>
+  <text x="320" y="540" fill="#fca5a5" font-family="monospace" font-size="12" font-weight="700" text-anchor="middle">React.js • JavaScript • CSS • Browser Geolocation API</text>
+  <text x="320" y="560" fill="#94a3b8" font-family="sans-serif" font-size="12" text-anchor="middle">Deployed live on Vercel • Instant Non-Verbal Safety Communication</text>
+</svg>
