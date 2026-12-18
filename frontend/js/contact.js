@@ -16,8 +16,10 @@
     const toast = document.getElementById("nbk-contact-toast");
     const submitBtn = document.getElementById("nbk-contact-submit");
 
+    let toastTimer = null;
     const showToast = (message, isError = false) => {
       if (!toast) return;
+      if (toastTimer) clearTimeout(toastTimer);
       toast.textContent = message;
       toast.className = `fixed bottom-6 right-6 z-[100001] px-5 py-3 rounded-xl backdrop-blur-xl border font-mono text-xs sm:text-sm tracking-wide shadow-2xl transition-all duration-300 transform translate-y-0 opacity-100 ${
         isError
@@ -25,9 +27,9 @@
           : "bg-[#0c0d18]/95 border-cyan-400/50 text-cyan-200 shadow-[0_0_25px_rgba(34,211,238,0.3)]"
       }`;
 
-      setTimeout(() => {
+      toastTimer = setTimeout(() => {
         toast.classList.add("translate-y-8", "opacity-0", "pointer-events-none");
-      }, 4500);
+      }, 5000);
     };
 
     const openModal = (e) => {
@@ -97,11 +99,16 @@
 
         try {
           const apiBase = window.NBK_CONFIG?.api?.getBaseUrl?.() || "";
+          const controller = new AbortController();
+          const timer = setTimeout(() => controller.abort(), 15000);
+
           const res = await fetch(`${apiBase}/api/contact`, {
             method: "POST",
             headers: { "Content-Type": "application/json" },
+            signal: controller.signal,
             body: JSON.stringify(payload)
           });
+          clearTimeout(timer);
 
           if (res.ok) {
             const data = await res.json();
@@ -112,10 +119,10 @@
             const errData = await res.json().catch(() => ({}));
             showToast(errData.error || "Please check your inputs or wait a moment.", true);
           } else {
-            throw new Error("Backend response not ok");
+            throw new Error(`Backend responded with ${res.status}`);
           }
         } catch (err) {
-          console.warn("Backend API unavailable, opening direct mailto client:", err);
+          console.warn("Backend API unavailable or timed out, opening direct mailto client:", err);
           // Fallback to mailto
           const mailtoUrl = `mailto:hemshukla46@gmail.com?subject=${encodeURIComponent(
             payload.subject + " - from " + payload.name

@@ -72,54 +72,92 @@ router.post('/', async (req, res) => {
 
   console.log(`[Contact Inquiry Received] Subject: ${record.subject} | At: ${record.receivedAt}`);
 
-  // Optional: Send email via SMTP if credentials are configured in .env
-  if (process.env.EMAIL_USER && process.env.EMAIL_PASS) {
-    try {
-      const transporter = nodemailer.createTransport({
-        host: process.env.SMTP_HOST || 'smtp.gmail.com',
-        port: Number(process.env.SMTP_PORT) || 587,
-        secure: process.env.SMTP_SECURE === 'true',
-        auth: {
-          user: process.env.EMAIL_USER,
-          pass: process.env.EMAIL_PASS
-        }
-      });
-
-      const safeNameHtml = escapeHtml(record.name);
-      const safeEmailHtml = escapeHtml(record.email);
-      const safeSubjectHtml = escapeHtml(record.subject);
-      const safeMessageHtml = escapeHtml(record.message);
-
-      await transporter.sendMail({
-        from: `"Portfolio Contact" <${process.env.EMAIL_USER}>`,
-        replyTo: record.email,
-        to: process.env.RECEIVER_EMAIL || 'hemshukla46@gmail.com',
-        subject: `[Portfolio Inquiry] ${record.subject}`,
-        text: `Name: ${record.name}\nEmail: ${record.email}\nDate: ${record.receivedAt}\n\nMessage:\n${record.message}`,
-        html: `
-          <div style="font-family: sans-serif; line-height: 1.6; color: #111;">
-            <h2>New Portfolio Contact Form Inquiry</h2>
-            <p><strong>Name:</strong> ${safeNameHtml}</p>
-            <p><strong>Email:</strong> <a href="mailto:${safeEmailHtml}">${safeEmailHtml}</a></p>
-            <p><strong>Subject:</strong> ${safeSubjectHtml}</p>
-            <p><strong>Date:</strong> ${escapeHtml(record.receivedAt)}</p>
-            <hr style="border: 0; border-top: 1px solid #eee;" />
-            <h3>Message:</h3>
-            <p style="white-space: pre-wrap; background: #f9f9f9; padding: 12px; border-radius: 6px;">${safeMessageHtml}</p>
-          </div>
-        `
-      });
-      console.log(`[Email Dispatch] Email successfully forwarded.`);
-    } catch (err) {
-      console.error('[Email Dispatch Error]', err.message);
-    }
-  }
+  // Dispatch email asynchronously with strict timeouts so blocked/slow SMTP never stalls the visitor
+  dispatchNotificationEmail(record).catch((err) => {
+    console.error('[Email Dispatch Error]', err.message);
+  });
 
   return res.status(200).json({
     success: true,
     message: 'Thank you for reaching out! Hem has received your message.'
   });
 });
+
+/**
+ * Dispatches contact notifications over HTTPS (Resend API) or SMTP (Nodemailer)
+ * with strict timeouts so Render free-tier port blocks never hang requests.
+ */
+async function dispatchNotificationEmail(record) {
+  const safeNameHtml = escapeHtml(record.name);
+  const safeEmailHtml = escapeHtml(record.email);
+  const safeSubjectHtml = escapeHtml(record.subject);
+  const safeMessageHtml = escapeHtml(record.message);
+  const receiver = process.env.RECEIVER_EMAIL || 'hemshukla46@gmail.com';
+  const htmlBody = `
+    <div style="font-family: sans-serif; line-height: 1.6; color: #111;">
+      <h2>New Portfolio Contact Form Inquiry</h2>
+      <p><strong>Name:</strong> ${safeNameHtml}</p>
+      <p><strong>Email:</strong> <a href="mailto:${safeEmailHtml}">${safeEmailHtml}</a></p>
+      <p><strong>Subject:</strong> ${safeSubjectHtml}</p>
+      <p><strong>Date:</strong> ${escapeHtml(record.receivedAt)}</p>
+      <hr style="border: 0; border-top: 1px solid #eee;" />
+      <h3>Message:</h3>
+      <p style="white-space: pre-wrap; background: #f9f9f9; padding: 12px; border-radius: 6px;">${safeMessageHtml}</p>
+    </div>
+  `;
+
+  // Option 1: HTTPS email API via Resend (works on Render free tier where SMTP ports may be blocked)
+  if (process.env.RESEND_API_KEY) {
+    const res = await fetch('https://api.resend.com/emails', {
+      method: 'POST',
+      headers: {
+        Authorization: `Bearer ${process.env.RESEND_API_KEY.trim()}`,
+        'Content-Type': 'application/json'
+      },
+      signal: AbortSignal.timeout(8000),
+      body: JSON.stringify({
+        from: process.env.RESEND_FROM || 'Portfolio Contact <onboarding@resend.dev>',
+        to: [receiver],
+        reply_to: record.email,
+        subject: `[Portfolio Inquiry] ${record.subject}`,
+        html: htmlBody
+      })
+    });
+
+    if (!res.ok) {
+      const errText = await res.text().catch(() => '');
+      throw new Error(`Resend API ${res.status}: ${errText.slice(0, 150)}`);
+    }
+    console.log('[Email Dispatch] Sent via Resend HTTPS API.');
+    return;
+  }
+
+  // Option 2: Standard SMTP via Nodemailer with strict socket timeouts
+  if (process.env.EMAIL_USER && process.env.EMAIL_PASS) {
+    const transporter = nodemailer.createTransport({
+      host: process.env.SMTP_HOST || 'smtp.gmail.com',
+      port: Number(process.env.SMTP_PORT) || 587,
+      secure: process.env.SMTP_SECURE === 'true',
+      connectionTimeout: 6000,
+      greetingTimeout: 5000,
+      socketTimeout: 8000,
+      auth: {
+        user: process.env.EMAIL_USER,
+        pass: process.env.EMAIL_PASS
+      }
+    });
+
+    await transporter.sendMail({
+      from: `"Portfolio Contact" <${process.env.EMAIL_USER}>`,
+      replyTo: record.email,
+      to: receiver,
+      subject: `[Portfolio Inquiry] ${record.subject}`,
+      text: `Name: ${record.name}\nEmail: ${record.email}\nDate: ${record.receivedAt}\n\nMessage:\n${record.message}`,
+      html: htmlBody
+    });
+    console.log('[Email Dispatch] Email successfully forwarded via SMTP.');
+  }
+}
 
 // Protected admin endpoint — requires matching x-admin-key header when ADMIN_API_KEY is set
 router.get('/', (req, res) => {
