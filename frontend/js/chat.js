@@ -237,8 +237,9 @@
       try {
         const controller = new AbortController();
         const timer = setTimeout(() => controller.abort(), 16000);
+        const apiBase = window.NBK_CONFIG?.api?.getBaseUrl?.() || "";
 
-        const res = await fetch("/api/chat", {
+        const res = await fetch(`${apiBase}/api/chat`, {
           method: "POST",
           headers: { "Content-Type": "application/json" },
           signal: controller.signal,

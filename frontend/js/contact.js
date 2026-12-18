@@ -96,7 +96,8 @@
         }
 
         try {
-          const res = await fetch("/api/contact", {
+          const apiBase = window.NBK_CONFIG?.api?.getBaseUrl?.() || "";
+          const res = await fetch(`${apiBase}/api/contact`, {
             method: "POST",
             headers: { "Content-Type": "application/json" },
             body: JSON.stringify(payload)

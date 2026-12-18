@@ -4,6 +4,21 @@
  */
 
 const NBK_CONFIG = {
+  // Backend API Routing (Supports Frontend on Vercel + Backend on Render, as well as local dev)
+  api: {
+    // Update this only if your Render backend URL changes
+    productionBaseUrl: "https://myportfolio-4su0.onrender.com",
+    getBaseUrl() {
+      if (typeof window === "undefined") return "";
+      const host = window.location.hostname || "";
+      // Use relative "/api/..." when running locally or directly on Render
+      if (host === "localhost" || host === "127.0.0.1" || host.endsWith(".onrender.com")) {
+        return "";
+      }
+      return (this.productionBaseUrl || "").replace(/\/+$/, "");
+    }
+  },
+
   profile: {
     name: "Hem Shukla",
     initials: "HS",

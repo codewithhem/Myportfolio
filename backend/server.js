@@ -73,27 +73,40 @@ app.use('/api/*', (req, res) => {
   });
 });
 
-// Serve frontend static files (ignore dotfiles, prevent stale caching of HTML/JS/CSS)
-const frontendDir = path.join(__dirname, '..', 'frontend');
-app.use(
-  express.static(frontendDir, {
-    dotfiles: 'ignore',
-    etag: true,
-    setHeaders(res, filePath) {
-      if (/\.(html|js|css)$/i.test(filePath)) {
-        res.setHeader('Cache-Control', 'no-cache, no-store, must-revalidate');
-      } else {
-        res.setHeader('Cache-Control', 'public, max-age=86400');
-      }
-    }
-  })
-);
+// Optional backend-only mode on Render (set BACKEND_ONLY=true when frontend is hosted on Vercel)
+const isBackendOnly = String(process.env.BACKEND_ONLY || '').toLowerCase() === 'true';
 
-// Fallback to index.html for client-side routing
-app.get('*', (req, res) => {
-  res.setHeader('Cache-Control', 'no-cache, no-store, must-revalidate');
-  res.sendFile(path.join(frontendDir, 'index.html'));
-});
+if (isBackendOnly) {
+  app.get('/', (req, res) => {
+    return res.status(200).json({
+      service: 'Hem Shukla Portfolio Backend API',
+      status: 'ok',
+      endpoints: ['/api/health', '/api/chat', '/api/contact']
+    });
+  });
+} else {
+  // Serve frontend static files (ignore dotfiles, prevent stale caching of HTML/JS/CSS)
+  const frontendDir = path.join(__dirname, '..', 'frontend');
+  app.use(
+    express.static(frontendDir, {
+      dotfiles: 'ignore',
+      etag: true,
+      setHeaders(res, filePath) {
+        if (/\.(html|js|css)$/i.test(filePath)) {
+          res.setHeader('Cache-Control', 'no-cache, no-store, must-revalidate');
+        } else {
+          res.setHeader('Cache-Control', 'public, max-age=86400');
+        }
+      }
+    })
+  );
+
+  // Fallback to index.html for client-side routing
+  app.get('*', (req, res) => {
+    res.setHeader('Cache-Control', 'no-cache, no-store, must-revalidate');
+    res.sendFile(path.join(frontendDir, 'index.html'));
+  });
+}
 
 // Hardened Error Handler (Never leak stack traces or internal errors to clients)
 app.use((err, req, res, next) => {
