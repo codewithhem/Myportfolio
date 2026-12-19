@@ -50,6 +50,8 @@ function createCorsOptions() {
     .map((s) => s.trim().replace(/\/+$/, ''))
     .filter(Boolean);
 
+  configured.push('https://hemshukla.in', 'https://www.hemshukla.in');
+
   if (process.env.VERCEL_URL) {
     configured.push(`https://${process.env.VERCEL_URL.trim()}`);
   }
